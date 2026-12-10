@@ -1,14 +1,14 @@
-# lean-latam-law `v1.0`
+# lean-latam-law `v2.0`
 
-**The first Pan-LATAM formalization of Latin American statutory law in Lean 4 — with L0-verified statutory boundary-math holes, cross-law repealed-citation proofs, and a full L3 executable 2026 Mexican Payroll engine.**
+**The first Pan-LATAM formalization of Latin American statutory law in Lean 4 — with a Live Daily DOF Reform Linter, 11 L0-verified statutory boundary-math holes, cross-law repealed-citation proofs, and a full L3 executable 2026 Mexican Payroll engine.**
 
-Formalizes **340 official statutes and 59,013 articles** across **5 Latin American countries** — **Mexico, Colombia, Chile, Argentina, and Uruguay** — in a single unified, machine-checked **Lean 4.36.0** monorepo (**100% original MIT**, core Lean 4 only, **zero Mathlib**, **zero `sorry`**, **zero `native_decide`**, **62 theorems**, **704/704** build targets green).
+Formalizes **340 official statutes and 59,013 articles** across **5 Latin American countries** — **Mexico, Colombia, Chile, Argentina, and Uruguay** — in a single unified, machine-checked **Lean 4.36.0** monorepo (**100% original MIT**, core Lean 4 only, **zero Mathlib**, **zero `sorry`**, **zero `native_decide`**, **66 theorems**, **704/704** build targets green).
 
 > **Interactive Showcase:** [santiberis.github.io/lean-latam-law](https://santiberis.github.io/lean-latam-law/) · **World Atlas:** First formalization of **Colombia**, **Uruguay**, full **Argentina** core codes (`CCyC`, Constitution, Penal, Labor, IVA, Ganancias), and the **first Pan-LATAM unified legal verification engine**.
 
 ---
 
-## Corpus Verified by Lean 4 (`704/704` jobs green · `62` theorems · `0 sorry`)
+## Corpus Verified by Lean 4 (`704/704` jobs green · `66` theorems · `0 sorry`)
 
 | Country | Official Source | Statutes | Articles | In Force | Repealed | Refs Checked | Faults Flagged |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -21,7 +21,14 @@ Formalizes **340 official statutes and 59,013 articles** across **5 Latin Americ
 
 ---
 
-## v1.0 Anti-"Lean Slop" Highlights (`62` Machine-Checked Theorems)
+## v2.0 Highlights (`66` Machine-Checked Theorems + Live Daily DOF Reform Linter)
+
+### 0. Live Daily DOF Reform Linter (`.github/workflows/dof-daily-linter.yml` + `tools/dof_daily_lint.py`)
+Automated daily CI watchdog (`13:00 UTC` / `07:00 CST` + `workflow_dispatch`) monitoring all **321 Mexican federal statutes** on `diputados.gob.mx/LeyesBiblio/index.htm` against `data/mx_reform_snapshot.json`:
+- Detects any federal statute whose `Última Reforma` DOF date changed overnight.
+- Downloads the official updated PDF, extracts text via `pdftotext`, and checks for **intra-law broken references** (`danglingArticle` / `refToRepealed`), **outdated entities/currency** (`Distrito Federal`, PGR, SECOFI, SMG), and **strict-inequality boundary holes** (`< X` vs `> X`, skipping `== X`).
+- Writes a Markdown audit report (`results/dof_lint_report.md`) and **automatically opens a GitHub Issue** whenever a newly reformed Mexican federal statute contains a broken reference or boundary-math hole.
+- Dry-run on any statute anytime: `python3 tools/dof_daily_lint.py --test-slug LISR` (live `LISR DOF 13/11/2026`: `242` articles, `354` refs checked, `1` `refToRepealed` (`Art. 215 -> Art. 61`), `3` `Distrito Federal` entities).
 
 ### 1. L3 Executable 2026 Mexican Monthly Payroll (`LatamLaw/Semantic/MX_Payroll2026.lean`)
 Full centavo-exact compilation of **RMF 2026 Anexo 8** (all 11 brackets) + **2026 Subsidio al Empleo** (`$535.65` up to `$11,492.66/mo`) + **LISR Art. 96 párr. 1 exact-1-SMG withholding exemption** + **LSS Art. 36 exact-1-SMG worker IMSS exemption**:
@@ -36,7 +43,7 @@ Scanned **59,962** live LATAM statutory articles (`tools/hunt_boundary_v2.py`) a
 - **2 Proven Mexican Cross-Law Repealed Citations (`by decide` directly against corpus statutes):**
   - `crosslaw_mx_cff_36bis_cites_repealed_lisr_59`: **CFF Art. 36 Bis (live) → LISR Art. 59 (repealed)**
   - `crosslaw_mx_lgeepa_153_cites_repealed_ladua_85`: **LGEEPA Art. 153 (live) → Ley Aduanera Art. 85 (repealed)**
-- **8 L0-Verified Strict-Inequality Boundary Holes (`< k` vs `> k`, missing `== k`, proven `¬ low k ∧ ¬ high k`):**
+- **11 L0-Verified Strict-Inequality Boundary Holes (`< k` vs `> k`, missing `== k`, proven `¬ low k ∧ ¬ high k`):**
   1. **[MX] Código Penal Federal Art. 289** — Injury healing time `== 15 días` (*menos de quince días* vs *más de quince días*)
   2. **[MX] Ley Federal del Trabajo Art. 132 fr. XIV** — Employer headcount `== 1,000 trabajadores` (*más de cien y menos de mil* vs *más de mil*)
   3. **[UY] Código Civil Art. 174** — Child custody age `== 5 años` (*menos de cinco años* vs *más de cinco años*)
@@ -45,7 +52,12 @@ Scanned **59,962** live LATAM statutory articles (`tools/hunt_boundary_v2.py`) a
   6. **[MX] Ley de Ingresos sobre Hidrocarburos Arts. 48 & 39** — Offshore water depth `== 500 metros` (*inferior a quinientos metros* vs *superior a quinientos metros*)
   7. **[MX] Ley Federal del Trabajo Art. 331 Bis** — Domestic-work adolescent age `== 15 años` (*menores de quince años* vs *mayores de quince años*)
   8. **[MX] Ley del ISSSTE Art. 6 fr. XII(b)-(c)** — Dependent child age `== 18 años` (*menores de dieciocho años* vs *mayores de dieciocho años*)
-- **L0 False-Positive Control (`control_co_et_512_13_is_total`):** Colombia **ET Art. 512-13** (`3,500 UVT`) was flagged by v1 regex, inspected verbatim at L0, and **proven closed** because Parágrafo 1o explicitly writes *"igual o superior a 3.500 UVT"* (`∀ u : Nat, u < 3500 ∨ u ≥ 3500`).
+  9. **[MX] LNSIJPA Art. 3 fr. I, XI & XVIII** — Adolescent / young-adult age `== 18 años` (*menos de dieciocho años* vs *mayores de dieciocho años*)
+  10. **[MX] Ley del ISSSTE Art. 41 fr. II, III & IV** — Health-insurance dependent age `== 18 años` (*menores de dieciocho años* vs *mayores de dieciocho años*)
+  11. **[MX] Ley del Seguro Social Art. 84 fr. V & VII** — Pensioner dependent child age `== 16 años` (*menores de dieciséis años* vs *mayores de dieciséis años*)
+- **2 L0 False-Positive Controls:**
+  - `control_co_et_512_13_is_total`: Colombia **ET Art. 512-13** (`3,500 UVT`) — flagged by v1 regex, proven closed at L0 (*"igual o superior a 3.500 UVT"*, `∀ u : Nat, u < 3500 ∨ u ≥ 3500`).
+  - `control_ar_ccyc_2000_is_total`: Argentina **CCyC Art. 2000** (`10 años`) — flagged by v2 regex, proven closed at L0 (*"un plazo que no exceda de diez años"*, `∀ y : Nat, y ≤ 10 ∨ y > 10`).
 
 ### 3. Cross-Border LATAM Tax Cliffs (`LatamLaw/Semantic/CrossBorderTax.lean`)
 - **Mexico RESICO (LISR Arts. 113-E & 113-F):** `+$1` over `$300,000` triggers `+$300` tax (`30,000%`); `+$1` over `$2,500,000` triggers `+$12,500` tax (`1,250,000%`).
@@ -63,10 +75,11 @@ Scanned **59,962** live LATAM statutory articles (`tools/hunt_boundary_v2.py`) a
 ## Reproduce
 
 ```bash
-python3 tools/build_latam.py       # Fetch official government XML/HTML/PDFs & generate Lean 4
-python3 tools/hunt_boundary_v2.py  # Scan all 59,962 LATAM articles for boundary-math holes
-python3 tools/hunt_crosslaw_mx.py  # Verify Mexican cross-law citation graph
-lake build                         # Kernel-verify all 5 countries, 340 statutes & 62 proofs
+python3 tools/build_latam.py                      # Fetch official government XML/HTML/PDFs & generate Lean 4
+python3 tools/hunt_boundary_v2.py                 # Scan all 59,962 LATAM articles for boundary-math holes
+python3 tools/hunt_crosslaw_mx.py                 # Verify Mexican cross-law citation graph
+python3 tools/dof_daily_lint.py --test-slug LISR  # Live DOF Reform Linter dry-run on diputados.gob.mx
+lake build                                        # Kernel-verify all 5 countries, 340 statutes & 66 proofs
 ```
 
 ## Context & Prior Art

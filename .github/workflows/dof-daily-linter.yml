@@ -1,0 +1,74 @@
+name: Daily DOF Reform Linter
+
+on:
+  schedule:
+    # Runs daily at 13:00 UTC (07:00 CST)
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+    inputs:
+      test_slug:
+        description: "Optional statute slug for dry-run (e.g. LISR, CFF). Leave blank for live DOF diff."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  dof-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install poppler-utils (pdftotext)
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y poppler-utils
+
+      - name: Run DOF Daily Reform Linter
+        id: lint
+        run: |
+          if [ -n "${{ inputs.test_slug }}" ]; then
+            python3 tools/dof_daily_lint.py --test-slug "${{ inputs.test_slug }}"
+          else
+            python3 tools/dof_daily_lint.py --update-snapshot
+          fi
+
+      - name: Upload lint report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: dof-lint-report
+          path: results/dof_lint_report.md
+
+      - name: Open GitHub Issue if newly reformed statute has broken references or boundary holes
+        if: steps.lint.outputs.has_defects == 'true' && inputs.test_slug == ''
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const report = fs.readFileSync('results/dof_lint_report.md', 'utf8');
+            const slugs = '${{ steps.lint.outputs.reformed_slugs }}';
+            const count = '${{ steps.lint.outputs.critical_defect_count }}';
+            const dateStr = new Date().toISOString().slice(0, 10);
+            const title = `[DOF Linter ${dateStr}] ${count} statutory defect(s) detected in reformed law(s): ${slugs}`;
+            const body = report.slice(0, 60000);
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title,
+              body,
+              labels: ['dof-reform', 'statutory-defect']
+            });
+
+      - name: Commit updated reform snapshot if changed
+        if: inputs.test_slug == '' && steps.lint.outputs.reformed_count != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet data/mx_reform_snapshot.json; then
+            git add data/mx_reform_snapshot.json results/dof_lint_report.md
+            git commit -m "chore(dof-linter): update MX reform snapshot (${{ steps.lint.outputs.reformed_slugs }})"
+            git push
+          fi

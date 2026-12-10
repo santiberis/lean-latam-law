@@ -27,11 +27,18 @@ without an inclusive `= k` clause, leaving `witness = k` uncovered by both branc
 6. **[MX] Ley de Ingresos sobre Hidrocarburos (LIH) Art. 48 & Art. 39** — Offshore water depth `= 500 metros`
 7. **[MX] Ley Federal del Trabajo (LFT) Art. 331 Bis** — Domestic-work adolescent age `= 15 años`
 8. **[MX] Ley del ISSSTE Art. 6 fr. XII(b)-(c)** — Dependent child age `= 18 años`
+9. **[MX] Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (LNSIJPA) Art. 3 fr. I, XI & XVIII** — Adolescent / young-adult threshold `= 18 años`
+10. **[MX] Ley del ISSSTE Art. 41 fr. II, III & IV** — Health-insurance dependent age `= 18 años`
+11. **[MX] Ley del Seguro Social (LSS) Art. 84 fr. V & VII** — Pensioner dependent child age `= 16 años`
 
-## Part III — L0 False-Positive Control (Explicitly Closed Boundary)
+## Part III — L0 False-Positive Controls (Explicitly Closed Boundaries)
 - **[CO] Estatuto Tributario Art. 512-13 (`3,500 UVT`)**: Automated regex v1 flagged this
   candidate, but L0 verbatim inspection revealed Parágrafo 1o writes *"igual o superior a 3.500 UVT"*,
   making the partition mathematically total (`∀ u : Nat, u < 3500 ∨ u ≥ 3500`).
+- **[AR] Código Civil y Comercial de la Nación (CCyC) Art. 2000 (`10 años`)**: Flagged by
+  `hunt_boundary_v2.py` for containing *"inferior a diez años"* and *"superior a diez años"*,
+  but verbatim L0 inspection shows the opening sentence explicitly authorizes *"un plazo que
+  no exceda de diez años"* (`≤ 10`), making the partition mathematically total (`∀ y : Nat, y ≤ 10 ∨ y > 10`).
 -/
 
 set_option maxRecDepth 80000
@@ -226,10 +233,72 @@ theorem hole_8_mx_lissste_6_exact_18_years :
   unfold mxLissste6Low mxLissste6High
   omega
 
-/-! ## Part III: L0 False-Positive Control (Closed Statutory Boundary) -/
+/--
+### Hole 9: [MX] Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (LNSIJPA) Art. 3 fr. I, XI & XVIII — Missing `== 18 años`
+
+Verbatim L0 (Cámara de Diputados, Última Reforma DOF 20-12-2022):
+> *"I. Adolescente: Persona cuya edad está entre los doce años cumplidos y **menos de dieciocho**;
+> ... XI. Grupo etario III: Grupo de personas adolescentes que por su edad se encuentren
+> comprendidas en el rango de edad de dieciséis años cumplidos a **menos de dieciocho años**;
+> ... XVIII. Persona adulta joven: Grupo de personas **mayores de dieciocho años** sujetos al Sistema;"*
+
+While the drafters carefully used inclusive *"años cumplidos"* (`≥`) at ages 12, 14, and 16,
+the 18-year threshold uses strict `< 18` (*menos de dieciocho años*) vs strict `> 18`
+(*mayores de dieciocho años*), leaving exact age **18** uncovered.
+-/
+def mxLnsijpa3Low (ageYears : Nat) : Prop := 16 ≤ ageYears ∧ ageYears < 18
+def mxLnsijpa3High (ageYears : Nat) : Prop := ageYears > 18
+
+theorem hole_9_mx_lnsijpa_3_exact_18_years :
+    ¬ mxLnsijpa3Low 18 ∧ ¬ mxLnsijpa3High 18 := by
+  unfold mxLnsijpa3Low mxLnsijpa3High
+  omega
 
 /--
-### Control: [CO] Estatuto Tributario Art. 512-13 (`3,500 UVT`) — PROVEN CLOSED AT L0
+### Hole 10: [MX] Ley del ISSSTE Art. 41 fr. II, III & IV — Missing `== 18 años`
+
+Verbatim L0 (Cámara de Diputados, Última Reforma DOF 15-01-2026):
+> *"II. Los hijos **menores de dieciocho años** de ambos o de sólo uno de los cónyuges, siempre
+> que dependan económicamente de alguno de ellos; ...
+> III. Los hijos solteros **mayores de dieciocho años**, hasta la edad de veinticinco, previa
+> comprobación de que están realizando estudios de nivel medio superior o superior...
+> IV. Los hijos **mayores de dieciocho años** incapacitados física o psíquicamente..."*
+
+Health-insurance beneficiary eligibility partitions dependent children into `< 18` (fr. II)
+and `> 18` (fr. III & IV), leaving exact age **18** uncovered by both branches.
+-/
+def mxLissste41Low (ageYears : Nat) : Prop := ageYears < 18
+def mxLissste41High (ageYears : Nat) : Prop := ageYears > 18
+
+theorem hole_10_mx_lissste_41_exact_18_years :
+    ¬ mxLissste41Low 18 ∧ ¬ mxLissste41High 18 := by
+  unfold mxLissste41Low mxLissste41High
+  omega
+
+/--
+### Hole 11: [MX] Ley del Seguro Social (LSS) Art. 84 fr. V & VII — Missing `== 16 años`
+
+Verbatim L0 (Cámara de Diputados, Última Reforma DOF 15-01-2026):
+> *"V. Los hijos **menores de dieciséis años** del asegurado y de los pensionados. ...
+> VII. Los hijos **mayores de dieciséis años** de los pensionados por invalidez, cesantía en
+> edad avanzada y vejez, que se encuentren disfrutando de asignaciones familiares, así como
+> los de los pensionados por incapacidad permanente..."*
+
+Pensioner dependent health-insurance coverage partitions children into `< 16` (fr. V)
+and `> 16` (fr. VII), leaving exact age **16** uncovered.
+-/
+def mxLss84Low (ageYears : Nat) : Prop := ageYears < 16
+def mxLss84High (ageYears : Nat) : Prop := ageYears > 16
+
+theorem hole_11_mx_lss_84_exact_16_years :
+    ¬ mxLss84Low 16 ∧ ¬ mxLss84High 16 := by
+  unfold mxLss84Low mxLss84High
+  omega
+
+/-! ## Part III: L0 False-Positive Controls (Closed Statutory Boundaries) -/
+
+/--
+### Control 1: [CO] Estatuto Tributario Art. 512-13 (`3,500 UVT`) — PROVEN CLOSED AT L0
 
 Verbatim L0 (Secretaría del Senado, Ley 2010 de 2019 Art. 28):
 > *"a) Que en el año anterior hubieren obtenido ingresos brutos totales, provenientes de la
@@ -237,7 +306,7 @@ Verbatim L0 (Secretaría del Senado, Ley 2010 de 2019 Art. 28):
 > gravadas provenientes de la actividad por cuantía individual e **igual o superior a 3.500 UVT**,
 > estas personas deberán inscribirse previamente como responsables del impuesto."*
 
-Unlike the 8 genuine holes above, Parágrafo 1o explicitly writes `igual o superior a 3.500 UVT`
+Unlike the 11 genuine holes above, Parágrafo 1o explicitly writes `igual o superior a 3.500 UVT`
 (`≥ 3500`), closing the boundary for every `u : Nat`.
 -/
 def coEt512_13Low (uvt : Nat) : Prop := uvt < 3500
@@ -246,6 +315,28 @@ def coEt512_13High (uvt : Nat) : Prop := uvt ≥ 3500
 theorem control_co_et_512_13_is_total (uvt : Nat) :
     coEt512_13Low uvt ∨ coEt512_13High uvt := by
   unfold coEt512_13Low coEt512_13High
+  omega
+
+/--
+### Control 2: [AR] Código Civil y Comercial de la Nación (CCyC) Art. 2000 (`10 años`) — PROVEN CLOSED AT L0
+
+Verbatim L0 (InfoLEG Argentina):
+> *"ARTICULO 2000.- Convenio de suspensión de la partición. Los condóminos pueden convenir
+> suspender la partición por un plazo que **no exceda de diez años**. Si la convención no fija
+> plazo, o tiene un plazo incierto o **superior a diez años**, se considera celebrada por ese
+> tiempo. El plazo que sea **inferior a diez años** puede ser ampliado hasta completar ese
+> límite máximo."*
+
+Automated scan `hunt_boundary_v2.py` flagged the pair *"inferior a diez años"* / *"superior
+a diez años"*, but verbatim L0 inspection proves the opening clause explicitly authorizes
+`no exceda de diez años` (`≤ 10`), making the partition total for every `years : Nat`.
+-/
+def arCcyc2000Valid (years : Nat) : Prop := years ≤ 10
+def arCcyc2000Capped (years : Nat) : Prop := years > 10
+
+theorem control_ar_ccyc_2000_is_total (years : Nat) :
+    arCcyc2000Valid years ∨ arCcyc2000Capped years := by
+  unfold arCcyc2000Valid arCcyc2000Capped
   omega
 
 end LatamLaw.Faults.BoundaryAndCrossLaw

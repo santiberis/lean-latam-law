@@ -1,0 +1,2254 @@
+{
+  "fetched_at_utc": "2026-12-10T21:55:25Z",
+  "source_url": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "statute_count": 321,
+  "statutes": {
+    "CPEUM": {
+      "slug": "CPEUM",
+      "title": "CONSTITUCIÓN Política de los Estados Unidos Mexicanos",
+      "published_dof": "DOF 05/02/1917",
+      "last_reform": "DOF 07/10/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf"
+    },
+    "CCF": {
+      "slug": "CCF",
+      "title": "CÓDIGO Civil Federal",
+      "published_dof": "DOF 26/05/1928",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf"
+    },
+    "CCom": {
+      "slug": "CCom",
+      "title": "CÓDIGO de Comercio",
+      "published_dof": "DOF 07/10/1889",
+      "last_reform": "DOF 18/02/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCom.pdf"
+    },
+    "CJM": {
+      "slug": "CJM",
+      "title": "CÓDIGO de Justicia Militar",
+      "published_dof": "DOF 31/08/1933",
+      "last_reform": "DOF 16/07/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CJM.pdf"
+    },
+    "CFPC": {
+      "slug": "CFPC",
+      "title": "CÓDIGO Federal de Procedimientos Civiles",
+      "published_dof": "DOF 24/02/1943",
+      "last_reform": "Notificación 17/06/2025 Sentencia SCJN",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFPC.pdf"
+    },
+    "CFF": {
+      "slug": "CFF",
+      "title": "CÓDIGO Fiscal de la Federación",
+      "published_dof": "DOF 31/12/1981",
+      "last_reform": "DOF 09/04/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+    },
+    "CMPP": {
+      "slug": "CMPP",
+      "title": "CÓDIGO Militar de Procedimientos Penales",
+      "published_dof": "DOF 16/05/2016",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CMPP.pdf"
+    },
+    "CNPCF": {
+      "slug": "CNPCF",
+      "title": "CÓDIGO Nacional de Procedimientos Civiles y Familiares",
+      "published_dof": "DOF 07/06/2023",
+      "last_reform": "DOF 15/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CNPCF.pdf"
+    },
+    "CNPP": {
+      "slug": "CNPP",
+      "title": "CÓDIGO Nacional de Procedimientos Penales",
+      "published_dof": "DOF 05/03/2014",
+      "last_reform": "DOF 28/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CNPP.pdf"
+    },
+    "CPF": {
+      "slug": "CPF",
+      "title": "CÓDIGO Penal Federal",
+      "published_dof": "DOF 14/08/1931",
+      "last_reform": "DOF 13/11/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf"
+    },
+    "10_270614": {
+      "slug": "10_270614",
+      "title": "ESTATUTO de Gobierno del Distrito Federal",
+      "published_dof": "DOF 26/07/1994",
+      "last_reform": "DOF 27/06/2014",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/10_270614.pdf"
+    },
+    "79": {
+      "slug": "79",
+      "title": "IMPUESTO sobre Servicios Expresamente Declarados de Interés Público por Ley, en los que Intervengan Empresas Concesionarias de Bienes del Dominio Directo de la Nación (LEY que establece, reforma y adiciona las disposiciones relativas a diversos impuestos)",
+      "published_dof": "DOF 31/12/1968",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/79.pdf"
+    },
+    "LAdua": {
+      "slug": "LAdua",
+      "title": "LEY Aduanera",
+      "published_dof": "DOF 15/12/1995",
+      "last_reform": "DOF 23/10/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf"
+    },
+    "LAgra": {
+      "slug": "LAgra",
+      "title": "LEY Agraria",
+      "published_dof": "DOF 26/02/1992",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAgra.pdf"
+    },
+    "LAASSP": {
+      "slug": "LAASSP",
+      "title": "LEY de Adquisiciones, Arrendamientos y Servicios del Sector Público",
+      "published_dof": "DOF 16/04/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAASSP.pdf"
+    },
+    "LAero": {
+      "slug": "LAero",
+      "title": "LEY de Aeropuertos",
+      "published_dof": "DOF 22/12/1995",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAero.pdf"
+    },
+    "LAN": {
+      "slug": "LAN",
+      "title": "LEY de Aguas Nacionales",
+      "published_dof": "DOF 01/12/1992",
+      "last_reform": "DOF 11/12/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAN.pdf"
+    },
+    "LACP": {
+      "slug": "LACP",
+      "title": "LEY de Ahorro y Crédito Popular",
+      "published_dof": "DOF 04/06/2001",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LACP.pdf"
+    },
+    "LAmn": {
+      "slug": "LAmn",
+      "title": "LEY de Amnistía",
+      "published_dof": "DOF 22/04/2020",
+      "last_reform": "DOF 14/06/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAmn.pdf"
+    },
+    "19": {
+      "slug": "19",
+      "title": "LEY de Amnistía",
+      "published_dof": "DOF 22/01/1994",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/19.pdf"
+    },
+    "LAmp": {
+      "slug": "LAmp",
+      "title": "LEY de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos",
+      "published_dof": "DOF 02/04/2013",
+      "last_reform": "DOF 16/10/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAmp.pdf"
+    },
+    "LAAM": {
+      "slug": "LAAM",
+      "title": "LEY de Ascensos de la Armada de México",
+      "published_dof": "DOF 25/06/2004",
+      "last_reform": "DOF 17/12/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAAM.pdf"
+    },
+    "LAREFAGN": {
+      "slug": "LAREFAGN",
+      "title": "LEY de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional",
+      "published_dof": "DOF 30/10/2003",
+      "last_reform": "DOF 16/07/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAREFAGN.pdf"
+    },
+    "LASoc": {
+      "slug": "LASoc",
+      "title": "LEY de Asistencia Social",
+      "published_dof": "DOF 02/09/2004",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LASoc.pdf"
+    },
+    "LAPP": {
+      "slug": "LAPP",
+      "title": "LEY de Asociaciones Público Privadas",
+      "published_dof": "DOF 16/01/2012",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAPP.pdf"
+    },
+    "LARCP": {
+      "slug": "LARCP",
+      "title": "LEY de Asociaciones Religiosas y Culto Público",
+      "published_dof": "DOF 15/07/1992",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LARCP.pdf"
+    },
+    "LAC": {
+      "slug": "LAC",
+      "title": "LEY de Aviación Civil",
+      "published_dof": "DOF 12/05/1995",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAC.pdf"
+    },
+    "LAAT": {
+      "slug": "LAAT",
+      "title": "LEY de Ayuda Alimentaria para los Trabajadores",
+      "published_dof": "DOF 17/01/2011",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAAT.pdf"
+    },
+    "LBio": {
+      "slug": "LBio",
+      "title": "LEY de Biocombustibles",
+      "published_dof": "DOF 18/03/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LBio.pdf"
+    },
+    "LBOGM": {
+      "slug": "LBOGM",
+      "title": "LEY de Bioseguridad de Organismos Genéticamente Modificados",
+      "published_dof": "DOF 18/03/2005",
+      "last_reform": "DOF 11/05/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LBOGM.pdf"
+    },
+    "LCEC_120419": {
+      "slug": "LCEC_120419",
+      "title": "LEY de Cámaras Empresariales y sus Confederaciones",
+      "published_dof": "DOF 20/01/2005",
+      "last_reform": "DOF 12/04/2019",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCEC_120419.pdf"
+    },
+    "LCPAF": {
+      "slug": "LCPAF",
+      "title": "LEY de Caminos, Puentes y Autotransporte Federal",
+      "published_dof": "DOF 22/12/1993",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCPAF.pdf"
+    },
+    "238": {
+      "slug": "238",
+      "title": "LEY de Capitalización del Procampo",
+      "published_dof": "DOF 31/12/2001",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/238.pdf"
+    },
+    "LCJPJF": {
+      "slug": "LCJPJF",
+      "title": "LEY de Carrera Judicial del Poder Judicial de la Federación",
+      "published_dof": "DOF 02/01/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCJPJF.pdf"
+    },
+    "LCE": {
+      "slug": "LCE",
+      "title": "LEY de Comercio Exterior",
+      "published_dof": "DOF 27/07/1993",
+      "last_reform": "DOF 01/05/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCE.pdf"
+    },
+    "LCM": {
+      "slug": "LCM",
+      "title": "LEY de Concursos Mercantiles",
+      "published_dof": "DOF 12/05/2000",
+      "last_reform": "DOF 16/01/2026 Sentencia SCJN",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCM.pdf"
+    },
+    "30": {
+      "slug": "30",
+      "title": "LEY de Contribución de Mejoras por Obras Públicas Federales de Infraestructura Hidráulica",
+      "published_dof": "DOF 26/12/1990",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/30.pdf"
+    },
+    "LCID_061120": {
+      "slug": "LCID_061120",
+      "title": "LEY de Cooperación Internacional para el Desarrollo",
+      "published_dof": "DOF 06/04/2011",
+      "last_reform": "DOF 06/11/2020",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCID_061120.pdf"
+    },
+    "LCF": {
+      "slug": "LCF",
+      "title": "LEY de Coordinación Fiscal",
+      "published_dof": "DOF 27/12/1978",
+      "last_reform": "DOF 03/01/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCF.pdf"
+    },
+    "LDRS": {
+      "slug": "LDRS",
+      "title": "LEY de Desarrollo Rural Sustentable",
+      "published_dof": "DOF 07/12/2001",
+      "last_reform": "DOF 07/06/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LDRS.pdf"
+    },
+    "LDSC": {
+      "slug": "LDSC",
+      "title": "LEY de Desarrollo Sustentable de la Cafeticultura",
+      "published_dof": "DOF 19/12/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LDSC.pdf"
+    },
+    "LDSCA": {
+      "slug": "LDSCA",
+      "title": "LEY de Desarrollo Sustentable de la Caña de Azúcar",
+      "published_dof": "DOF 22/08/2005",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LDSCA.pdf"
+    },
+    "LDEFAGN": {
+      "slug": "LDEFAGN",
+      "title": "LEY de Disciplina del Ejército, Fuerza Aérea y Guardia Nacional",
+      "published_dof": "DOF 15/03/1926",
+      "last_reform": "DOF 16/07/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LDEFAGN.pdf"
+    },
+    "LDFEFM": {
+      "slug": "LDFEFM",
+      "title": "LEY de Disciplina Financiera de las Entidades Federativas y los Municipios",
+      "published_dof": "DOF 27/04/2016",
+      "last_reform": "DOF 10/05/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LDFEFM.pdf"
+    },
+    "252": {
+      "slug": "252",
+      "title": "LEY de Disciplina para el Personal de la Armada de México",
+      "published_dof": "DOF 13/12/2002",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/252.pdf"
+    },
+    "LEDPDE": {
+      "slug": "LEDPDE",
+      "title": "LEY de Economía Digital para Pagos Digitales y Electrónicos",
+      "published_dof": "DOF 04/11/2026",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LEDPDE.pdf"
+    },
+    "LEMEFAGN": {
+      "slug": "LEMEFAGN",
+      "title": "LEY de Educación Militar del Ejército, Fuerza Aérea y Guardia Nacional",
+      "published_dof": "DOF 23/12/2005",
+      "last_reform": "DOF 16/07/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LEMEFAGN.pdf"
+    },
+    "LEN": {
+      "slug": "LEN",
+      "title": "LEY de Educación Naval",
+      "published_dof": "DOF 12/03/2019",
+      "last_reform": "DOF 24/03/2023",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LEN.pdf"
+    },
+    "246": {
+      "slug": "246",
+      "title": "LEY de Energía para el Campo",
+      "published_dof": "DOF 30/12/2002",
+      "last_reform": "DOF 28/12/2012",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/246.pdf"
+    },
+    "35": {
+      "slug": "35",
+      "title": "LEY de Expropiación",
+      "published_dof": "DOF 25/11/1936",
+      "last_reform": "DOF 27/01/2012",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/35.pdf"
+    },
+    "36_200521": {
+      "slug": "36_200521",
+      "title": "LEY de Extradición Internacional",
+      "published_dof": "DOF 29/12/1975",
+      "last_reform": "DOF 20/05/2021",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/36_200521.pdf"
+    },
+    "LFEA": {
+      "slug": "LFEA",
+      "title": "LEY de Firma Electrónica Avanzada",
+      "published_dof": "DOF 11/01/2012",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFEA.pdf"
+    },
+    "LFRCF": {
+      "slug": "LFRCF",
+      "title": "LEY de Fiscalización y Rendición de Cuentas de la Federación",
+      "published_dof": "DOF 18/07/2016",
+      "last_reform": "DOF 15/05/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRCF.pdf"
+    },
+    "LFCC_200120": {
+      "slug": "LFCC_200120",
+      "title": "LEY de Fomento a la Confianza Ciudadana",
+      "published_dof": "DOF 20/01/2020",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCC_200120.pdf"
+    },
+    "LFIV_230518": {
+      "slug": "LFIV_230518",
+      "title": "LEY de Fomento a la Industria Vitivinícola",
+      "published_dof": "DOF 23/05/2018",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFIV_230518.pdf"
+    },
+    "LFLL": {
+      "slug": "LFLL",
+      "title": "LEY de Fomento para la Lectura y el Libro",
+      "published_dof": "DOF 24/07/2008",
+      "last_reform": "DOF 29/11/2023",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFLL.pdf"
+    },
+    "LFAAR": {
+      "slug": "LFAAR",
+      "title": "LEY de Fondos de Aseguramiento Agropecuario y Rural",
+      "published_dof": "DOF 13/05/2005",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFAAR.pdf"
+    },
+    "LFI": {
+      "slug": "LFI",
+      "title": "LEY de Fondos de Inversión",
+      "published_dof": "DOF 04/06/2001",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFI.pdf"
+    },
+    "LGeo": {
+      "slug": "LGeo",
+      "title": "LEY de Geotermia",
+      "published_dof": "DOF 18/03/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGeo.pdf"
+    },
+    "LICal_010720": {
+      "slug": "LICal_010720",
+      "title": "LEY de Infraestructura de la Calidad",
+      "published_dof": "DOF 01/07/2020",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LICal_010720.pdf"
+    },
+    "LIF_2027": {
+      "slug": "LIF_2027",
+      "title": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+      "published_dof": "DOF 13/11/2026",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIF_2027.pdf"
+    },
+    "LIF_2026": {
+      "slug": "LIF_2026",
+      "title": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+      "published_dof": "DOF 07/11/2025",
+      "last_reform": "DOF 13/11/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIF_2026.pdf"
+    },
+    "LIH": {
+      "slug": "LIH",
+      "title": "LEY de Ingresos sobre Hidrocarburos",
+      "published_dof": "DOF 11/08/2014",
+      "last_reform": "DOF 28/12/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIH.pdf"
+    },
+    "LIC": {
+      "slug": "LIC",
+      "title": "LEY de Instituciones de Crédito",
+      "published_dof": "DOF 18/07/1990",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIC.pdf"
+    },
+    "LISF": {
+      "slug": "LISF",
+      "title": "LEY de Instituciones de Seguros y de Fianzas",
+      "published_dof": "DOF 04/04/2013",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISF.pdf"
+    },
+    "LIE": {
+      "slug": "LIE",
+      "title": "LEY de Inversión Extranjera",
+      "published_dof": "DOF 27/12/1993",
+      "last_reform": "DOF 19/11/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIE.pdf"
+    },
+    "LANSI": {
+      "slug": "LANSI",
+      "title": "LEY de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos",
+      "published_dof": "DOF 11/08/2014",
+      "last_reform": "DOF 11/05/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LANSI.pdf"
+    },
+    "LCMM": {
+      "slug": "LCMM",
+      "title": "LEY de la Casa de Moneda de México",
+      "published_dof": "DOF 20/01/1986",
+      "last_reform": "DOF 11/05/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCMM.pdf"
+    },
+    "LCNBV": {
+      "slug": "LCNBV",
+      "title": "LEY de la Comisión Nacional Bancaria y de Valores",
+      "published_dof": "DOF 28/04/1995",
+      "last_reform": "DOF 11/05/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCNBV.pdf"
+    },
+    "LCNE": {
+      "slug": "LCNE",
+      "title": "LEY de la Comisión Nacional de Energía",
+      "published_dof": "DOF 18/03/2025",
+      "last_reform": "DOF 26/12/2025 Sentencia SCJN",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCNE.pdf"
+    },
+    "LCNDH": {
+      "slug": "LCNDH",
+      "title": "LEY de la Comisión Nacional de los Derechos Humanos",
+      "published_dof": "DOF 29/06/1992",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCNDH.pdf"
+    },
+    "LESS": {
+      "slug": "LESS",
+      "title": "LEY de la Economía Social y Solidaria",
+      "published_dof": "DOF 23/05/2012",
+      "last_reform": "DOF 16/04/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LESS.pdf"
+    },
+    "LEPECFE": {
+      "slug": "LEPECFE",
+      "title": "LEY de la Empresa Pública del Estado, Comisión Federal de Electricidad",
+      "published_dof": "DOF 18/03/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LEPECFE.pdf"
+    },
+    "LEPEPM": {
+      "slug": "LEPEPM",
+      "title": "LEY de la Empresa Pública del Estado, Petróleos Mexicanos",
+      "published_dof": "DOF 18/03/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LEPEPM.pdf"
+    },
+    "LFGR": {
+      "slug": "LFGR",
+      "title": "LEY de la Fiscalía General de la República",
+      "published_dof": "DOF 20/05/2021",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFGR.pdf"
+    },
+    "LGN": {
+      "slug": "LGN",
+      "title": "LEY de la Guardia Nacional",
+      "published_dof": "DOF 16/07/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGN.pdf"
+    },
+    "LPF": {
+      "slug": "LPF",
+      "title": "LEY de la Policía Federal",
+      "published_dof": "DOF 01/06/2009",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPF.pdf"
+    },
+    "LDPAM": {
+      "slug": "LDPAM",
+      "title": "LEY de los Derechos de las Personas Adultas Mayores",
+      "published_dof": "DOF 25/06/2002",
+      "last_reform": "DOF 14/06/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LDPAM.pdf"
+    },
+    "LHHEUM": {
+      "slug": "LHHEUM",
+      "title": "LEY de los Husos Horarios en los Estados Unidos Mexicanos",
+      "published_dof": "DOF 28/10/2022",
+      "last_reform": "DOF 29/11/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LHHEUM.pdf"
+    },
+    "LIGIE_2022": {
+      "slug": "LIGIE_2022",
+      "title": "LEY de los Impuestos Generales de Importación y de Exportación",
+      "published_dof": "DOF 07/06/2022",
+      "last_reform": "DOF 13/10/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIGIE_2022.pdf"
+    },
+    "LINS": {
+      "slug": "LINS",
+      "title": "LEY de los Institutos Nacionales de Salud",
+      "published_dof": "DOF 26/05/2000",
+      "last_reform": "DOF 11/05/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LINS.pdf"
+    },
+    "LSAR": {
+      "slug": "LSAR",
+      "title": "LEY de los Sistemas de Ahorro para el Retiro",
+      "published_dof": "DOF 23/05/1996",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSAR.pdf"
+    },
+    "LMigra": {
+      "slug": "LMigra",
+      "title": "LEY de Migración",
+      "published_dof": "DOF 25/05/2011",
+      "last_reform": "DOF 15/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMigra.pdf"
+    },
+    "LMin": {
+      "slug": "LMin",
+      "title": "LEY de Minería",
+      "published_dof": "DOF 26/06/1992",
+      "last_reform": "DOF 08/05/2023",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMin.pdf"
+    },
+    "53": {
+      "slug": "53",
+      "title": "LEY de Nacionalidad",
+      "published_dof": "DOF 23/01/1998",
+      "last_reform": "DOF 23/04/2012",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/53.pdf"
+    },
+    "LNCM": {
+      "slug": "LNCM",
+      "title": "LEY de Navegación y Comercio Marítimos",
+      "published_dof": "DOF 01/06/2006",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LNCM.pdf"
+    },
+    "LOPSRM": {
+      "slug": "LOPSRM",
+      "title": "LEY de Obras Públicas y Servicios Relacionados con las Mismas",
+      "published_dof": "DOF 04/01/2000",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOPSRM.pdf"
+    },
+    "57": {
+      "slug": "57",
+      "title": "LEY de Organizaciones Ganaderas",
+      "published_dof": "DOF 06/01/1999",
+      "last_reform": "DOF 09/04/2012",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/57.pdf"
+    },
+    "LPlan": {
+      "slug": "LPlan",
+      "title": "LEY de Planeación",
+      "published_dof": "DOF 05/01/1983",
+      "last_reform": "DOF 15/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPlan.pdf"
+    },
+    "LPTE": {
+      "slug": "LPTE",
+      "title": "LEY de Planeación y Transición Energética",
+      "published_dof": "DOF 18/03/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPTE.pdf"
+    },
+    "LPERC": {
+      "slug": "LPERC",
+      "title": "LEY de Premios, Estímulos y Recompensas Civiles",
+      "published_dof": "DOF 31/12/1975",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPERC.pdf"
+    },
+    "LPO": {
+      "slug": "LPO",
+      "title": "LEY de Productos Orgánicos",
+      "published_dof": "DOF 07/02/2006",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPO.pdf"
+    },
+    "LPAB": {
+      "slug": "LPAB",
+      "title": "LEY de Protección al Ahorro Bancario",
+      "published_dof": "DOF 19/01/1999",
+      "last_reform": "DOF 11/05/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPAB.pdf"
+    },
+    "63": {
+      "slug": "63",
+      "title": "LEY de Protección al Comercio y la Inversión de Normas Extranjeras que Contravengan el Derecho Internacional",
+      "published_dof": "DOF 23/10/1996",
+      "last_reform": "DOF 09/04/2012",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/63.pdf"
+    },
+    "LPEAM": {
+      "slug": "LPEAM",
+      "title": "LEY de Protección del Espacio Aéreo Mexicano",
+      "published_dof": "DOF 01/03/2023",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPEAM.pdf"
+    },
+    "LPDUSF": {
+      "slug": "LPDUSF",
+      "title": "LEY de Protección y Defensa al Usuario de Servicios Financieros",
+      "published_dof": "DOF 18/01/1999",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPDUSF.pdf"
+    },
+    "65_071220": {
+      "slug": "65_071220",
+      "title": "LEY de Puertos",
+      "published_dof": "DOF 19/07/1993",
+      "last_reform": "DOF 07/12/2020",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/65_071220.pdf"
+    },
+    "LRAM": {
+      "slug": "LRAM",
+      "title": "LEY de Recompensas de la Armada de México",
+      "published_dof": "DOF 14/01/1985",
+      "last_reform": "DOF 22/11/2021",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRAM.pdf"
+    },
+    "LRCDN": {
+      "slug": "LRCDN",
+      "title": "LEY de Responsabilidad Civil por Daños Nucleares",
+      "published_dof": "DOF 31/12/1974",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRCDN.pdf"
+    },
+    "LSInt_300519": {
+      "slug": "LSInt_300519",
+      "title": "LEY de Seguridad Interior",
+      "published_dof": "DOF 21/12/2017",
+      "last_reform": "DOF 30/05/2019 Sentencia SCJN",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSInt_300519.pdf"
+    },
+    "LSN": {
+      "slug": "LSN",
+      "title": "LEY de Seguridad Nacional",
+      "published_dof": "DOF 31/01/2005",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSN.pdf"
+    },
+    "LSP": {
+      "slug": "LSP",
+      "title": "LEY de Sistemas de Pagos",
+      "published_dof": "DOF 12/12/2002",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSP.pdf"
+    },
+    "70": {
+      "slug": "70",
+      "title": "LEY de Sociedades de Responsabilidad Limitada de Interés Público",
+      "published_dof": "DOF 31/08/1934",
+      "last_reform": "DOF 09/04/2012",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/70.pdf"
+    },
+    "71_240418": {
+      "slug": "71_240418",
+      "title": "LEY de Sociedades de Solidaridad Social",
+      "published_dof": "DOF 27/05/1976",
+      "last_reform": "DOF 24/04/2018",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/71_240418.pdf"
+    },
+    "LTF": {
+      "slug": "LTF",
+      "title": "LEY de Tesorería de la Federación",
+      "published_dof": "DOF 30/12/2015",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LTF.pdf"
+    },
+    "256": {
+      "slug": "256",
+      "title": "LEY de Transparencia y de Fomento a la Competencia en el Crédito Garantizado",
+      "published_dof": "DOF 30/12/2002",
+      "last_reform": "DOF 10/01/2014",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/256.pdf"
+    },
+    "LUC": {
+      "slug": "LUC",
+      "title": "LEY de Uniones de Crédito",
+      "published_dof": "DOF 20/08/2008",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LUC.pdf"
+    },
+    "LVZMM": {
+      "slug": "LVZMM",
+      "title": "LEY de Vertimientos en las Zonas Marinas Mexicanas",
+      "published_dof": "DOF 17/01/2014",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LVZMM.pdf"
+    },
+    "LVGC": {
+      "slug": "LVGC",
+      "title": "LEY de Vías Generales de Comunicación",
+      "published_dof": "DOF 19/02/1940",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LVGC.pdf"
+    },
+    "LViv": {
+      "slug": "LViv",
+      "title": "LEY de Vivienda",
+      "published_dof": "DOF 27/06/2006",
+      "last_reform": "DOF 29/04/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LViv.pdf"
+    },
+    "74": {
+      "slug": "74",
+      "title": "LEY del Banco de México",
+      "published_dof": "DOF 23/12/1993",
+      "last_reform": "DOF 10/01/2014",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf"
+    },
+    "75_100619": {
+      "slug": "75_100619",
+      "title": "LEY del Diario Oficial de la Federación y Gacetas Gubernamentales",
+      "published_dof": "DOF 24/12/1986",
+      "last_reform": "DOF 10/06/2019",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/75_100619.pdf"
+    },
+    "LFMPED": {
+      "slug": "LFMPED",
+      "title": "LEY del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo",
+      "published_dof": "DOF 11/08/2014",
+      "last_reform": "DOF 18/03/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFMPED.pdf"
+    },
+    "LIVA": {
+      "slug": "LIVA",
+      "title": "LEY del Impuesto al Valor Agregado",
+      "published_dof": "DOF 29/12/1978",
+      "last_reform": "DOF 12/11/2021",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf"
+    },
+    "LIEPS": {
+      "slug": "LIEPS",
+      "title": "LEY del Impuesto Especial sobre Producción y Servicios",
+      "published_dof": "DOF 30/12/1980",
+      "last_reform": "DOF 22/12/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIEPS.pdf"
+    },
+    "LISR": {
+      "slug": "LISR",
+      "title": "LEY del Impuesto sobre la Renta",
+      "published_dof": "DOF 11/12/2013",
+      "last_reform": "DOF 13/11/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+    },
+    "LISSFAM": {
+      "slug": "LISSFAM",
+      "title": "LEY del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas",
+      "published_dof": "DOF 09/07/2003",
+      "last_reform": "Notificación 15/01/2026 Sentencia SCJN",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISSFAM.pdf"
+    },
+    "LISSSTE": {
+      "slug": "LISSSTE",
+      "title": "LEY del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado",
+      "published_dof": "DOF 31/03/2007",
+      "last_reform": "DOF 15/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISSSTE.pdf"
+    },
+    "LIFNVT": {
+      "slug": "LIFNVT",
+      "title": "LEY del Instituto del Fondo Nacional de la Vivienda para los Trabajadores",
+      "published_dof": "DOF 24/04/1972",
+      "last_reform": "DOF 21/02/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIFNVT.pdf"
+    },
+    "LIFNCT": {
+      "slug": "LIFNCT",
+      "title": "LEY del Instituto del Fondo Nacional para el Consumo de los Trabajadores",
+      "published_dof": "DOF 24/04/2006",
+      "last_reform": "DOF 03/01/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIFNCT.pdf"
+    },
+    "LIMJ": {
+      "slug": "LIMJ",
+      "title": "LEY del Instituto Mexicano de la Juventud",
+      "published_dof": "DOF 06/01/1999",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIMJ.pdf"
+    },
+    "LINPI": {
+      "slug": "LINPI",
+      "title": "LEY del Instituto Nacional de los Pueblos Indígenas",
+      "published_dof": "DOF 04/12/2018",
+      "last_reform": "DOF 29/12/2023",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LINPI.pdf"
+    },
+    "LMV": {
+      "slug": "LMV",
+      "title": "LEY del Mercado de Valores",
+      "published_dof": "DOF 30/12/2005",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMV.pdf"
+    },
+    "269_200521": {
+      "slug": "269_200521",
+      "title": "LEY del Registro Público Vehicular",
+      "published_dof": "DOF 01/09/2004",
+      "last_reform": "DOF 20/05/2021",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/269_200521.pdf"
+    },
+    "LSE": {
+      "slug": "LSE",
+      "title": "LEY del Sector Eléctrico",
+      "published_dof": "DOF 18/03/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSE.pdf"
+    },
+    "LSH": {
+      "slug": "LSH",
+      "title": "LEY del Sector Hidrocarburos",
+      "published_dof": "DOF 18/03/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSH.pdf"
+    },
+    "LSS": {
+      "slug": "LSS",
+      "title": "LEY del Seguro Social",
+      "published_dof": "DOF 21/12/1995",
+      "last_reform": "DOF 15/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+    },
+    "93_041218": {
+      "slug": "93_041218",
+      "title": "LEY del Servicio de Administración Tributaria",
+      "published_dof": "DOF 15/12/1995",
+      "last_reform": "DOF 04/12/2018",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/93_041218.pdf"
+    },
+    "96_190418": {
+      "slug": "96_190418",
+      "title": "LEY del Servicio Exterior Mexicano",
+      "published_dof": "DOF 04/01/1994",
+      "last_reform": "DOF 19/04/2018",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/96_190418.pdf"
+    },
+    "LSM": {
+      "slug": "LSM",
+      "title": "LEY del Servicio Militar",
+      "published_dof": "DOF 11/09/1940",
+      "last_reform": "DOF 18/05/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSM.pdf"
+    },
+    "LSPM": {
+      "slug": "LSPM",
+      "title": "LEY del Servicio Postal Mexicano",
+      "published_dof": "DOF 24/12/1986",
+      "last_reform": "DOF 19/01/2023",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSPM.pdf"
+    },
+    "260": {
+      "slug": "260",
+      "title": "LEY del Servicio Profesional de Carrera en la Administración Pública Federal",
+      "published_dof": "DOF 10/04/2003",
+      "last_reform": "DOF 09/01/2006",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/260.pdf"
+    },
+    "LSNIEG": {
+      "slug": "LSNIEG",
+      "title": "LEY del Sistema Nacional de Información Estadística y Geográfica",
+      "published_dof": "DOF 16/04/2008",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSNIEG.pdf"
+    },
+    "LSNIIMSP": {
+      "slug": "LSNIIMSP",
+      "title": "LEY del Sistema Nacional de Investigación e Inteligencia en Materia de Seguridad Pública",
+      "published_dof": "DOF 16/07/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSNIIMSP.pdf"
+    },
+    "LSPREM": {
+      "slug": "LSPREM",
+      "title": "LEY del Sistema Público de Radiodifusión del Estado Mexicano",
+      "published_dof": "DOF 14/07/2014",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSPREM.pdf"
+    },
+    "LMTR": {
+      "slug": "LMTR",
+      "title": "LEY en Materia de Telecomunicaciones y Radiodifusión",
+      "published_dof": "DOF 16/07/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMTR.pdf"
+    },
+    "LFCDO": {
+      "slug": "LFCDO",
+      "title": "LEY Federal contra la Delincuencia Organizada",
+      "published_dof": "DOF 07/11/1996",
+      "last_reform": "DOF 28/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCDO.pdf"
+    },
+    "LFAFE": {
+      "slug": "LFAFE",
+      "title": "LEY Federal de Armas de Fuego y Explosivos",
+      "published_dof": "DOF 11/01/1972",
+      "last_reform": "DOF 29/05/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFAFE.pdf"
+    },
+    "LFAR": {
+      "slug": "LFAR",
+      "title": "LEY Federal de Austeridad Republicana",
+      "published_dof": "DOF 19/11/2019",
+      "last_reform": "DOF 16/04/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFAR.pdf"
+    },
+    "LFCA": {
+      "slug": "LFCA",
+      "title": "LEY Federal de Cine y el Audiovisual",
+      "published_dof": "DOF 22/05/2026",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCA.pdf"
+    },
+    "LFCE": {
+      "slug": "LFCE",
+      "title": "LEY Federal de Competencia Económica",
+      "published_dof": "DOF 23/05/2014",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCE.pdf"
+    },
+    "LFCPo_190521": {
+      "slug": "LFCPo_190521",
+      "title": "LEY Federal de Consulta Popular",
+      "published_dof": "DOF 14/03/2014",
+      "last_reform": "DOF 19/05/2021",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCPo_190521.pdf"
+    },
+    "105": {
+      "slug": "105",
+      "title": "LEY Federal de Correduría Pública",
+      "published_dof": "DOF 29/12/1992",
+      "last_reform": "DOF 09/04/2012",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/105.pdf"
+    },
+    "LFDEAPD": {
+      "slug": "LFDEAPD",
+      "title": "LEY Federal de Declaración Especial de Ausencia para Personas Desaparecidas",
+      "published_dof": "DOF 22/06/2018",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDEAPD.pdf"
+    },
+    "LFDefP": {
+      "slug": "LFDefP",
+      "title": "LEY Federal de Defensoría Pública",
+      "published_dof": "DOF 28/05/1998",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDefP.pdf"
+    },
+    "LFD": {
+      "slug": "LFD",
+      "title": "LEY Federal de Derechos",
+      "published_dof": "DOF 31/12/1981",
+      "last_reform": "DOF 13/11/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFD.pdf"
+    },
+    "136_300118": {
+      "slug": "136_300118",
+      "title": "LEY Federal de Deuda Pública",
+      "published_dof": "DOF 31/12/1976",
+      "last_reform": "DOF 30/01/2018",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/136_300118.pdf"
+    },
+    "LFFAOSC": {
+      "slug": "LFFAOSC",
+      "title": "LEY Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil",
+      "published_dof": "DOF 09/02/2004",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFFAOSC.pdf"
+    },
+    "109": {
+      "slug": "109",
+      "title": "LEY Federal de Juegos y Sorteos",
+      "published_dof": "DOF 31/12/1947",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/109.pdf"
+    },
+    "LFEP": {
+      "slug": "LFEP",
+      "title": "LEY Federal de las Entidades Paraestatales",
+      "published_dof": "DOF 14/05/1986",
+      "last_reform": "DOF 16/07/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFEP.pdf"
+    },
+    "LFDC": {
+      "slug": "LFDC",
+      "title": "LEY Federal de los Derechos del Contribuyente",
+      "published_dof": "DOF 23/06/2005",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDC.pdf"
+    },
+    "LFTSE": {
+      "slug": "LFTSE",
+      "title": "LEY Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional",
+      "published_dof": "DOF 28/12/1963",
+      "last_reform": "DOF 15/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFTSE.pdf"
+    },
+    "LFPRH": {
+      "slug": "LFPRH",
+      "title": "LEY Federal de Presupuesto y Responsabilidad Hacendaria",
+      "published_dof": "DOF 30/03/2006",
+      "last_reform": "DOF 09/04/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPRH.pdf"
+    },
+    "LFPA": {
+      "slug": "LFPA",
+      "title": "LEY Federal de Procedimiento Administrativo",
+      "published_dof": "DOF 04/08/1994",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPA.pdf"
+    },
+    "LFPCA": {
+      "slug": "LFPCA",
+      "title": "LEY Federal de Procedimiento Contencioso Administrativo",
+      "published_dof": "DOF 01/12/2005",
+      "last_reform": "DOF 09/06/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPCA.pdf"
+    },
+    "LFPCCS_110518": {
+      "slug": "LFPCCS_110518",
+      "title": "LEY Federal de Producción, Certificación y Comercio de Semillas",
+      "published_dof": "DOF 15/06/2007",
+      "last_reform": "DOF 11/05/2018",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPCCS_110518.pdf"
+    },
+    "LFPPI": {
+      "slug": "LFPPI",
+      "title": "LEY Federal de Protección a la Propiedad Industrial",
+      "published_dof": "DOF 01/07/2020",
+      "last_reform": "DOF 13/11/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf"
+    },
+    "LFPC": {
+      "slug": "LFPC",
+      "title": "LEY Federal de Protección al Consumidor",
+      "published_dof": "DOF 24/12/1992",
+      "last_reform": "DOF 23/12/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf"
+    },
+    "LFPDPPP": {
+      "slug": "LFPDPPP",
+      "title": "LEY Federal de Protección de Datos Personales en Posesión de los Particulares",
+      "published_dof": "DOF 20/03/2025",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf"
+    },
+    "LFPPCPCIA": {
+      "slug": "LFPPCPCIA",
+      "title": "Ley Federal de Protección del Patrimonio Cultural de los Pueblos y Comunidades Indígenas y Afromexicanas",
+      "published_dof": "DOF 17/01/2022",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPCPCIA.pdf"
+    },
+    "LFRemSP_190521": {
+      "slug": "LFRemSP_190521",
+      "title": "LEY Federal de Remuneraciones de los Servidores Públicos",
+      "published_dof": "DOF 19/05/2021",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRemSP_190521.pdf"
+    },
+    "LFRA": {
+      "slug": "LFRA",
+      "title": "LEY Federal de Responsabilidad Ambiental",
+      "published_dof": "DOF 07/06/2013",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRA.pdf"
+    },
+    "LFRPE": {
+      "slug": "LFRPE",
+      "title": "LEY Federal de Responsabilidad Patrimonial del Estado",
+      "published_dof": "DOF 31/12/2004",
+      "last_reform": "DOF 29/12/2023",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRPE.pdf"
+    },
+    "LFRSP": {
+      "slug": "LFRSP",
+      "title": "LEY Federal de Responsabilidades de los Servidores Públicos",
+      "published_dof": "DOF 31/12/1982",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRSP.pdf"
+    },
+    "LFRM": {
+      "slug": "LFRM",
+      "title": "LEY Federal de Revocación de Mandato",
+      "published_dof": "DOF 14/09/2021",
+      "last_reform": "DOF 26/09/2022 Sentencia SCJN",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRM.pdf"
+    },
+    "LFSA": {
+      "slug": "LFSA",
+      "title": "LEY Federal de Sanidad Animal",
+      "published_dof": "DOF 25/07/2007",
+      "last_reform": "DOF 21/05/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFSA.pdf"
+    },
+    "LFSV": {
+      "slug": "LFSV",
+      "title": "LEY Federal de Sanidad Vegetal",
+      "published_dof": "DOF 05/01/1994",
+      "last_reform": "DOF 11/05/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFSV.pdf"
+    },
+    "LFSP": {
+      "slug": "LFSP",
+      "title": "LEY Federal de Seguridad Privada",
+      "published_dof": "DOF 06/07/2006",
+      "last_reform": "DOF 17/10/2011",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFSP.pdf"
+    },
+    "LFVV": {
+      "slug": "LFVV",
+      "title": "LEY Federal de Variedades Vegetales",
+      "published_dof": "DOF 25/10/1996",
+      "last_reform": "DOF 11/05/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFVV.pdf"
+    },
+    "LFZEE": {
+      "slug": "LFZEE",
+      "title": "LEY Federal de Zonas Económicas Especiales",
+      "published_dof": "DOF 01/06/2016",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFZEE.pdf"
+    },
+    "LFDA": {
+      "slug": "LFDA",
+      "title": "LEY Federal del Derecho de Autor",
+      "published_dof": "DOF 24/12/1996",
+      "last_reform": "DOF 14/05/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf"
+    },
+    "LFISAN": {
+      "slug": "LFISAN",
+      "title": "LEY Federal del Impuesto sobre Automóviles Nuevos",
+      "published_dof": "DOF 30/12/1996",
+      "last_reform": "DOF 28/12/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFISAN.pdf"
+    },
+    "124": {
+      "slug": "124",
+      "title": "LEY Federal del Mar",
+      "published_dof": "DOF 08/01/1986",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/124.pdf"
+    },
+    "LFT": {
+      "slug": "LFT",
+      "title": "LEY Federal del Trabajo",
+      "published_dof": "DOF 01/04/1970",
+      "last_reform": "DOF 14/05/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+    },
+    "LFCPQ": {
+      "slug": "LFCPQ",
+      "title": "LEY Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos",
+      "published_dof": "DOF 26/12/1997",
+      "last_reform": "DOF 03/05/2023",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCPQ.pdf"
+    },
+    "LFCSQ": {
+      "slug": "LFCSQ",
+      "title": "LEY Federal para el Control de Sustancias Químicas Susceptibles de Desvío para la Fabricación de Armas Químicas",
+      "published_dof": "DOF 09/06/2009",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCSQ.pdf"
+    },
+    "LFFMAA": {
+      "slug": "LFFMAA",
+      "title": "LEY Federal para el Fomento de la Microindustria y la Actividad Artesanal",
+      "published_dof": "DOF 26/01/1988",
+      "last_reform": "DOF 27/03/2023",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFFMAA.pdf"
+    },
+    "LFFPMN_130420": {
+      "slug": "LFFPMN_130420",
+      "title": "LEY Federal para el Fomento y Protección del Maíz Nativo",
+      "published_dof": "DOF 13/04/2020",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFFPMN_130420.pdf"
+    },
+    "LFAEBSP": {
+      "slug": "LFAEBSP",
+      "title": "LEY Federal para la Administración y Enajenación de Bienes del Sector Público",
+      "published_dof": "DOF 19/12/2002",
+      "last_reform": "DOF 30/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFAEBSP.pdf"
+    },
+    "LFPIORPI": {
+      "slug": "LFPIORPI",
+      "title": "LEY Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita",
+      "published_dof": "DOF 17/10/2012",
+      "last_reform": "DOF 16/07/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPIORPI.pdf"
+    },
+    "LFPPIPP_200521": {
+      "slug": "LFPPIPP_200521",
+      "title": "LEY Federal para la Protección a Personas que Intervienen en el Procedimiento Penal",
+      "published_dof": "DOF 08/06/2012",
+      "last_reform": "DOF 20/05/2021",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPIPP_200521.pdf"
+    },
+    "LFPED": {
+      "slug": "LFPED",
+      "title": "LEY Federal para Prevenir y Eliminar la Discriminación",
+      "published_dof": "DOF 11/06/2003",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPED.pdf"
+    },
+    "LFPSDMH": {
+      "slug": "LFPSDMH",
+      "title": "LEY Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos",
+      "published_dof": "DOF 12/01/2016",
+      "last_reform": "DOF 12/11/2021",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPSDMH.pdf"
+    },
+    "LFMZAAH": {
+      "slug": "LFMZAAH",
+      "title": "LEY Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos",
+      "published_dof": "DOF 06/05/1972",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFMZAAH.pdf"
+    },
+    "LGAMVLV": {
+      "slug": "LGAMVLV",
+      "title": "LEY General de Acceso de las Mujeres a una Vida Libre de Violencias",
+      "published_dof": "DOF 01/02/2007",
+      "last_reform": "DOF 15/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGAMVLV.pdf"
+    },
+    "LGAg": {
+      "slug": "LGAg",
+      "title": "LEY General de Aguas",
+      "published_dof": "DOF 11/12/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGAg.pdf"
+    },
+    "LGA": {
+      "slug": "LGA",
+      "title": "LEY General de Archivos",
+      "published_dof": "DOF 15/06/2018",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGA.pdf"
+    },
+    "LGAHOTDU": {
+      "slug": "LGAHOTDU",
+      "title": "LEY General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano",
+      "published_dof": "DOF 28/11/2016",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGAHOTDU.pdf"
+    },
+    "LGB": {
+      "slug": "LGB",
+      "title": "LEY General de Bibliotecas",
+      "published_dof": "DOF 01/06/2021",
+      "last_reform": "DOF 29/11/2023",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGB.pdf"
+    },
+    "LGBN": {
+      "slug": "LGBN",
+      "title": "LEY General de Bienes Nacionales",
+      "published_dof": "DOF 20/05/2004",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGBN.pdf"
+    },
+    "LGCC": {
+      "slug": "LGCC",
+      "title": "LEY General de Cambio Climático",
+      "published_dof": "DOF 06/06/2012",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGCC.pdf"
+    },
+    "LGCS": {
+      "slug": "LGCS",
+      "title": "LEY General de Comunicación Social",
+      "published_dof": "DOF 11/05/2018",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGCS.pdf"
+    },
+    "LGCG": {
+      "slug": "LGCG",
+      "title": "LEY General de Contabilidad Gubernamental",
+      "published_dof": "DOF 31/12/2008",
+      "last_reform": "DOF 14/05/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGCG.pdf"
+    },
+    "LGCFD": {
+      "slug": "LGCFD",
+      "title": "LEY General de Cultura Física y Deporte",
+      "published_dof": "DOF 07/06/2013",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGCFD.pdf"
+    },
+    "LGCDC": {
+      "slug": "LGCDC",
+      "title": "LEY General de Cultura y Derechos Culturales",
+      "published_dof": "DOF 19/06/2017",
+      "last_reform": "DOF 15/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGCDC.pdf"
+    },
+    "LGDLPI": {
+      "slug": "LGDLPI",
+      "title": "LEY General de Derechos Lingüísticos de los Pueblos Indígenas",
+      "published_dof": "DOF 13/03/2003",
+      "last_reform": "DOF 18/10/2023",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDLPI.pdf"
+    },
+    "LGDFS": {
+      "slug": "LGDFS",
+      "title": "LEY General de Desarrollo Forestal Sustentable",
+      "published_dof": "DOF 05/06/2018",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDFS.pdf"
+    },
+    "LGDS": {
+      "slug": "LGDS",
+      "title": "LEY General de Desarrollo Social",
+      "published_dof": "DOF 20/01/2004",
+      "last_reform": "DOF 15/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDS.pdf"
+    },
+    "LGEC": {
+      "slug": "LGEC",
+      "title": "LEY General de Economía Circular",
+      "published_dof": "DOF 19/01/2026",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGEC.pdf"
+    },
+    "LGE": {
+      "slug": "LGE",
+      "title": "LEY General de Educación",
+      "published_dof": "DOF 30/09/2019",
+      "last_reform": "DOF 15/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGE.pdf"
+    },
+    "LGES_200421": {
+      "slug": "LGES_200421",
+      "title": "LEY General de Educación Superior",
+      "published_dof": "DOF 20/04/2021",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGES_200421.pdf"
+    },
+    "LGIPE": {
+      "slug": "LGIPE",
+      "title": "LEY General de Instituciones y Procedimientos Electorales",
+      "published_dof": "DOF 23/05/2014",
+      "last_reform": "DOF 02/06/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPE.pdf"
+    },
+    "LGAAS": {
+      "slug": "LGAAS",
+      "title": "LEY General de la Alimentación Adecuada y Sostenible",
+      "published_dof": "DOF 17/04/2024",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGAAS.pdf"
+    },
+    "LGDNNA": {
+      "slug": "LGDNNA",
+      "title": "LEY General de los Derechos de Niñas, Niños y Adolescentes",
+      "published_dof": "DOF 04/12/2014",
+      "last_reform": "DOF 15/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDNNA.pdf"
+    },
+    "LGMIME": {
+      "slug": "LGMIME",
+      "title": "LEY General de los Medios de Impugnación en Materia Electoral",
+      "published_dof": "DOF 02/03/2023",
+      "last_reform": "DOF 24/11/2023 Sentencia SCJN",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMIME.pdf"
+    },
+    "LGMASC": {
+      "slug": "LGMASC",
+      "title": "LEY General de Mecanismos Alternativos de Solución de Controversias",
+      "published_dof": "DOF 26/01/2024",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMASC.pdf"
+    },
+    "LGMSV": {
+      "slug": "LGMSV",
+      "title": "LEY General de Movilidad y Seguridad Vial",
+      "published_dof": "DOF 17/05/2022",
+      "last_reform": "DOF 29/12/2023",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMSV.pdf"
+    },
+    "LGOAAC": {
+      "slug": "LGOAAC",
+      "title": "LEY General de Organizaciones y Actividades Auxiliares del Crédito",
+      "published_dof": "DOF 14/01/1985",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGOAAC.pdf"
+    },
+    "LGPP": {
+      "slug": "LGPP",
+      "title": "LEY General de Partidos Políticos",
+      "published_dof": "DOF 23/05/2014",
+      "last_reform": "DOF 24/11/2023 Sentencia SCJN",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPP.pdf"
+    },
+    "LGPAS": {
+      "slug": "LGPAS",
+      "title": "LEY General de Pesca y Acuacultura Sustentables",
+      "published_dof": "DOF 24/07/2007",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPAS.pdf"
+    },
+    "LGP": {
+      "slug": "LGP",
+      "title": "LEY General de Población",
+      "published_dof": "DOF 07/01/1974",
+      "last_reform": "DOF 16/07/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGP.pdf"
+    },
+    "LGPSACDII": {
+      "slug": "LGPSACDII",
+      "title": "LEY General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil",
+      "published_dof": "DOF 24/10/2011",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPSACDII.pdf"
+    },
+    "LGPC": {
+      "slug": "LGPC",
+      "title": "LEY General de Protección Civil",
+      "published_dof": "DOF 06/06/2012",
+      "last_reform": "DOF 21/12/2023",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPC.pdf"
+    },
+    "LGPDPPSO": {
+      "slug": "LGPDPPSO",
+      "title": "LEY General de Protección de Datos Personales en Posesión de Sujetos Obligados",
+      "published_dof": "DOF 20/03/2025",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPDPPSO.pdf"
+    },
+    "LGRA": {
+      "slug": "LGRA",
+      "title": "LEY General de Responsabilidades Administrativas",
+      "published_dof": "DOF 18/07/2016",
+      "last_reform": "DOF 15/12/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGRA.pdf"
+    },
+    "LGS": {
+      "slug": "LGS",
+      "title": "LEY General de Salud",
+      "published_dof": "DOF 07/02/1984",
+      "last_reform": "DOF 15/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGS.pdf"
+    },
+    "LGSC": {
+      "slug": "LGSC",
+      "title": "LEY General de Sociedades Cooperativas",
+      "published_dof": "DOF 03/08/1994",
+      "last_reform": "DOF 16/04/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSC.pdf"
+    },
+    "LGSM": {
+      "slug": "LGSM",
+      "title": "LEY General de Sociedades Mercantiles",
+      "published_dof": "DOF 04/08/1934",
+      "last_reform": "DOF 26/12/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSM.pdf"
+    },
+    "LGTOC": {
+      "slug": "LGTOC",
+      "title": "LEY General de Títulos y Operaciones de Crédito",
+      "published_dof": "DOF 27/08/1932",
+      "last_reform": "DOF 26/03/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGTOC.pdf"
+    },
+    "LGTAIP": {
+      "slug": "LGTAIP",
+      "title": "LEY General de Transparencia y Acceso a la Información Pública",
+      "published_dof": "DOF 20/03/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGTAIP.pdf"
+    },
+    "LGT": {
+      "slug": "LGT",
+      "title": "LEY General de Turismo",
+      "published_dof": "DOF 17/06/2009",
+      "last_reform": "DOF 13/11/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGT.pdf"
+    },
+    "LGV": {
+      "slug": "LGV",
+      "title": "LEY General de Víctimas",
+      "published_dof": "DOF 09/01/2013",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGV.pdf"
+    },
+    "LGVS": {
+      "slug": "LGVS",
+      "title": "LEY General de Vida Silvestre",
+      "published_dof": "DOF 03/07/2000",
+      "last_reform": "DOF 16/07/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGVS.pdf"
+    },
+    "LGEEPA": {
+      "slug": "LGEEPA",
+      "title": "LEY General del Equilibrio Ecológico y la Protección al Ambiente",
+      "published_dof": "DOF 28/01/1988",
+      "last_reform": "DOF 19/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGEEPA.pdf"
+    },
+    "LGSMIME": {
+      "slug": "LGSMIME",
+      "title": "LEY General del Sistema de Medios de Impugnación en Materia Electoral",
+      "published_dof": "DOF 22/11/1996",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSMIME.pdf"
+    },
+    "LGSNA_200521": {
+      "slug": "LGSNA_200521",
+      "title": "LEY General del Sistema Nacional Anticorrupción",
+      "published_dof": "DOF 18/07/2016",
+      "last_reform": "DOF 20/05/2021",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSNA_200521.pdf"
+    },
+    "LGSNSP": {
+      "slug": "LGSNSP",
+      "title": "LEY General del Sistema Nacional de Seguridad Pública",
+      "published_dof": "DOF 16/07/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSNSP.pdf"
+    },
+    "LGSCMM_300919": {
+      "slug": "LGSCMM_300919",
+      "title": "LEY General del Sistema para la Carrera de las Maestras y los Maestros",
+      "published_dof": "DOF 30/09/2019",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSCMM_300919.pdf"
+    },
+    "LGMDE_200521": {
+      "slug": "LGMDE_200521",
+      "title": "LEY General en Materia de Delitos Electorales",
+      "published_dof": "DOF 23/05/2014",
+      "last_reform": "DOF 20/05/2021",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMDE_200521.pdf"
+    },
+    "LGMDFP": {
+      "slug": "LGMDFP",
+      "title": "LEY General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas",
+      "published_dof": "DOF 17/11/2017",
+      "last_reform": "DOF 16/07/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMDFP.pdf"
+    },
+    "LGMHCTI": {
+      "slug": "LGMHCTI",
+      "title": "LEY General en materia de Humanidades, Ciencias, Tecnologías e Innovación",
+      "published_dof": "DOF 08/05/2023",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMHCTI.pdf"
+    },
+    "LGCT": {
+      "slug": "LGCT",
+      "title": "LEY General para el Control del Tabaco",
+      "published_dof": "DOF 30/05/2008",
+      "last_reform": "DOF 17/02/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGCT.pdf"
+    },
+    "LGFACR": {
+      "slug": "LGFACR",
+      "title": "LEY General para el Fortalecimiento y Armonización Catastral y Registral",
+      "published_dof": "DOF 23/10/2026",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGFACR.pdf"
+    },
+    "LGAPPCEA_270516": {
+      "slug": "LGAPPCEA_270516",
+      "title": "LEY General para la Atención y Protección a Personas con la Condición del Espectro Autista",
+      "published_dof": "DOF 30/04/2015",
+      "last_reform": "DOF 27/05/2016",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGAPPCEA_270516.pdf"
+    },
+    "LGDOCIA_070121": {
+      "slug": "LGDOCIA_070121",
+      "title": "LEY General para la Detección Oportuna del Cáncer en la Infancia y la Adolescencia",
+      "published_dof": "DOF 07/01/2021",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDOCIA_070121.pdf"
+    },
+    "LGISMH": {
+      "slug": "LGISMH",
+      "title": "LEY General para la Igualdad Sustantiva entre Mujeres y Hombres",
+      "published_dof": "DOF 02/08/2006",
+      "last_reform": "DOF 15/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGISMH.pdf"
+    },
+    "LGIPD": {
+      "slug": "LGIPD",
+      "title": "LEY General para la Inclusión de las Personas con Discapacidad",
+      "published_dof": "DOF 30/05/2011",
+      "last_reform": "DOF 14/06/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPD.pdf"
+    },
+    "LGPSVD_040521": {
+      "slug": "LGPSVD_040521",
+      "title": "LEY General para la Prevención Social de la Violencia y la Delincuencia",
+      "published_dof": "DOF 24/01/2012",
+      "last_reform": "DOF 04/05/2021",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPSVD_040521.pdf"
+    },
+    "LGPGIR": {
+      "slug": "LGPGIR",
+      "title": "LEY General para la Prevención y Gestión Integral de los Residuos",
+      "published_dof": "DOF 08/10/2003",
+      "last_reform": "DOF 19/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPGIR.pdf"
+    },
+    "LGPIST": {
+      "slug": "LGPIST",
+      "title": "LEY General para Prevenir, Investigar y Sancionar la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes",
+      "published_dof": "DOF 26/06/2017",
+      "last_reform": "DOF 28/04/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPIST.pdf"
+    },
+    "LGPISDME": {
+      "slug": "LGPISDME",
+      "title": "Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos",
+      "published_dof": "DOF 28/11/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPISDME.pdf"
+    },
+    "LGPSEDMTP": {
+      "slug": "LGPSEDMTP",
+      "title": "LEY General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos",
+      "published_dof": "DOF 14/06/2012",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPSEDMTP.pdf"
+    },
+    "LGPSDMS_200521": {
+      "slug": "LGPSDMS_200521",
+      "title": "LEY General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos",
+      "published_dof": "DOF 30/11/2010",
+      "last_reform": "DOF 20/05/2021",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPSDMS_200521.pdf"
+    },
+    "LMEUM": {
+      "slug": "LMEUM",
+      "title": "LEY Monetaria de los Estados Unidos Mexicanos",
+      "published_dof": "DOF 27/07/1931",
+      "last_reform": "DOF 19/01/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMEUM.pdf"
+    },
+    "LNEP": {
+      "slug": "LNEP",
+      "title": "LEY Nacional de Ejecución Penal",
+      "published_dof": "DOF 16/06/2016",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LNEP.pdf"
+    },
+    "LNED": {
+      "slug": "LNED",
+      "title": "LEY Nacional de Extinción de Dominio",
+      "published_dof": "DOF 09/08/2019",
+      "last_reform": "DOF 28/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LNED.pdf"
+    },
+    "LNMASCMP": {
+      "slug": "LNMASCMP",
+      "title": "LEY Nacional de Mecanismos Alternativos de Solución de Controversias en Materia Penal",
+      "published_dof": "DOF 29/12/2014",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LNMASCMP.pdf"
+    },
+    "LNRD_270519": {
+      "slug": "LNRD_270519",
+      "title": "LEY Nacional del Registro de Detenciones",
+      "published_dof": "DOF 27/05/2019",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LNRD_270519.pdf"
+    },
+    "LNSIJPA": {
+      "slug": "LNSIJPA",
+      "title": "LEY Nacional del Sistema Integral de Justicia Penal para Adolescentes",
+      "published_dof": "DOF 16/06/2016",
+      "last_reform": "DOF 20/12/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LNSIJPA.pdf"
+    },
+    "LNETB": {
+      "slug": "LNETB",
+      "title": "LEY Nacional para Eliminar Trámites Burocráticos",
+      "published_dof": "DOF 16/07/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LNETB.pdf"
+    },
+    "LNUF": {
+      "slug": "LNUF",
+      "title": "LEY Nacional sobre el Uso de la Fuerza",
+      "published_dof": "DOF 27/05/2019",
+      "last_reform": "DOF 24/01/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LNUF.pdf"
+    },
+    "LOAPF": {
+      "slug": "LOAPF",
+      "title": "LEY Orgánica de la Administración Pública Federal",
+      "published_dof": "DOF 29/12/1976",
+      "last_reform": "DOF 07/05/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOAPF.pdf"
+    },
+    "LOAM": {
+      "slug": "LOAM",
+      "title": "LEY Orgánica de la Armada de México",
+      "published_dof": "DOF 07/11/2025",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOAM.pdf"
+    },
+    "LOPDC": {
+      "slug": "LOPDC",
+      "title": "LEY Orgánica de la Procuraduría de la Defensa del Contribuyente",
+      "published_dof": "DOF 04/09/2006",
+      "last_reform": "DOF 11/05/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOPDC.pdf"
+    },
+    "LOPGJDF": {
+      "slug": "LOPGJDF",
+      "title": "LEY Orgánica de la Procuraduría General de Justicia del Distrito Federal",
+      "published_dof": "DOF 20/06/2011",
+      "last_reform": "DOF 24/02/2012",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOPGJDF.pdf"
+    },
+    "LOUAAAN": {
+      "slug": "LOUAAAN",
+      "title": "LEY Orgánica de la Universidad Autónoma Agraria Antonio Narro",
+      "published_dof": "DOF 26/04/2006",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOUAAAN.pdf"
+    },
+    "157": {
+      "slug": "157",
+      "title": "LEY Orgánica de la Universidad Autónoma Metropolitana",
+      "published_dof": "DOF 17/12/1973",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/157.pdf"
+    },
+    "158": {
+      "slug": "158",
+      "title": "LEY Orgánica de la Universidad Nacional Autónoma de México",
+      "published_dof": "DOF 06/01/1945",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/158.pdf"
+    },
+    "159": {
+      "slug": "159",
+      "title": "LEY Orgánica de los Tribunales Agrarios",
+      "published_dof": "DOF 26/02/1992",
+      "last_reform": "DOF 23/01/1998",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/159.pdf"
+    },
+    "162": {
+      "slug": "162",
+      "title": "LEY Orgánica de Nacional Financiera",
+      "published_dof": "DOF 26/12/1986",
+      "last_reform": "DOF 10/01/2014",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/162.pdf"
+    },
+    "LOSHF": {
+      "slug": "LOSHF",
+      "title": "LEY Orgánica de Sociedad Hipotecaria Federal",
+      "published_dof": "DOF 11/10/2001",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOSHF.pdf"
+    },
+    "164_190719": {
+      "slug": "164_190719",
+      "title": "LEY Orgánica del Banco del Bienestar",
+      "published_dof": "DOF 01/06/2001",
+      "last_reform": "DOF 19/07/2019",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/164_190719.pdf"
+    },
+    "LOBNCE": {
+      "slug": "LOBNCE",
+      "title": "LEY Orgánica del Banco Nacional de Comercio Exterior",
+      "published_dof": "DOF 20/01/1986",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOBNCE.pdf"
+    },
+    "LOBNOSP": {
+      "slug": "LOBNOSP",
+      "title": "LEY Orgánica del Banco Nacional de Obras y Servicios Públicos",
+      "published_dof": "DOF 20/01/1986",
+      "last_reform": "DOF 01/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOBNOSP.pdf"
+    },
+    "167": {
+      "slug": "167",
+      "title": "LEY Orgánica del Banco Nacional del Ejército, Fuerza Aérea y Armada",
+      "published_dof": "DOF 13/01/1986",
+      "last_reform": "DOF 10/01/2014",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/167.pdf"
+    },
+    "LOCFCRL_060120": {
+      "slug": "LOCFCRL_060120",
+      "title": "LEY Orgánica del Centro Federal de Conciliación y Registro Laboral",
+      "published_dof": "DOF 06/01/2020",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOCFCRL_060120.pdf"
+    },
+    "LOCGEUM": {
+      "slug": "LOCGEUM",
+      "title": "LEY Orgánica del Congreso General de los Estados Unidos Mexicanos",
+      "published_dof": "DOF 03/09/1999",
+      "last_reform": "DOF 07/07/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOCGEUM.pdf"
+    },
+    "LOEFAM": {
+      "slug": "LOEFAM",
+      "title": "LEY Orgánica del Ejército y Fuerza Aérea Mexicanos",
+      "published_dof": "DOF 26/12/1986",
+      "last_reform": "DOF 16/07/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOEFAM.pdf"
+    },
+    "170_171215": {
+      "slug": "170_171215",
+      "title": "LEY Orgánica del Instituto Nacional de Antropología e Historia",
+      "published_dof": "DOF 03/02/1939",
+      "last_reform": "DOF 17/12/2015",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/170_171215.pdf"
+    },
+    "171": {
+      "slug": "171",
+      "title": "LEY Orgánica del Instituto Politécnico Nacional",
+      "published_dof": "DOF 29/12/1981",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/171.pdf"
+    },
+    "LOPJF": {
+      "slug": "LOPJF",
+      "title": "LEY Orgánica del Poder Judicial de la Federación",
+      "published_dof": "DOF 20/12/2024",
+      "last_reform": "DOF 28/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOPJF.pdf"
+    },
+    "LOSCM": {
+      "slug": "LOSCM",
+      "title": "LEY Orgánica del Seminario de Cultura Mexicana",
+      "published_dof": "DOF 31/12/1949",
+      "last_reform": "DOF 11/05/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOSCM.pdf"
+    },
+    "LOTFJA": {
+      "slug": "LOTFJA",
+      "title": "LEY Orgánica del Tribunal Federal de Justicia Administrativa",
+      "published_dof": "DOF 18/07/2016",
+      "last_reform": "DOF 16/10/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOTFJA.pdf"
+    },
+    "176_210618": {
+      "slug": "176_210618",
+      "title": "LEY para Conservar la Neutralidad del País",
+      "published_dof": "DOF 10/11/1939",
+      "last_reform": "DOF 21/06/2018",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/176_210618.pdf"
+    },
+    "LDVUMA_301216": {
+      "slug": "LDVUMA_301216",
+      "title": "LEY para Determinar el Valor de la Unidad de Medida y Actualización",
+      "published_dof": "DOF 30/12/2016",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LDVUMA_301216.pdf"
+    },
+    "LDCMPME": {
+      "slug": "LDCMPME",
+      "title": "LEY para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa",
+      "published_dof": "DOF 30/12/2002",
+      "last_reform": "DOF 20/10/2023",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LDCMPME.pdf"
+    },
+    "177": {
+      "slug": "177",
+      "title": "LEY para el Diálogo, la Conciliación y la Paz Digna en Chiapas",
+      "published_dof": "DOF 11/03/1995",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/177.pdf"
+    },
+    "LFIIEDB": {
+      "slug": "LFIIEDB",
+      "title": "LEY para el Fomento de la Inversión en Infraestructura Estratégica para el Desarrollo con Bienestar",
+      "published_dof": "DOF 09/04/2026",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFIIEDB.pdf"
+    },
+    "LUPDECR": {
+      "slug": "LUPDECR",
+      "title": "LEY para el uso y protección de la denominación y del emblema de la Cruz Roja",
+      "published_dof": "DOF 23/03/2007",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LUPDECR.pdf"
+    },
+    "LIISPCEN": {
+      "slug": "LIISPCEN",
+      "title": "LEY para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional",
+      "published_dof": "DOF 06/05/2015",
+      "last_reform": "DOF 17/04/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIISPCEN.pdf"
+    },
+    "268": {
+      "slug": "268",
+      "title": "LEY para la Comprobación, Ajuste y Cómputo de Servicios de la Armada de México",
+      "published_dof": "DOF 14/06/2004",
+      "last_reform": "DOF 12/06/2009",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/268.pdf"
+    },
+    "LCACSEFAM": {
+      "slug": "LCACSEFAM",
+      "title": "LEY para la Comprobación, Ajuste y Cómputo de Servicios en el Ejército y Fuerza Aérea Mexicanos",
+      "published_dof": "DOF 09/02/2006",
+      "last_reform": "DOF 03/05/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCACSEFAM.pdf"
+    },
+    "LPPDDHP": {
+      "slug": "LPPDDHP",
+      "title": "LEY para la Protección de Personas Defensoras de Derechos Humanos y Periodistas",
+      "published_dof": "DOF 25/06/2012",
+      "last_reform": "DOF 28/04/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPPDDHP.pdf"
+    },
+    "LTPCPIMCP": {
+      "slug": "LTPCPIMCP",
+      "title": "LEY para la Transparencia, Prevención y Combate de Prácticas Indebidas en Materia de Contratación de Publicidad",
+      "published_dof": "DOF 03/06/2021",
+      "last_reform": "DOF 22/12/2023 Sentencia SCJN",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LTPCPIMCP.pdf"
+    },
+    "LTOSF": {
+      "slug": "LTOSF",
+      "title": "LEY para la Transparencia y Ordenamiento de los Servicios Financieros",
+      "published_dof": "DOF 15/06/2007",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LTOSF.pdf"
+    },
+    "LRASCAP": {
+      "slug": "LRASCAP",
+      "title": "LEY para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo",
+      "published_dof": "DOF 13/08/2009",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRASCAP.pdf"
+    },
+    "LRAF": {
+      "slug": "LRAF",
+      "title": "LEY para Regular las Agrupaciones Financieras",
+      "published_dof": "DOF 10/01/2014",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRAF.pdf"
+    },
+    "LRITF": {
+      "slug": "LRITF",
+      "title": "LEY para Regular las Instituciones de Tecnología Financiera",
+      "published_dof": "DOF 09/03/2018",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRITF.pdf"
+    },
+    "LRSIC": {
+      "slug": "LRSIC",
+      "title": "LEY para Regular las Sociedades de Información Crediticia",
+      "published_dof": "DOF 15/01/2002",
+      "last_reform": "DOF 24/01/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRSIC.pdf"
+    },
+    "187_291214": {
+      "slug": "187_291214",
+      "title": "LEY que Aprueba la Adhesión de México al Convenio Constitutivo del Banco de Desarrollo del Caribe y su Ejecución",
+      "published_dof": "DOF 05/01/1982",
+      "last_reform": "DOF 29/12/2014",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/187_291214.pdf"
+    },
+    "192": {
+      "slug": "192",
+      "title": "LEY que Crea el Fondo de Garantía y Fomento para la Agricultura, Ganadería y Avicultura",
+      "published_dof": "DOF 31/12/1954",
+      "last_reform": "DOF 09/04/2012",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/192.pdf"
+    },
+    "193_171215": {
+      "slug": "193_171215",
+      "title": "LEY que crea el Instituto Nacional de Bellas Artes y Literatura",
+      "published_dof": "DOF 31/12/1946",
+      "last_reform": "DOF 17/12/2015",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/193_171215.pdf"
+    },
+    "LAEM": {
+      "slug": "LAEM",
+      "title": "LEY que crea la Agencia Espacial Mexicana",
+      "published_dof": "DOF 30/07/2010",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAEM.pdf"
+    },
+    "195": {
+      "slug": "195",
+      "title": "LEY que crea la Universidad Autónoma Chapingo",
+      "published_dof": "DOF 30/12/1974",
+      "last_reform": "DOF 30/12/1977",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/195.pdf"
+    },
+    "196": {
+      "slug": "196",
+      "title": "LEY que Crea la Universidad del Ejército y Fuerza Aérea",
+      "published_dof": "DOF 29/12/1975",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/196.pdf"
+    },
+    "197": {
+      "slug": "197",
+      "title": "LEY que Declara Reservas Mineras Nacionales los Yacimientos de Uranio, Torio y las demás Substancias de las cuales se Obtengan Isótopos Hendibles que puedan Producir Energía Nuclear",
+      "published_dof": "DOF 26/01/1950",
+      "last_reform": "DOF 12/01/1972",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/197.pdf"
+    },
+    "LCCAIF": {
+      "slug": "LCCAIF",
+      "title": "LEY que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento",
+      "published_dof": "DOF 31/12/1960",
+      "last_reform": "DOF 06/06/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCCAIF.pdf"
+    },
+    "200_291214": {
+      "slug": "200_291214",
+      "title": "LEY que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo",
+      "published_dof": "DOF 19/12/1959",
+      "last_reform": "DOF 29/12/2014",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/200_291214.pdf"
+    },
+    "202": {
+      "slug": "202",
+      "title": "LEY Reglamentaria de la Fracción V del Artículo 76 de la Constitución General de la República",
+      "published_dof": "DOF 29/12/1978",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/202.pdf"
+    },
+    "LRArt76_fracVI": {
+      "slug": "LRArt76_fracVI",
+      "title": "LEY Reglamentaria de la fracción VI del artículo 76 de la Constitución Política de los Estados Unidos Mexicanos",
+      "published_dof": "DOF 31/08/2007",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRArt76_fracVI.pdf"
+    },
+    "LRFXIIIB_Art123": {
+      "slug": "LRFXIIIB_Art123",
+      "title": "LEY Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos",
+      "published_dof": "DOF 30/12/1983",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRFXIIIB_Art123.pdf"
+    },
+    "204": {
+      "slug": "204",
+      "title": "LEY Reglamentaria de la Fracción XVIII del Artículo 73 Constitucional, en lo que se Refiere a la Facultad del Congreso para Dictar Reglas para Determinar el Valor Relativo de la Moneda Extranjera",
+      "published_dof": "DOF 27/12/1982",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/204.pdf"
+    },
+    "LRFIyII_Art105": {
+      "slug": "LRFIyII_Art105",
+      "title": "LEY Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos",
+      "published_dof": "DOF 11/05/1995",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRFIyII_Art105.pdf"
+    },
+    "207": {
+      "slug": "207",
+      "title": "LEY Reglamentaria del Artículo 27 Constitucional en Materia Nuclear",
+      "published_dof": "DOF 04/02/1985",
+      "last_reform": "DOF 09/04/2012",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/207.pdf"
+    },
+    "LRArt3_MMCE_300919": {
+      "slug": "LRArt3_MMCE_300919",
+      "title": "LEY Reglamentaria del Artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos, en materia de Mejora Continua de la Educación",
+      "published_dof": "DOF 30/09/2019",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRArt3_MMCE_300919.pdf"
+    },
+    "208_190118": {
+      "slug": "208_190118",
+      "title": "LEY Reglamentaria del Artículo 5o. Constitucional, relativo al ejercicio de las profesiones en la Ciudad de México",
+      "published_dof": "DOF 26/05/1945",
+      "last_reform": "DOF 19/01/2018",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/208_190118.pdf"
+    },
+    "LRArt6_MDR": {
+      "slug": "LRArt6_MDR",
+      "title": "LEY Reglamentaria del artículo 6o., párrafo primero, de la Constitución Política de los Estados Unidos Mexicanos, en materia del Derecho de Réplica",
+      "published_dof": "DOF 04/11/2015",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRArt6_MDR.pdf"
+    },
+    "LRSF": {
+      "slug": "LRSF",
+      "title": "LEY Reglamentaria del Servicio Ferroviario",
+      "published_dof": "DOF 12/05/1995",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRSF.pdf"
+    },
+    "23": {
+      "slug": "23",
+      "title": "LEY sobre Cámaras Agrícolas, que en lo sucesivo se denominarán Asociaciones Agrícolas",
+      "published_dof": "DOF 27/08/1932",
+      "last_reform": "DOF 09/04/2012",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/23.pdf"
+    },
+    "211": {
+      "slug": "211",
+      "title": "LEY Sobre el Contrato de Seguro",
+      "published_dof": "DOF 31/08/1935",
+      "last_reform": "DOF 04/04/2013",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/211.pdf"
+    },
+    "LEBHN": {
+      "slug": "LEBHN",
+      "title": "LEY sobre el Escudo, la Bandera y el Himno Nacionales",
+      "published_dof": "DOF 08/02/1984",
+      "last_reform": "DOF 21/07/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LEBHN.pdf"
+    },
+    "271": {
+      "slug": "271",
+      "title": "LEY Sobre la Aprobación de Tratados Internacionales en Materia Económica",
+      "published_dof": "DOF 02/09/2004",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/271.pdf"
+    },
+    "LSCT": {
+      "slug": "LSCT",
+      "title": "LEY sobre la Celebración de Tratados",
+      "published_dof": "DOF 02/01/1992",
+      "last_reform": "DOF 14/11/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSCT.pdf"
+    },
+    "LRPCAP": {
+      "slug": "LRPCAP",
+      "title": "LEY sobre Refugiados, Protección Complementaria y Asilo Político",
+      "published_dof": "DOF 27/01/2011",
+      "last_reform": "DOF 18/02/2022",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRPCAP.pdf"
+    },
+    "218": {
+      "slug": "218",
+      "title": "ORDENANZA General de la Armada",
+      "published_dof": "",
+      "last_reform": "DOF 19/10/2000",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/218.pdf"
+    },
+    "PEF_2027": {
+      "slug": "PEF_2027",
+      "title": "PRESUPUESTO de Egresos de la Federación para el Ejercicio Fiscal 2027",
+      "published_dof": "DOF 27/11/2026",
+      "last_reform": "Sin reforma",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2027.pdf"
+    },
+    "PEF_2026": {
+      "slug": "PEF_2026",
+      "title": "PRESUPUESTO de Egresos de la Federación para el Ejercicio Fiscal 2026",
+      "published_dof": "DOF 21/11/2025",
+      "last_reform": "DOF 27/11/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2026.pdf"
+    },
+    "Reg_Diputados": {
+      "slug": "Reg_Diputados",
+      "title": "REGLAMENTO de la Cámara de Diputados",
+      "published_dof": "DOF 24/12/2010",
+      "last_reform": "DOF 07/05/2025",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/Reg_Diputados.pdf"
+    },
+    "Reg_Senado": {
+      "slug": "Reg_Senado",
+      "title": "REGLAMENTO del Senado de la República",
+      "published_dof": "DOF 04/06/2010",
+      "last_reform": "DOF 06/12/2024",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/Reg_Senado.pdf"
+    },
+    "219": {
+      "slug": "219",
+      "title": "REGLAMENTO para el Gobierno Interior del Congreso General de los Estados Unidos Mexicanos",
+      "published_dof": "DOF 20/03/1934",
+      "last_reform": "DOF 24/12/2010",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/219.pdf"
+    },
+    "LFC": {
+      "slug": "LFC",
+      "title": "LEY Federal de Cinematografía",
+      "published_dof": "DOF 29/12/1992",
+      "last_reform": "DOF 22/05/2026",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFC.pdf"
+    }
+  }
+}

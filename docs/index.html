@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>lean-latam-law v1.0 — Pan-LATAM Lean 4 Legal Atlas, 2026 MX Payroll & Boundary-Hole Lab</title>
+<title>lean-latam-law v2.0 — Pan-LATAM Lean 4 Legal Atlas, Live Daily DOF Linter &amp; Boundary-Hole Lab</title>
 <style>
 :root{--bg:#f7f4ed;--surface:#fffefb;--ink:#16212a;--muted:#5a6b77;--line:#e1dbd0;--accent:#274fc7;--good:#0d8f34;--warn:#b87706;--crit:#c83335;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
 @media(prefers-color-scheme:dark){:root{--bg:#11161c;--surface:#182028;--ink:#eceff2;--muted:#93a4b0;--line:#2e3b47;--accent:#7da2ff;--good:#34d058;--warn:#f5b935;--crit:#f26466}}
@@ -40,11 +40,12 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 <body>
 <div class="wrap">
   <header>
-    <h1>lean-latam-law <span style="font-size:18px;color:var(--muted);font-weight:500">v1.0</span></h1>
-    <p class="sub">First Pan-LATAM formalization of Latin American statutory law in Lean 4.36.0 — 5 countries, 340 official statutes, 59,013 articles, 62 machine-checked theorems, zero <code>sorry</code>, zero <code>native_decide</code>.</p>
+    <h1>lean-latam-law <span style="font-size:18px;color:var(--muted);font-weight:500">v2.0</span></h1>
+    <p class="sub">First Pan-LATAM formalization of Latin American statutory law in Lean 4.36.0 — 5 countries, 340 official statutes, 59,013 articles, 66 machine-checked theorems, Live Daily DOF Reform Linter, zero <code>sorry</code>, zero <code>native_decide</code>.</p>
     <div class="pills">
       <span class="pill ok">lake build: 704/704 GREEN</span>
-      <span class="pill">62 Lean 4 Theorems · 0 sorry</span>
+      <span class="pill ok">Live Daily DOF Linter: 321 MX Laws</span>
+      <span class="pill">66 Lean 4 Theorems · 0 sorry</span>
       <span class="pill">Lean 4.36.0 · Zero Mathlib</span>
       <span class="pill">MIT License</span>
       <span class="pill"><a href="https://github.com/santiberis/lean-latam-law" target="_blank">GitHub Repo</a></span>
@@ -56,15 +57,16 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
   <div class="grid">
     <div class="card"><div class="lbl">Countries</div><div class="big">5</div><div>MX · CO · CL · AR · UY</div></div>
     <div class="card"><div class="lbl">Official Statutes</div><div class="big">340</div><div>XML · HTML · PDF</div></div>
-    <div class="card"><div class="lbl">Articles Scanned</div><div class="big">59,962</div><div>59,013 modeled in Lean</div></div>
-    <div class="card"><div class="lbl">Boundary Holes</div><div class="big">8</div><div>L0-verified (MX · CL · UY)</div></div>
-    <div class="card"><div class="lbl">Lean Theorems</div><div class="big">62</div><div>704/704 jobs · 0 sorry</div></div>
+    <div class="card"><div class="lbl">Daily DOF Watch</div><div class="big">321</div><div>13:00 UTC auto-linter</div></div>
+    <div class="card"><div class="lbl">Boundary Holes</div><div class="big">11</div><div>L0-verified (MX · CL · UY)</div></div>
+    <div class="card"><div class="lbl">Lean Theorems</div><div class="big">66</div><div>704/704 jobs · 0 sorry</div></div>
   </div>
 
   <div class="tabs">
     <button class="tab active" onclick="showTab('payroll',this)">2026 MX Payroll (Art. 96 Fixed)</button>
     <button class="tab" onclick="showTab('cliffs',this)">Cross-Border Tax Cliff Lab</button>
     <button class="tab" onclick="showTab('faults',this)">L0 Boundary Holes &amp; Cross-Law</button>
+    <button class="tab" onclick="showTab('dof',this)">Live Daily DOF Linter</button>
     <button class="tab" onclick="showTab('corpus',this)">5-Country Corpus</button>
   </div>
 
@@ -157,7 +159,7 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
     <div class="fault"><span class="badge b-crit">CROSS-LAW REPEALED · PROVEN</span> <strong>[MX] CFF Art. 36 Bis (live) → LISR Art. 59 (REPEALED)</strong><div class="quote">Theorem <code>crosslaw_mx_cff_36bis_cites_repealed_lisr_59</code> (<code>by decide</code> against <code>S_MX_CFF</code> and <code>S_MX_LISR</code>).</div></div>
     <div class="fault"><span class="badge b-crit">CROSS-LAW REPEALED · PROVEN</span> <strong>[MX] LGEEPA Art. 153 (live) → Ley Aduanera Art. 85 (REPEALED)</strong><div class="quote">Theorem <code>crosslaw_mx_lgeepa_153_cites_repealed_ladua_85</code> (<code>by decide</code> against <code>S_MX_LGEEPA</code> and <code>S_MX_LAdua</code>).</div></div>
 
-    <h3>8 L0-Verified Statutory Boundary-Math Holes (<code>&lt; k</code> vs <code>&gt; k</code> Skipping <code>== k</code>)</h3>
+    <h3>11 L0-Verified Statutory Boundary-Math Holes (<code>&lt; k</code> vs <code>&gt; k</code> Skipping <code>== k</code>)</h3>
     <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · MX</span> <strong>Código Penal Federal Art. 289 — Missing <code>== 15 días</code></strong><div class="quote">"tarde en sanar <strong>menos de quince días</strong>... Si tardare en sanar <strong>más de quince días</strong>..." — Witness <code>healingDays = 15</code> (<code>hole_1_mx_cpf_289_exact_15_days</code>).</div></div>
     <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · MX</span> <strong>Ley Federal del Trabajo Art. 132 fr. XIV — Missing <code>== 1,000 trabajadores</code></strong><div class="quote">"cuando empleen <strong>más de cien y menos de mil trabajadores</strong>... Cuando tengan a su servicio <strong>más de mil trabajadores</strong>..." — Witness <code>workers = 1000</code> (<code>hole_2_mx_lft_132_xiv_exact_1000_workers</code>).</div></div>
     <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · UY</span> <strong>Código Civil Uruguay Art. 174 — Missing <code>== 5 años</code></strong><div class="quote">"los hijos que tengan <strong>menos de cinco años</strong> serán confiados a la madre. En cuanto a los que tengan <strong>más de cinco años</strong>..." — Witness <code>childAgeYears = 5</code> (<code>hole_3_uy_cc_174_exact_5_years</code>).</div></div>
@@ -166,9 +168,38 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
     <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · MX</span> <strong>Ley de Ingresos sobre Hidrocarburos Arts. 48 &amp; 39 — Missing <code>== 500 metros</code></strong><div class="quote">"tirante de agua <strong>inferior a quinientos metros</strong>... tirante de agua <strong>superior a quinientos metros</strong>" — Witness <code>waterDepthMeters = 500</code> (<code>hole_6_mx_lih_48_exact_500_meters</code>).</div></div>
     <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · MX</span> <strong>Ley Federal del Trabajo Art. 331 Bis — Missing <code>== 15 años</code></strong><div class="quote">"adolescentes <strong>menores de quince años</strong>... adolescentes <strong>mayores de quince años</strong>..." — Witness <code>ageYears = 15</code> (<code>hole_7_mx_lft_331bis_exact_15_years</code>).</div></div>
     <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · MX</span> <strong>Ley del ISSSTE Art. 6 fr. XII(b)-(c) — Missing <code>== 18 años</code></strong><div class="quote">"hijos del Trabajador <strong>menores de dieciocho años</strong>... <strong>mayores de dieciocho años</strong>..." — Witness <code>ageYears = 18</code> (<code>hole_8_mx_lissste_6_exact_18_years</code>).</div></div>
+    <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · MX</span> <strong>LNSIJPA Art. 3 fr. I, XI &amp; XVIII — Missing <code>== 18 años</code></strong><div class="quote">"dieciséis años cumplidos a <strong>menos de dieciocho años</strong>... Persona adulta joven: personas <strong>mayores de dieciocho años</strong>..." — Witness <code>ageYears = 18</code> (<code>hole_9_mx_lnsijpa_3_exact_18_years</code>).</div></div>
+    <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · MX</span> <strong>Ley del ISSSTE Art. 41 fr. II, III &amp; IV — Missing <code>== 18 años</code></strong><div class="quote">"hijos <strong>menores de dieciocho años</strong>... hijos solteros <strong>mayores de dieciocho años</strong>..." — Witness <code>ageYears = 18</code> (<code>hole_10_mx_lissste_41_exact_18_years</code>).</div></div>
+    <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · MX</span> <strong>Ley del Seguro Social Art. 84 fr. V &amp; VII — Missing <code>== 16 años</code></strong><div class="quote">"hijos <strong>menores de dieciséis años</strong>... hijos <strong>mayores de dieciséis años</strong> de los pensionados..." — Witness <code>ageYears = 16</code> (<code>hole_11_mx_lss_84_exact_16_years</code>).</div></div>
 
-    <h3>L0 False-Positive Control (Anti-Slop Verification)</h3>
+    <h3>2 L0 False-Positive Controls (Anti-Slop Verification)</h3>
     <div class="fault"><span class="badge b-good">PROVEN CLOSED AT L0</span> <strong>[CO] Estatuto Tributario Art. 512-13 (<code>3,500 UVT</code>)</strong><div class="quote">Flagged by regex v1, then verified verbatim at L0: Parágrafo 1o explicitly writes <em>"igual o superior a 3.500 UVT"</em> (<code>≥ 3500</code>), closing the partition (<code>control_co_et_512_13_is_total</code>).</div></div>
+    <div class="fault"><span class="badge b-good">PROVEN CLOSED AT L0</span> <strong>[AR] Código Civil y Comercial (CCyC) Art. 2000 (<code>10 años</code>)</strong><div class="quote">Flagged by regex v2, then verified verbatim at L0: opening clause explicitly allows <em>"un plazo que no exceda de diez años"</em> (<code>≤ 10</code>), closing the partition (<code>control_ar_ccyc_2000_is_total</code>).</div></div>
+  </section>
+
+  <section id="dof" class="panel">
+    <div class="sim">
+      <div class="card">
+        <div class="lbl">GitHub Actions · 13:00 UTC Daily (07:00 CST)</div>
+        <h3>Live Daily DOF Reform Linter</h3>
+        <p style="margin:6px 0 10px">Monitors all <strong>321 Mexican federal statutes</strong> on <code>diputados.gob.mx/LeyesBiblio/index.htm</code> against <code>data/mx_reform_snapshot.json</code> using pure Python stdlib + <code>pdftotext</code>.</p>
+        <p style="margin:0 0 10px">Whenever a statute's <code>Última Reforma</code> date changes, the linter downloads the official PDF, parses active vs. repealed articles, and runs 3 checks: <strong>broken intra-law references</strong> (<code>danglingArticle</code> / <code>refToRepealed</code>), <strong>outdated entities</strong> (<code>Distrito Federal</code>, PGR, SECOFI, SMG), and <strong>strict-inequality boundary holes</strong> (<code>&lt; X</code> vs <code>&gt; X</code>).</p>
+        <p style="margin:0">If any newly reformed law introduces or retains a broken reference or boundary hole, <code>.github/workflows/dof-daily-linter.yml</code> automatically opens a GitHub Issue with the verbatim Markdown audit report.</p>
+      </div>
+      <div class="card">
+        <div class="lbl">Verified Live Dry-Run · python3 tools/dof_daily_lint.py --test-slug LISR</div>
+        <h3>LISR Live Audit Snapshot (<code>DOF 13/11/2026</code>)</h3>
+        <div class="kv">
+          <span>Federal Statutes Indexed:</span><strong>321</strong>
+          <span>LISR Articles Parsed:</span><strong>242 (217 live · 25 repealed)</strong>
+          <span>Intra-Law Refs Checked:</span><strong>354</strong>
+          <span><code>danglingArticle</code>:</span><strong style="color:var(--good)">0</strong>
+          <span><code>refToRepealed</code>:</span><strong style="color:var(--crit)">1 (Art. 215 → Art. 61)</strong>
+          <span>Outdated Entities:</span><strong style="color:var(--warn)">3 (Distrito Federal)</strong>
+          <span>Boundary Holes (<code>&lt; X</code> vs <code>&gt; X</code>):</span><strong style="color:var(--good)">0</strong>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section id="corpus" class="panel">
