@@ -1,0 +1,78 @@
+import LatamLaw.Kernel.Basic
+
+open LatamLaw
+
+namespace LatamLaw.MX.S_MX_LIVA
+
+private def articles_0 : List Article := [
+  { id := "1", status := Status.inForce },
+  { id := "2", status := Status.repealed },
+  { id := "3", status := Status.inForce },
+  { id := "4", status := Status.inForce },
+  { id := "5", status := Status.inForce },
+  { id := "6", status := Status.inForce },
+  { id := "7", status := Status.inForce },
+  { id := "8", status := Status.inForce },
+  { id := "9", status := Status.inForce },
+  { id := "10", status := Status.inForce },
+  { id := "11", status := Status.inForce },
+  { id := "12", status := Status.inForce },
+  { id := "13", status := Status.repealed },
+  { id := "14", status := Status.inForce },
+  { id := "15", status := Status.inForce },
+  { id := "16", status := Status.inForce },
+  { id := "17", status := Status.inForce },
+  { id := "18", status := Status.inForce },
+  { id := "18-A", status := Status.inForce },
+  { id := "18-B", status := Status.inForce },
+  { id := "18-C", status := Status.inForce },
+  { id := "18-D", status := Status.inForce },
+  { id := "18-E", status := Status.inForce },
+  { id := "18-F", status := Status.inForce },
+  { id := "18-G", status := Status.inForce },
+  { id := "18-H", status := Status.inForce },
+  { id := "18-H BIS", status := Status.inForce },
+  { id := "18-I", status := Status.inForce },
+  { id := "18-J", status := Status.inForce },
+  { id := "18-K", status := Status.inForce },
+  { id := "18-L", status := Status.inForce },
+  { id := "18-M", status := Status.inForce },
+  { id := "19", status := Status.inForce },
+  { id := "20", status := Status.inForce },
+  { id := "21", status := Status.inForce },
+  { id := "22", status := Status.inForce },
+  { id := "23", status := Status.inForce },
+  { id := "24", status := Status.inForce },
+  { id := "25", status := Status.inForce },
+  { id := "26", status := Status.inForce },
+  { id := "27", status := Status.inForce },
+  { id := "28", status := Status.inForce },
+  { id := "28-A", status := Status.inForce },
+  { id := "29", status := Status.inForce },
+  { id := "30", status := Status.inForce },
+  { id := "31", status := Status.inForce },
+  { id := "32", status := Status.inForce },
+  { id := "33", status := Status.inForce },
+  { id := "34", status := Status.inForce },
+  { id := "35", status := Status.repealed },
+  { id := "35-A", status := Status.repealed },
+  { id := "35-B", status := Status.repealed },
+  { id := "36", status := Status.repealed },
+  { id := "37", status := Status.repealed },
+  { id := "38", status := Status.repealed },
+  { id := "39", status := Status.inForce },
+  { id := "40", status := Status.repealed },
+  { id := "41", status := Status.inForce },
+  { id := "42", status := Status.inForce },
+  { id := "43", status := Status.inForce },
+]
+
+def statute : Statute := {
+  country := Country.MX,
+  slug := "LIVA",
+  title := "LEY del Impuesto al Valor Agregado DOF 29/12/1978  ",
+  source := "diputados.gob.mx",
+  articles := articles_0
+}
+
+end LatamLaw.MX.S_MX_LIVA

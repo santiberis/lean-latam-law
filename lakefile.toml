@@ -1,0 +1,6 @@
+name = "lean-latam-law"
+version = "0.1.0"
+defaultTargets = ["LatamLaw"]
+
+[[lean_lib]]
+name = "LatamLaw"

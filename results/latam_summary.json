@@ -1,0 +1,73 @@
+{
+  "countries": 5,
+  "statutes": 340,
+  "articles": 52524,
+  "inForce": 48441,
+  "repealed": 4083,
+  "refsChecked": 5738,
+  "refsOk": 5700,
+  "kernelVerifiedFaultTheorems": 29,
+  "faultsByKind": {
+    "outdatedEntity": 646,
+    "outdatedCurrency": 127,
+    "danglingArticle": 26,
+    "refToRepealed": 12
+  },
+  "byCountry": {
+    "MX": {
+      "statutes": 319,
+      "articles": 42078,
+      "inForce": 38550,
+      "repealed": 3528,
+      "refsChecked": 5630,
+      "refsOk": 5606,
+      "refToRepealed": 12,
+      "dangling": 12,
+      "outdated": 764
+    },
+    "CL": {
+      "statutes": 7,
+      "articles": 5917,
+      "inForce": 5423,
+      "repealed": 494,
+      "refsChecked": 71,
+      "refsOk": 58,
+      "refToRepealed": 0,
+      "dangling": 13,
+      "outdated": 7
+    },
+    "CO": {
+      "statutes": 5,
+      "articles": 142,
+      "inForce": 133,
+      "repealed": 9,
+      "refsChecked": 0,
+      "refsOk": 0,
+      "refToRepealed": 0,
+      "dangling": 0,
+      "outdated": 0
+    },
+    "AR": {
+      "statutes": 6,
+      "articles": 3518,
+      "inForce": 3484,
+      "repealed": 34,
+      "refsChecked": 32,
+      "refsOk": 31,
+      "refToRepealed": 0,
+      "dangling": 1,
+      "outdated": 2
+    },
+    "UY": {
+      "statutes": 3,
+      "articles": 869,
+      "inForce": 851,
+      "repealed": 18,
+      "refsChecked": 5,
+      "refsOk": 5,
+      "refToRepealed": 0,
+      "dangling": 0,
+      "outdated": 0
+    }
+  }
+}
