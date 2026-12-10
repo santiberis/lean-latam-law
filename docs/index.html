@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>lean-latam-law — Interactive Pan-LATAM Lean 4 Legal Atlas & Tax Cliff Lab</title>
+<style>
+:root{--bg:#f7f4ed;--surface:#fffefb;--ink:#16212a;--muted:#5a6b77;--line:#e1dbd0;--accent:#274fc7;--good:#0d8f34;--warn:#b87706;--crit:#c83335;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(prefers-color-scheme:dark){:root{--bg:#11161c;--surface:#182028;--ink:#eceff2;--muted:#93a4b0;--line:#2e3b47;--accent:#7da2ff;--good:#34d058;--warn:#f5b935;--crit:#f26466}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 18px 64px}
+header{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:24px}
+h1{font-size:30px;margin:0 0 6px;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0 0 12px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}.pill{font:600 12px/1 var(--mono);padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.pill.ok{border-color:var(--good);color:var(--good)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:18px 0 28px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.big{font:700 28px/1.1 var(--mono);margin:4px 0}.lbl{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 14px}
+.tab{padding:9px 14px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-weight:600}
+.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.panel{display:none}.panel.active{display:block}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}th{font-size:12px;text-transform:uppercase;color:var(--muted)}
+.num{text-align:right;font-family:var(--mono)}
+.sim{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+input[type=range]{width:100%;margin:8px 0}
+.badge{display:inline-block;padding:3px 8px;border-radius:6px;font:600 12px var(--mono)}
+.b-crit{background:rgba(200,51,53,.14);color:var(--crit)}.b-good{background:rgba(13,143,52,.14);color:var(--good)}.b-warn{background:rgba(184,119,6,.16);color:var(--warn)}
+code{font-family:var(--mono);font-size:13px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.fault{padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);margin-bottom:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>lean-latam-law</h1>
+    <p class="sub">First Pan-LATAM formalization of Latin American statutory law in Lean 4.36.0 — 5 countries, 340 official statutes, 59,013 articles, zero <code>sorry</code>.</p>
+    <div class="pills">
+      <span class="pill ok">lake build: 700/700 GREEN</span>
+      <span class="pill">Lean 4.36.0 · Zero Mathlib</span>
+      <span class="pill">MIT License</span>
+      <span class="pill"><a href="https://github.com/santiberis/lean-latam-law" target="_blank">GitHub Repo</a></span>
+      <span class="pill"><a href="https://santiberis.github.io/godel-americas/" target="_blank">Gödel-Americas</a></span>
+      <span class="pill"><a href="https://santiberis.github.io/lean-usmca/" target="_blank">Lean-USMCA</a></span>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="card"><div class="lbl">Countries</div><div class="big">5</div><div>MX · CO · CL · AR · UY</div></div>
+    <div class="card"><div class="lbl">Official Statutes</div><div class="big">340</div><div>XML · HTML · PDF</div></div>
+    <div class="card"><div class="lbl">Articles Modeled</div><div class="big">59,013</div><div>53,821 live · 5,192 repealed</div></div>
+    <div class="card"><div class="lbl">Refs Checked</div><div class="big">6,742</div><div>5,845 intra + 897 cross-law</div></div>
+    <div class="card"><div class="lbl">Kernel Fault Proofs</div><div class="big">30+</div><div>1,021 total defects flagged</div></div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" onclick="showTab('cliffs',this)">Cross-Border Tax Cliff Lab</button>
+    <button class="tab" onclick="showTab('corpus',this)">5-Country Corpus</button>
+    <button class="tab" onclick="showTab('faults',this)">Verified Statutory Faults</button>
+  </div>
+
+  <section id="cliffs" class="panel active">
+    <div class="sim">
+      <div class="card">
+        <div class="lbl">Mexico · LISR Arts. 113-E & 113-F (RESICO)</div>
+        <h3>Whole-Base Tax Cliff Simulator</h3>
+        <label>Annual Gross Income: <strong id="mxIncLbl">$2,500,000 MXN</strong></label>
+        <input id="mxInc" type="range" min="250000" max="3500005" step="1" value="2500000" oninput="calcMx()">
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px">
+          <button class="tab" style="padding:4px 8px;font-size:12px" onclick="setMx(300000)">$300,000</button>
+          <button class="tab" style="padding:4px 8px;font-size:12px" onclick="setMx(300001)">$300,001 (+30,000% cliff)</button>
+          <button class="tab" style="padding:4px 8px;font-size:12px" onclick="setMx(2500000)">$2,500,000</button>
+          <button class="tab" style="padding:4px 8px;font-size:12px" onclick="setMx(2500001)">$2,500,001 (+1,250,000% cliff)</button>
+        </div>
+        <div id="mxOut"></div>
+      </div>
+
+      <div class="card">
+        <div class="lbl">Colombia · Estatuto Tributario Arts. 905 & 908 (RST)</div>
+        <h3>UVT Bracket Cliff Simulator</h3>
+        <label>Annual Revenue: <strong id="coUvtLbl">15,000 UVT</strong></label>
+        <input id="coUvt" type="range" min="1000" max="35000" step="1" value="15000" oninput="calcCo()">
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px">
+          <button class="tab" style="padding:4px 8px;font-size:12px" onclick="setCo(15000)">15,000 UVT</button>
+          <button class="tab" style="padding:4px 8px;font-size:12px" onclick="setCo(15001)">15,001 UVT (+25,500% cliff)</button>
+        </div>
+        <div id="coOut"></div>
+      </div>
+
+      <div class="card">
+        <div class="lbl">Mexico · LIVA Art. 29 fr. IV(i) + RLIVA Art. 58</div>
+        <h3>SaaS Export 0% IVA Foreign-Wire Trap</h3>
+        <label style="display:block;margin:6px 0"><input id="w1" type="checkbox" checked onchange="calcWire()"> IT / Software / SaaS service</label>
+        <label style="display:block;margin:6px 0"><input id="w2" type="checkbox" checked onchange="calcWire()"> Foreign client with no PE in Mexico</label>
+        <label style="display:block;margin:6px 0"><input id="w3" type="checkbox" checked onchange="calcWire()"> Consumed exclusively abroad</label>
+        <label style="display:block;margin:6px 0"><input id="w4" type="checkbox" checked onchange="calcWire()"> Paid from a <strong>foreign bank account</strong> (not domestic SPEI)</label>
+        <div id="wireOut" style="margin-top:10px"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="corpus" class="panel">
+    <table>
+      <thead><tr><th>Country</th><th>Official Source</th><th class="num">Statutes</th><th class="num">Articles</th><th class="num">In Force</th><th class="num">Repealed</th><th class="num">Defects</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Mexico (MX)</strong></td><td>Cámara de Diputados (PDF/TXT)</td><td class="num">319</td><td class="num">42,078</td><td class="num">38,550</td><td class="num">3,528</td><td class="num">790</td></tr>
+        <tr><td><strong>Colombia (CO)</strong></td><td>Secretaría del Senado (HTML)</td><td class="num">5</td><td class="num">6,631</td><td class="num">5,513</td><td class="num">1,118</td><td class="num">208</td></tr>
+        <tr><td><strong>Chile (CL)</strong></td><td>BCN LeyChile (Official XML)</td><td class="num">7</td><td class="num">5,917</td><td class="num">5,423</td><td class="num">494</td><td class="num">20</td></tr>
+        <tr><td><strong>Argentina (AR)</strong></td><td>InfoLEG (HTML)</td><td class="num">6</td><td class="num">3,518</td><td class="num">3,484</td><td class="num">34</td><td class="num">3</td></tr>
+        <tr><td><strong>Uruguay (UY)</strong></td><td>IMPO (HTML)</td><td class="num">3</td><td class="num">869</td><td class="num">851</td><td class="num">18</td><td class="num">0</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="faults" class="panel">
+    <div class="fault"><span class="badge b-crit">CROSS-LAW REPEALED</span> <strong>[MX] CFF Art. 36 Bis → LISR Art. 59 (REPEALED)</strong><br>Live Federal Tax Code article cites repealed Article 59 of the Income Tax Law.</div>
+    <div class="fault"><span class="badge b-crit">CROSS-LAW REPEALED</span> <strong>[MX] LGEEPA Art. 153 → Ley Aduanera Art. 85 (REPEALED)</strong><br>Live environmental statute cites repealed Article 85 of the Customs Law.</div>
+    <div class="fault"><span class="badge b-crit">INTRA-LAW REPEALED</span> <strong>[MX] LISR Art. 215 → LISR Art. 61 (REPEALED)</strong><br>Proven in <code>LatamLaw.Faults.Verified</code> via <code>by decide</code>.</div>
+    <div class="fault"><span class="badge b-warn">BOUNDARY HOLE CANDIDATE</span> <strong>[CO] Estatuto Tributario Art. 512 (3,500 UVT)</strong><br>Automated boundary solver flagged strict <code>inferiores a 3.500 UVT</code> vs <code>superiores a 3.500 UVT</code> without explicit <code>== 3,500 UVT</code> clause.</div>
+    <div class="fault"><span class="badge b-warn">INSTITUTIONAL STALENESS</span> <strong>[MX] CNPP Arts. 3, 291, 437 → Abolished PGR · LFD Art. 61-F → SECOFI (dissolved 2000)</strong><br>Plus 646 live Mexican articles still naming "Distrito Federal" and 120 indexing fines to "salario mínimo general vigente".</div>
+  </section>
+</div>
+<script>
+function showTab(id, btn){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  if(btn) btn.classList.add('active');
+}
+function setMx(v){document.getElementById('mxInc').value=v;calcMx();}
+function calcMx(){
+  const g=Number(document.getElementById('mxInc').value);
+  document.getElementById('mxIncLbl').textContent='$'+g.toLocaleString('en-US')+' MXN';
+  if(g>3500000){
+    document.getElementById('mxOut').innerHTML='<span class="badge b-crit">DISQUALIFIED FROM RESICO</span><p>Exceeds $3,500,000 MXN cap (Art. 113-E LISR). Reverts to Régimen General (up to 35% marginal ISR).</p>';
+    return;
+  }
+  const bps=g<=300000?100:g<=600000?110:g<=1000000?150:g<=2500000?200:250;
+  const tax=Math.floor((g*bps)/10000);
+  const cliff=(g===300001)?'<span class="badge b-crit">mx_resico_300k_cliff: +$300 tax on +$1</span>':(g===2500001?'<span class="badge b-crit">mx_resico_2500k_cliff: +$12,500 tax on +$1</span>':'<span class="badge b-good">ELIGIBLE</span>');
+  document.getElementById('mxOut').innerHTML=cliff+'<p>Rate: <strong>'+(bps/100).toFixed(2)+'%</strong> · Annual ISR: <strong>$'+tax.toLocaleString('en-US')+' MXN</strong></p>';
+}
+function setCo(v){document.getElementById('coUvt').value=v;calcCo();}
+function calcCo(){
+  const u=Number(document.getElementById('coUvt').value);
+  document.getElementById('coUvtLbl').textContent=u.toLocaleString('en-US')+' UVT';
+  const bps=u<=6000?180:u<=15000?220:u<=30000?390:540;
+  const tax=Math.floor((u*bps)/10000);
+  const badge=u===15001?'<span class="badge b-crit">co_rst_15k_uvt_cliff: +255 UVT tax on +1 UVT</span>':'<span class="badge b-good">RST GROUP 2</span>';
+  document.getElementById('coOut').innerHTML=badge+'<p>Rate: <strong>'+(bps/100).toFixed(2)+'%</strong> · Annual Tax: <strong>'+tax.toLocaleString('en-US')+' UVT</strong></p>';
+}
+function calcWire(){
+  const ok=['w1','w2','w3','w4'].every(id=>document.getElementById(id).checked);
+  const msg=ok?'<span class="badge b-good">0% IVA EXPORT</span><p>All 4 LIVA Art. 29 fr. IV(i) + RLIVA Art. 58 conditions hold.</p>':'<span class="badge b-crit">16% IVA TRIGGERED (mx_foreign_wire_trap)</span><p>Missing condition breaks 0% rate and forces 16% domestic IVA.</p>';
+  document.getElementById('wireOut').innerHTML=msg;
+}
+calcMx();calcCo();calcWire();
+</script>
+</body>
+</html>
