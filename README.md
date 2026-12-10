@@ -96,6 +96,36 @@ Scanned **59,962** live LATAM statutory articles (`tools/hunt_boundary_v2.py`) a
 
 ---
 
+## Kernel TCB Audit (`#print axioms`)
+
+Running `lake env lean LatamLaw/VerifyAxioms.lean` produces the following verbatim Lean 4.36.0 kernel output — **zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`, zero custom axioms**:
+
+```text
+'LatamLaw.Faults.BoundaryAndCrossLaw.crosslaw_mx_cff_36bis_cites_repealed_lisr_59' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatamLaw.Faults.BoundaryAndCrossLaw.crosslaw_mx_lgeepa_153_cites_repealed_ladua_85' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatamLaw.Faults.BoundaryAndCrossLaw.strict_partition_misses_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatamLaw.Faults.BoundaryAndCrossLaw.hole_1_mx_cpf_289_exact_15_days' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatamLaw.Faults.BoundaryAndCrossLaw.hole_2_mx_lft_132_xiv_exact_1000_workers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatamLaw.Faults.BoundaryAndCrossLaw.control_co_et_512_13_is_total' depends on axioms: [propext, Quot.sound]
+'LatamLaw.Faults.BoundaryAndCrossLaw.control_ar_ccyc_2000_is_total' depends on axioms: [propext, Quot.sound]
+'LatamLaw.Semantic.MX_Payroll2026.exact_smg_art96_omission_error_general' does not depend on any axioms
+'LatamLaw.Semantic.MX_Payroll2026.smg_plus_one_cent_cliff_general' does not depend on any axioms
+'LatamLaw.Semantic.MX_Payroll2026.smg_plus_one_cent_cliff_zlfn' does not depend on any axioms
+'LatamLaw.Semantic.MX_Payroll2026.subsidio_cap_cliff_2026' does not depend on any axioms
+'LatamLaw.Semantic.MX_Payroll2026.net_pay_le_gross' depends on axioms: [propext, Quot.sound]
+'LatamLaw.Semantic.CrossBorderTax.mx_foreign_wire_trap' depends on axioms: [propext]
+```
+
 ## Reproduce
 
 ```bash
@@ -104,6 +134,7 @@ python3 tools/hunt_boundary_v2.py                 # Scan all 59,962 LATAM articl
 python3 tools/hunt_crosslaw_mx.py                 # Verify Mexican cross-law citation graph
 python3 tools/dof_daily_lint.py --test-slug LISR  # Live DOF Reform Linter dry-run on diputados.gob.mx
 lake build                                        # Kernel-verify all 5 countries, 340 statutes & 66 proofs
+lake env lean LatamLaw/VerifyAxioms.lean          # Machine-checked #print axioms TCB audit
 ```
 
 ## Context & Prior Art
