@@ -3,6 +3,7 @@ import LatamLaw.AR.S_AR_LCT
 import LatamLaw.CL.S_CL_CC
 import LatamLaw.CL.S_CL_CT
 import LatamLaw.CL.S_CL_LIR
+import LatamLaw.CO.S_CO_CC
 import LatamLaw.MX.S_MX_CCF
 import LatamLaw.MX.S_MX_CCom
 import LatamLaw.MX.S_MX_CJM
@@ -112,7 +113,10 @@ theorem fault_27_CL_LIR_31__DEL_ART_1__to_21 : LatamLaw.CL.S_CL_LIR.statute.hasA
 /-- [CL] LIR Art. 31 (DEL ART 1) cites non-existent Art. 21: el impuesto establecido en el artículo 21 de esta ley. Las mismas reglas anteriores se apl -/
 theorem fault_28_CL_LIR_31__DEL_ART_1__to_21 : LatamLaw.CL.S_CL_LIR.statute.hasArticle "21" = false := by decide
 
+/-- [CO] CC Art. 166 cites repealed Art. 155: ujeto a las restricciones del artículo 155 de este código. Los cónyuges al expresar su mut -/
+theorem fault_29_CO_CC_166_to_155 : LatamLaw.CO.S_CO_CC.statute.isRepealed "155" = true := by decide
+
 /-- [AR] LCT Art. 47 cites non-existent Art. 101: n la modalidad prevista en el artículo 101 de esta ley, se entenderá reservada al delegado -/
-theorem fault_29_AR_LCT_47_to_101 : LatamLaw.AR.S_AR_LCT.statute.hasArticle "101" = false := by decide
+theorem fault_30_AR_LCT_47_to_101 : LatamLaw.AR.S_AR_LCT.statute.hasArticle "101" = false := by decide
 
 end LatamLaw.Faults.Verified

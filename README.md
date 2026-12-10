@@ -2,7 +2,7 @@
 
 **The first Pan-LATAM formalization of Latin American statutory law in Lean 4.**
 
-Formalizes **340 official statutes and 52,524 articles** across **5 Latin American countries** — **Mexico, Chile, Argentina, Colombia, and Uruguay** — in a single unified, machine-checked **Lean 4.36.0** monorepo (core Lean 4 only, zero Mathlib, zero `sorry`, zero `native_decide`), paired with **cross-border mathematical proofs of LATAM tax cliffs & export VAT traps**.
+Formalizes **340 official statutes and 59,013 articles** across **5 Latin American countries** — **Mexico, Colombia, Chile, Argentina, and Uruguay** — in a single unified, machine-checked **Lean 4.36.0** monorepo (core Lean 4 only, zero Mathlib, zero `sorry`, zero `native_decide`), paired with **cross-border mathematical proofs of LATAM tax cliffs & export VAT traps**.
 
 > **First on the [World Atlas of Law in Lean 4](https://lszoszk.github.io/lean-law-map/):** First formalization of **Colombia**, **Uruguay**, full **Argentina** core codes (`CCyC`, Constitution, Penal, Labor, IVA, Ganancias), and the **first Pan-LATAM unified legal verification engine**.
 
@@ -16,8 +16,8 @@ Formalizes **340 official statutes and 52,524 articles** across **5 Latin Americ
 | **Chile (CL)** | BCN LeyChile Official XML (`leychile.cl`) | 7 | 5,917 | 5,423 | 494 | 71 | 20 |
 | **Argentina (AR)** | InfoLEG (`servicios.infoleg.gob.ar`) | 6 | 3,518 | 3,484 | 34 | 32 | 3 |
 | **Uruguay (UY)** | IMPO (`impo.com.uy`) | 3 | 869 | 851 | 18 | 5 | 0 |
-| **Colombia (CO)** | Secretaría del Senado (`secretariasenado.gov.co`) | 5 | 142 | 133 | 9 | 0 | 0 |
-| **TOTAL (5 Countries)** | **Official Government Portals** | **340** | **52,524** | **48,441** | **4,083** | **5,738** | **811** |
+| **Colombia (CO)** | Secretaría del Senado (`secretariasenado.gov.co`) | 5 | 6,631 | 5,513 | 1,118 | 107 | 208 |
+| **TOTAL (5 Countries)** | **Official Government Portals** | **340** | **59,013** | **53,821** | **5,192** | **5,845** | **1,019** |
 
 ---
 
@@ -39,7 +39,7 @@ Formalizes **340 official statutes and 52,524 articles** across **5 Latin Americ
   - Proven hard exclusion boundary (`ar_monotributo_exclusion_boundary`) forcing immediate jump into 21% IVA + Ganancias.
 
 ### 2. Live Structural & Institutional Defects Caught Across LATAM (`LatamLaw/Faults/Verified.lean`)
-- **29 kernel-verified fault theorems (`by decide`)** proving live statutes cite explicitly repealed (`derogado`) or non-existent articles across Mexico, Chile, and Argentina.
+- **30 kernel-verified fault theorems (`by decide`)** proving live statutes cite explicitly repealed (`derogado`) or non-existent articles across Mexico, Colombia, Chile, and Argentina.
 - **Mexico:** `12` live articles citing explicitly repealed articles (including **LISR Art. 215 -> repealed Art. 61**, **LIEPS Art. 20 -> repealed Art. 29**, **CCF Art. 23 -> repealed Art. 435**, **CCom Art. 1466 -> repealed Art. 1444**), **`646`** live articles still naming *"Distrito Federal"* (10+ years post-CDMX reform), **`120`** still indexing fines to *"salario mínimo general vigente"* (10+ years post-UMA reform), **`7`** still granting criminal/wiretap powers to abolished **PGR** (including **CNPP Arts. 3, 291, 437**), and **LFD Art. 61-F** still carrying a chapter for **SECOFI** (dissolved 26 years ago in 2000).
 - **Chile:** `13` dangling intra-law references + `7` live references to obsolete currencies (*escudos* / *sueldos vitales*).
 - **Argentina:** `1` dangling intra-law reference + `2` outdated currency/entity references.
