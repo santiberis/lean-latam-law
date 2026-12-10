@@ -1,60 +1,76 @@
-# lean-latam-law
+# lean-latam-law `v1.0`
 
-**The first Pan-LATAM formalization of Latin American statutory law in Lean 4.**
+**The first Pan-LATAM formalization of Latin American statutory law in Lean 4 — with L0-verified statutory boundary-math holes, cross-law repealed-citation proofs, and a full L3 executable 2026 Mexican Payroll engine.**
 
-Formalizes **340 official statutes and 59,013 articles** across **5 Latin American countries** — **Mexico, Colombia, Chile, Argentina, and Uruguay** — in a single unified, machine-checked **Lean 4.36.0** monorepo (core Lean 4 only, zero Mathlib, zero `sorry`, zero `native_decide`), paired with **cross-border mathematical proofs of LATAM tax cliffs & export VAT traps**.
+Formalizes **340 official statutes and 59,013 articles** across **5 Latin American countries** — **Mexico, Colombia, Chile, Argentina, and Uruguay** — in a single unified, machine-checked **Lean 4.36.0** monorepo (**100% original MIT**, core Lean 4 only, **zero Mathlib**, **zero `sorry`**, **zero `native_decide`**, **62 theorems**, **704/704** build targets green).
 
-> **First on the [World Atlas of Law in Lean 4](https://lszoszk.github.io/lean-law-map/):** First formalization of **Colombia**, **Uruguay**, full **Argentina** core codes (`CCyC`, Constitution, Penal, Labor, IVA, Ganancias), and the **first Pan-LATAM unified legal verification engine**.
+> **Interactive Showcase:** [santiberis.github.io/lean-latam-law](https://santiberis.github.io/lean-latam-law/) · **World Atlas:** First formalization of **Colombia**, **Uruguay**, full **Argentina** core codes (`CCyC`, Constitution, Penal, Labor, IVA, Ganancias), and the **first Pan-LATAM unified legal verification engine**.
 
 ---
 
-## Corpus Verified by Lean 4 (`700/700` targets green)
+## Corpus Verified by Lean 4 (`704/704` jobs green · `62` theorems · `0 sorry`)
 
 | Country | Official Source | Statutes | Articles | In Force | Repealed | Refs Checked | Faults Flagged |
 |---|---|---:|---:|---:|---:|---:|---:|
-| **Mexico (MX)** | Cámara de Diputados (`diputados.gob.mx`) | 319 | 42,078 | 38,550 | 3,528 | 5,630 | 788 |
+| **Mexico (MX)** | Cámara de Diputados (`diputados.gob.mx`) | 319 | 42,078 | 38,550 | 3,528 | 5,630 | 790 |
+| **Colombia (CO)** | Secretaría del Senado (`secretariasenado.gov.co`) | 5 | 6,631 | 5,513 | 1,118 | 107 | 208 |
 | **Chile (CL)** | BCN LeyChile Official XML (`leychile.cl`) | 7 | 5,917 | 5,423 | 494 | 71 | 20 |
 | **Argentina (AR)** | InfoLEG (`servicios.infoleg.gob.ar`) | 6 | 3,518 | 3,484 | 34 | 32 | 3 |
 | **Uruguay (UY)** | IMPO (`impo.com.uy`) | 3 | 869 | 851 | 18 | 5 | 0 |
-| **Colombia (CO)** | Secretaría del Senado (`secretariasenado.gov.co`) | 5 | 6,631 | 5,513 | 1,118 | 107 | 208 |
-| **TOTAL (5 Countries)** | **Official Government Portals** | **340** | **59,013** | **53,821** | **5,192** | **5,845** | **1,019** |
+| **TOTAL (5 Countries)** | **Official Government Portals** | **340** | **59,013** | **53,821** | **5,192** | **5,845 + 897 cross-law** | **1,021** |
 
 ---
 
-## Highlighted Kernel-Verified Findings (`0 sorry`)
+## v1.0 Anti-"Lean Slop" Highlights (`62` Machine-Checked Theorems)
 
-### 1. Cross-Border LATAM Tax Cliffs (`LatamLaw/Semantic/CrossBorderTax.lean`)
-- **Mexico RESICO (LISR Arts. 113-E & 113-F):**
-  - Earning **+$1 MXN** over `$300,000` jumps annual tax from `$3,000` to `$3,300` (**30,000% marginal tax rate** on that peso).
-  - Earning **+$1 MXN** over `$2,500,000` jumps annual tax from `$50,000` to `$62,500` (**1,250,000% marginal tax rate** on that peso).
-- **Mexico 0% IVA SaaS Export Foreign-Wire Trap (LIVA Art. 29 fr. IV(i) + RLIVA Art. 58):**
-  - Proven theorem (`mx_foreign_wire_trap`): receiving payment from a Mexican domestic bank/SPEI instead of a foreign bank account automatically destroys `0%` IVA and triggers `16%` IVA.
-- **Mexico 2026 SOFIPO 0% ISR Ceiling (LISR Art. 93 fr. XX):**
-  - Proven exact: `5 × $42,794.64 = $213,973.20 MXN`.
-- **Colombia Régimen Simple de Tributación (Estatuto Tributario Arts. 905 & 908):**
-  - Proven cliff (`co_rst_15k_uvt_cliff`): crossing `15,000 UVT` by **+1 UVT** jumps annual tax from `330 UVT` to `585 UVT` (**25,500% marginal rate**).
-- **Chile Régimen Pro PyME (LIR Art. 14 Letra D):**
-  - Proven spike disqualification (`cl_propyme_single_year_spike_disqualifies`): even with a 3-year average under `30,000 UF`, a single year at `85,001 UF` disqualifies Pro PyME.
-- **Argentina Monotributo (Ley 24.977):**
-  - Proven hard exclusion boundary (`ar_monotributo_exclusion_boundary`) forcing immediate jump into 21% IVA + Ganancias.
+### 1. L3 Executable 2026 Mexican Monthly Payroll (`LatamLaw/Semantic/MX_Payroll2026.lean`)
+Full centavo-exact compilation of **RMF 2026 Anexo 8** (all 11 brackets) + **2026 Subsidio al Empleo** (`$535.65` up to `$11,492.66/mo`) + **LISR Art. 96 párr. 1 exact-1-SMG withholding exemption** + **LSS Art. 36 exact-1-SMG worker IMSS exemption**:
+- **Anti-Slop Proof (`exact_smg_art96_omission_error_general`):** Omitting LISR Art. 96 párr. 1 at 2026 General SMG (`$9,451.20/mo`) computes `rawISR = $669.30` minus `subsidio = $535.65` = **`$133.65` spurious tax**, understating exact-SMG net pay by `$133.65`.
+- **True General SMG → SMG + `$0.01` Net-Pay Cliff (`smg_plus_one_cent_cliff_general`):** Earning `+$0.01` over `$9,451.20` drops monthly take-home pay from `$9,451.20` to `$9,093.10` (**`-$358.10` cliff**).
+- **True ZLFN SMG → SMG + `$0.01` Net-Pay Cliff (`smg_plus_one_cent_cliff_zlfn`):** Earning `+$0.01` over `$13,226.10` drops monthly take-home pay from `$13,226.10` to `$11,799.82` (**`-$1,426.28` cliff**).
+- **Subsidio al Empleo Cliff (`subsidio_cap_cliff_2026`):** Crossing `$11,492.66` by `+$0.01` jumps ISR by **`+$535.65`** (`5,356,500%` marginal rate).
+- **Universal Invariants (`∀ g : Nat`):** `isr_le_raw`, `net_pay_le_gross`, `subsidio_zero_above_cap`, `art96_never_increases_isr`, `exact_smg_full_takehome`.
 
-### 2. Live Structural & Institutional Defects Caught Across LATAM (`LatamLaw/Faults/Verified.lean`)
+### 2. L0-Verified Boundary-Math Holes & Cross-Law Repealed Citations (`LatamLaw/Faults/BoundaryAndCrossLaw.lean`)
+Scanned **59,962** live LATAM statutory articles (`tools/hunt_boundary_v2.py`) and audited every candidate word-for-word against the official L0 government text:
+- **2 Proven Mexican Cross-Law Repealed Citations (`by decide` directly against corpus statutes):**
+  - `crosslaw_mx_cff_36bis_cites_repealed_lisr_59`: **CFF Art. 36 Bis (live) → LISR Art. 59 (repealed)**
+  - `crosslaw_mx_lgeepa_153_cites_repealed_ladua_85`: **LGEEPA Art. 153 (live) → Ley Aduanera Art. 85 (repealed)**
+- **8 L0-Verified Strict-Inequality Boundary Holes (`< k` vs `> k`, missing `== k`, proven `¬ low k ∧ ¬ high k`):**
+  1. **[MX] Código Penal Federal Art. 289** — Injury healing time `== 15 días` (*menos de quince días* vs *más de quince días*)
+  2. **[MX] Ley Federal del Trabajo Art. 132 fr. XIV** — Employer headcount `== 1,000 trabajadores` (*más de cien y menos de mil* vs *más de mil*)
+  3. **[UY] Código Civil Art. 174** — Child custody age `== 5 años` (*menos de cinco años* vs *más de cinco años*)
+  4. **[CL] Código del Trabajo Art. 25** — Continuous driving stint `== 5 horas` (*inferior a cinco horas* vs *más de cinco horas*)
+  5. **[MX] Ley del Sector Eléctrico Art. 97** — Appraisal spread `== 15%` (*inferior a quince por ciento* vs *superior a quince por ciento*)
+  6. **[MX] Ley de Ingresos sobre Hidrocarburos Arts. 48 & 39** — Offshore water depth `== 500 metros` (*inferior a quinientos metros* vs *superior a quinientos metros*)
+  7. **[MX] Ley Federal del Trabajo Art. 331 Bis** — Domestic-work adolescent age `== 15 años` (*menores de quince años* vs *mayores de quince años*)
+  8. **[MX] Ley del ISSSTE Art. 6 fr. XII(b)-(c)** — Dependent child age `== 18 años` (*menores de dieciocho años* vs *mayores de dieciocho años*)
+- **L0 False-Positive Control (`control_co_et_512_13_is_total`):** Colombia **ET Art. 512-13** (`3,500 UVT`) was flagged by v1 regex, inspected verbatim at L0, and **proven closed** because Parágrafo 1o explicitly writes *"igual o superior a 3.500 UVT"* (`∀ u : Nat, u < 3500 ∨ u ≥ 3500`).
+
+### 3. Cross-Border LATAM Tax Cliffs (`LatamLaw/Semantic/CrossBorderTax.lean`)
+- **Mexico RESICO (LISR Arts. 113-E & 113-F):** `+$1` over `$300,000` triggers `+$300` tax (`30,000%`); `+$1` over `$2,500,000` triggers `+$12,500` tax (`1,250,000%`).
+- **Mexico 0% IVA SaaS Export Foreign-Wire Trap (LIVA Art. 29 fr. IV(i) + RLIVA Art. 58):** Domestic SPEI payment automatically triggers `16%` IVA (`mx_foreign_wire_trap`).
+- **Mexico 2026 SOFIPO 0% ISR Ceiling (LISR Art. 93 fr. XX):** Exact `5 × $42,794.64 = $213,973.20 MXN`.
+- **Colombia RST (ET Arts. 905 & 908):** Crossing `15,000 UVT` by `+1 UVT` jumps tax from `330` to `585 UVT` (`25,500%` marginal rate).
+- **Chile Pro PyME (LIR Art. 14 Letra D):** Single-year spike to `85,001 UF` disqualifies even with `< 30,000 UF` 3-year average.
+- **Argentina Monotributo (Ley 24.977):** Hard exclusion cliff into Régimen General (`21%` IVA + Ganancias).
+
+### 4. Intra-Law Structural & Institutional Faults (`LatamLaw/Faults/Verified.lean`)
 - **30 kernel-verified fault theorems (`by decide`)** proving live statutes cite explicitly repealed (`derogado`) or non-existent articles across Mexico, Colombia, Chile, and Argentina.
-- **Mexico:** `12` live articles citing explicitly repealed articles (including **LISR Art. 215 -> repealed Art. 61**, **LIEPS Art. 20 -> repealed Art. 29**, **CCF Art. 23 -> repealed Art. 435**, **CCom Art. 1466 -> repealed Art. 1444**), **`646`** live articles still naming *"Distrito Federal"* (10+ years post-CDMX reform), **`120`** still indexing fines to *"salario mínimo general vigente"* (10+ years post-UMA reform), **`7`** still granting criminal/wiretap powers to abolished **PGR** (including **CNPP Arts. 3, 291, 437**), and **LFD Art. 61-F** still carrying a chapter for **SECOFI** (dissolved 26 years ago in 2000).
-- **Chile:** `13` dangling intra-law references + `7` live references to obsolete currencies (*escudos* / *sueldos vitales*).
-- **Argentina:** `1` dangling intra-law reference + `2` outdated currency/entity references.
 
 ---
 
 ## Reproduce
 
 ```bash
-python3 tools/build_latam.py   # Fetch official government XML/HTML/PDFs & generate Lean 4
-lake build                     # Kernel-verify all 5 countries, 340 statutes & all proofs
+python3 tools/build_latam.py       # Fetch official government XML/HTML/PDFs & generate Lean 4
+python3 tools/hunt_boundary_v2.py  # Scan all 59,962 LATAM articles for boundary-math holes
+python3 tools/hunt_crosslaw_mx.py  # Verify Mexican cross-law citation graph
+lake build                         # Kernel-verify all 5 countries, 340 statutes & 62 proofs
 ```
 
 ## Context & Prior Art
 Inspired by [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) (US) and the global movement tracked on [lszoszk/lean-law-map](https://lszoszk.github.io/lean-law-map/). Built 100% from scratch under MIT license.
 
 ## Disclaimer
-Formal proofs check statutory structure, cross-references, and explicit mathematical tax rules against official government texts. They are not legal advice.
+Formal proofs check statutory structure, cross-references, and explicit mathematical tax/payroll rules against official government texts. They are not legal advice.

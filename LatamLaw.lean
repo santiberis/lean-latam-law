@@ -5,4 +5,6 @@ import LatamLaw.CO
 import LatamLaw.AR
 import LatamLaw.UY
 import LatamLaw.Faults.Verified
+import LatamLaw.Faults.BoundaryAndCrossLaw
 import LatamLaw.Semantic.CrossBorderTax
+import LatamLaw.Semantic.MX_Payroll2026

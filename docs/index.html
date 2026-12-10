@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>lean-latam-law — Interactive Pan-LATAM Lean 4 Legal Atlas & Tax Cliff Lab</title>
+<title>lean-latam-law v1.0 — Pan-LATAM Lean 4 Legal Atlas, 2026 MX Payroll & Boundary-Hole Lab</title>
 <style>
 :root{--bg:#f7f4ed;--surface:#fffefb;--ink:#16212a;--muted:#5a6b77;--line:#e1dbd0;--accent:#274fc7;--good:#0d8f34;--warn:#b87706;--crit:#c83335;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
 @media(prefers-color-scheme:dark){:root{--bg:#11161c;--surface:#182028;--ink:#eceff2;--muted:#93a4b0;--line:#2e3b47;--accent:#7da2ff;--good:#34d058;--warn:#f5b935;--crit:#f26466}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
-.wrap{max-width:1080px;margin:0 auto;padding:28px 18px 64px}
+.wrap{max-width:1100px;margin:0 auto;padding:28px 18px 64px}
 header{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:24px}
 h1{font-size:30px;margin:0 0 6px;letter-spacing:-.02em}
 .sub{color:var(--muted);margin:0 0 12px}
 .pills{display:flex;flex-wrap:wrap;gap:8px}.pill{font:600 12px/1 var(--mono);padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
 .pill.ok{border-color:var(--good);color:var(--good)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:18px 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:12px;margin:18px 0 28px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
 .big{font:700 28px/1.1 var(--mono);margin:4px 0}.lbl{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 14px}
@@ -24,22 +24,27 @@ h1{font-size:30px;margin:0 0 6px;letter-spacing:-.02em}
 table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}th{font-size:12px;text-transform:uppercase;color:var(--muted)}
 .num{text-align:right;font-family:var(--mono)}
-.sim{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.sim{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:14px}
 input[type=range]{width:100%;margin:8px 0}
+input[type=number],select{padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-family:var(--mono);font-size:14px}
 .badge{display:inline-block;padding:3px 8px;border-radius:6px;font:600 12px var(--mono)}
 .b-crit{background:rgba(200,51,53,.14);color:var(--crit)}.b-good{background:rgba(13,143,52,.14);color:var(--good)}.b-warn{background:rgba(184,119,6,.16);color:var(--warn)}
 code{font-family:var(--mono);font-size:13px}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .fault{padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);margin-bottom:10px}
+.quote{font-size:13px;color:var(--muted);margin:6px 0 0;border-left:3px solid var(--line);padding-left:10px}
+.kv{display:grid;grid-template-columns:1fr auto;gap:6px 12px;margin-top:10px;font-size:14px}
+.kv strong{font-family:var(--mono)}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>lean-latam-law</h1>
-    <p class="sub">First Pan-LATAM formalization of Latin American statutory law in Lean 4.36.0 — 5 countries, 340 official statutes, 59,013 articles, zero <code>sorry</code>.</p>
+    <h1>lean-latam-law <span style="font-size:18px;color:var(--muted);font-weight:500">v1.0</span></h1>
+    <p class="sub">First Pan-LATAM formalization of Latin American statutory law in Lean 4.36.0 — 5 countries, 340 official statutes, 59,013 articles, 62 machine-checked theorems, zero <code>sorry</code>, zero <code>native_decide</code>.</p>
     <div class="pills">
-      <span class="pill ok">lake build: 700/700 GREEN</span>
+      <span class="pill ok">lake build: 704/704 GREEN</span>
+      <span class="pill">62 Lean 4 Theorems · 0 sorry</span>
       <span class="pill">Lean 4.36.0 · Zero Mathlib</span>
       <span class="pill">MIT License</span>
       <span class="pill"><a href="https://github.com/santiberis/lean-latam-law" target="_blank">GitHub Repo</a></span>
@@ -51,21 +56,66 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
   <div class="grid">
     <div class="card"><div class="lbl">Countries</div><div class="big">5</div><div>MX · CO · CL · AR · UY</div></div>
     <div class="card"><div class="lbl">Official Statutes</div><div class="big">340</div><div>XML · HTML · PDF</div></div>
-    <div class="card"><div class="lbl">Articles Modeled</div><div class="big">59,013</div><div>53,821 live · 5,192 repealed</div></div>
-    <div class="card"><div class="lbl">Refs Checked</div><div class="big">6,742</div><div>5,845 intra + 897 cross-law</div></div>
-    <div class="card"><div class="lbl">Kernel Fault Proofs</div><div class="big">30+</div><div>1,021 total defects flagged</div></div>
+    <div class="card"><div class="lbl">Articles Scanned</div><div class="big">59,962</div><div>59,013 modeled in Lean</div></div>
+    <div class="card"><div class="lbl">Boundary Holes</div><div class="big">8</div><div>L0-verified (MX · CL · UY)</div></div>
+    <div class="card"><div class="lbl">Lean Theorems</div><div class="big">62</div><div>704/704 jobs · 0 sorry</div></div>
   </div>
 
   <div class="tabs">
-    <button class="tab active" onclick="showTab('cliffs',this)">Cross-Border Tax Cliff Lab</button>
+    <button class="tab active" onclick="showTab('payroll',this)">2026 MX Payroll (Art. 96 Fixed)</button>
+    <button class="tab" onclick="showTab('cliffs',this)">Cross-Border Tax Cliff Lab</button>
+    <button class="tab" onclick="showTab('faults',this)">L0 Boundary Holes &amp; Cross-Law</button>
     <button class="tab" onclick="showTab('corpus',this)">5-Country Corpus</button>
-    <button class="tab" onclick="showTab('faults',this)">Verified Statutory Faults</button>
   </div>
 
-  <section id="cliffs" class="panel active">
+  <section id="payroll" class="panel active">
     <div class="sim">
       <div class="card">
-        <div class="lbl">Mexico · LISR Arts. 113-E & 113-F (RESICO)</div>
+        <div class="lbl">Mexico 2026 · RMF Anexo 8 + LISR Art. 96 párr. 1 + LSS Art. 36</div>
+        <h3>Executable 2026 Payroll Calculator (Exact Centavos)</h3>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0">
+          <label>Zone:
+            <select id="payZone" onchange="calcPayroll()">
+              <option value="general">General ($315.04/d → $9,451.20/mo)</option>
+              <option value="zlfn">ZLFN Border ($440.87/d → $13,226.10/mo)</option>
+            </select>
+          </label>
+          <label>Monthly Gross ($ MXN):
+            <input id="payGross" type="number" step="0.01" min="0" max="600000" value="9451.20" oninput="calcPayroll()" style="width:140px">
+          </label>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px">
+          <button class="tab" style="padding:5px 9px;font-size:12px" onclick="setPayroll('general',9451.20)">Exact SMG General ($9,451.20)</button>
+          <button class="tab" style="padding:5px 9px;font-size:12px" onclick="setPayroll('general',9451.21)">SMG + $0.01 (-$358.10 cliff)</button>
+          <button class="tab" style="padding:5px 9px;font-size:12px" onclick="setPayroll('general',11492.66)">Subsidio Cap ($11,492.66)</button>
+          <button class="tab" style="padding:5px 9px;font-size:12px" onclick="setPayroll('general',11492.67)">Cap + $0.01 (+$535.65 ISR)</button>
+          <button class="tab" style="padding:5px 9px;font-size:12px" onclick="setPayroll('zlfn',13226.10)">Exact SMG ZLFN ($13,226.10)</button>
+          <button class="tab" style="padding:5px 9px;font-size:12px" onclick="setPayroll('zlfn',13226.11)">ZLFN + $0.01 (-$1,426.28 cliff)</button>
+        </div>
+        <div id="payOut"></div>
+      </div>
+
+      <div class="card">
+        <div class="lbl">Anti-Slop Audit · LatamLaw.Semantic.MX_Payroll2026</div>
+        <h3>Why LISR Art. 96 párr. 1 Matters</h3>
+        <p style="margin:6px 0 10px">Many payroll engines naively compute <code>rawISR - Subsidio</code> at 1 SMG. For 2026 General SMG (<code>$9,451.20</code>), RMF Anexo 8 yields <code>$669.30</code> raw ISR minus <code>$535.65</code> Subsidio = <strong><code>$133.65</code> spurious tax</strong>.</p>
+        <p style="margin:0 0 10px"><strong>LISR Art. 96 párr. 1</strong> legally mandates <code>$0.00</code> ISR withholding at exact 1 SMG, and <strong>LSS Art. 36</strong> shifts worker IMSS to the employer — proven in <code>exact_smg_art96_omission_error_general</code> and <code>exact_smg_full_takehome</code>.</p>
+        <div class="fault" style="margin:0">
+          <span class="badge b-crit">PROVEN CLIFFS (0 sorry)</span>
+          <div style="margin-top:6px;font-size:13px">
+            • <code>smg_plus_one_cent_cliff_general</code>: <code>$9,451.20 → $9,451.21</code> drops net pay by <strong>-$358.10</strong>.<br>
+            • <code>smg_plus_one_cent_cliff_zlfn</code>: <code>$13,226.10 → $13,226.11</code> drops net pay by <strong>-$1,426.28</strong>.<br>
+            • <code>subsidio_cap_cliff_2026</code>: <code>$11,492.66 → $11,492.67</code> jumps ISR by <strong>+$535.65</strong>.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cliffs" class="panel">
+    <div class="sim">
+      <div class="card">
+        <div class="lbl">Mexico · LISR Arts. 113-E &amp; 113-F (RESICO)</div>
         <h3>Whole-Base Tax Cliff Simulator</h3>
         <label>Annual Gross Income: <strong id="mxIncLbl">$2,500,000 MXN</strong></label>
         <input id="mxInc" type="range" min="250000" max="3500005" step="1" value="2500000" oninput="calcMx()">
@@ -79,7 +129,7 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
       </div>
 
       <div class="card">
-        <div class="lbl">Colombia · Estatuto Tributario Arts. 905 & 908 (RST)</div>
+        <div class="lbl">Colombia · Estatuto Tributario Arts. 905 &amp; 908 (RST)</div>
         <h3>UVT Bracket Cliff Simulator</h3>
         <label>Annual Revenue: <strong id="coUvtLbl">15,000 UVT</strong></label>
         <input id="coUvt" type="range" min="1000" max="35000" step="1" value="15000" oninput="calcCo()">
@@ -102,6 +152,25 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
     </div>
   </section>
 
+  <section id="faults" class="panel">
+    <h3 style="margin-top:0">Cross-Law Repealed Citations (Proven in <code>LatamLaw.Faults.BoundaryAndCrossLaw</code>)</h3>
+    <div class="fault"><span class="badge b-crit">CROSS-LAW REPEALED · PROVEN</span> <strong>[MX] CFF Art. 36 Bis (live) → LISR Art. 59 (REPEALED)</strong><div class="quote">Theorem <code>crosslaw_mx_cff_36bis_cites_repealed_lisr_59</code> (<code>by decide</code> against <code>S_MX_CFF</code> and <code>S_MX_LISR</code>).</div></div>
+    <div class="fault"><span class="badge b-crit">CROSS-LAW REPEALED · PROVEN</span> <strong>[MX] LGEEPA Art. 153 (live) → Ley Aduanera Art. 85 (REPEALED)</strong><div class="quote">Theorem <code>crosslaw_mx_lgeepa_153_cites_repealed_ladua_85</code> (<code>by decide</code> against <code>S_MX_LGEEPA</code> and <code>S_MX_LAdua</code>).</div></div>
+
+    <h3>8 L0-Verified Statutory Boundary-Math Holes (<code>&lt; k</code> vs <code>&gt; k</code> Skipping <code>== k</code>)</h3>
+    <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · MX</span> <strong>Código Penal Federal Art. 289 — Missing <code>== 15 días</code></strong><div class="quote">"tarde en sanar <strong>menos de quince días</strong>... Si tardare en sanar <strong>más de quince días</strong>..." — Witness <code>healingDays = 15</code> (<code>hole_1_mx_cpf_289_exact_15_days</code>).</div></div>
+    <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · MX</span> <strong>Ley Federal del Trabajo Art. 132 fr. XIV — Missing <code>== 1,000 trabajadores</code></strong><div class="quote">"cuando empleen <strong>más de cien y menos de mil trabajadores</strong>... Cuando tengan a su servicio <strong>más de mil trabajadores</strong>..." — Witness <code>workers = 1000</code> (<code>hole_2_mx_lft_132_xiv_exact_1000_workers</code>).</div></div>
+    <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · UY</span> <strong>Código Civil Uruguay Art. 174 — Missing <code>== 5 años</code></strong><div class="quote">"los hijos que tengan <strong>menos de cinco años</strong> serán confiados a la madre. En cuanto a los que tengan <strong>más de cinco años</strong>..." — Witness <code>childAgeYears = 5</code> (<code>hole_3_uy_cc_174_exact_5_years</code>).</div></div>
+    <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · CL</span> <strong>Código del Trabajo Chile Art. 25 — Missing <code>== 5 horas</code></strong><div class="quote">"no podrá manejar <strong>más de cinco horas</strong> continuas... conducción continua <strong>inferior a cinco horas</strong>..." — Witness <code>continuousHours = 5</code> (<code>hole_4_cl_ct_25_exact_5_hours</code>).</div></div>
+    <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · MX</span> <strong>Ley del Sector Eléctrico Art. 97 — Missing <code>== 15%</code></strong><div class="quote">"diferencia entre los avalúos... sea <strong>inferior a quince por ciento</strong>... sea <strong>superior a quince por ciento</strong>..." — Witness <code>diffPct = 15</code> (<code>hole_5_mx_lse_97_exact_15_pct</code>).</div></div>
+    <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · MX</span> <strong>Ley de Ingresos sobre Hidrocarburos Arts. 48 &amp; 39 — Missing <code>== 500 metros</code></strong><div class="quote">"tirante de agua <strong>inferior a quinientos metros</strong>... tirante de agua <strong>superior a quinientos metros</strong>" — Witness <code>waterDepthMeters = 500</code> (<code>hole_6_mx_lih_48_exact_500_meters</code>).</div></div>
+    <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · MX</span> <strong>Ley Federal del Trabajo Art. 331 Bis — Missing <code>== 15 años</code></strong><div class="quote">"adolescentes <strong>menores de quince años</strong>... adolescentes <strong>mayores de quince años</strong>..." — Witness <code>ageYears = 15</code> (<code>hole_7_mx_lft_331bis_exact_15_years</code>).</div></div>
+    <div class="fault"><span class="badge b-crit">BOUNDARY HOLE · MX</span> <strong>Ley del ISSSTE Art. 6 fr. XII(b)-(c) — Missing <code>== 18 años</code></strong><div class="quote">"hijos del Trabajador <strong>menores de dieciocho años</strong>... <strong>mayores de dieciocho años</strong>..." — Witness <code>ageYears = 18</code> (<code>hole_8_mx_lissste_6_exact_18_years</code>).</div></div>
+
+    <h3>L0 False-Positive Control (Anti-Slop Verification)</h3>
+    <div class="fault"><span class="badge b-good">PROVEN CLOSED AT L0</span> <strong>[CO] Estatuto Tributario Art. 512-13 (<code>3,500 UVT</code>)</strong><div class="quote">Flagged by regex v1, then verified verbatim at L0: Parágrafo 1o explicitly writes <em>"igual o superior a 3.500 UVT"</em> (<code>≥ 3500</code>), closing the partition (<code>control_co_et_512_13_is_total</code>).</div></div>
+  </section>
+
   <section id="corpus" class="panel">
     <table>
       <thead><tr><th>Country</th><th>Official Source</th><th class="num">Statutes</th><th class="num">Articles</th><th class="num">In Force</th><th class="num">Repealed</th><th class="num">Defects</th></tr></thead>
@@ -114,14 +183,6 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
       </tbody>
     </table>
   </section>
-
-  <section id="faults" class="panel">
-    <div class="fault"><span class="badge b-crit">CROSS-LAW REPEALED</span> <strong>[MX] CFF Art. 36 Bis → LISR Art. 59 (REPEALED)</strong><br>Live Federal Tax Code article cites repealed Article 59 of the Income Tax Law.</div>
-    <div class="fault"><span class="badge b-crit">CROSS-LAW REPEALED</span> <strong>[MX] LGEEPA Art. 153 → Ley Aduanera Art. 85 (REPEALED)</strong><br>Live environmental statute cites repealed Article 85 of the Customs Law.</div>
-    <div class="fault"><span class="badge b-crit">INTRA-LAW REPEALED</span> <strong>[MX] LISR Art. 215 → LISR Art. 61 (REPEALED)</strong><br>Proven in <code>LatamLaw.Faults.Verified</code> via <code>by decide</code>.</div>
-    <div class="fault"><span class="badge b-warn">BOUNDARY HOLE CANDIDATE</span> <strong>[CO] Estatuto Tributario Art. 512 (3,500 UVT)</strong><br>Automated boundary solver flagged strict <code>inferiores a 3.500 UVT</code> vs <code>superiores a 3.500 UVT</code> without explicit <code>== 3,500 UVT</code> clause.</div>
-    <div class="fault"><span class="badge b-warn">INSTITUTIONAL STALENESS</span> <strong>[MX] CNPP Arts. 3, 291, 437 → Abolished PGR · LFD Art. 61-F → SECOFI (dissolved 2000)</strong><br>Plus 646 live Mexican articles still naming "Distrito Federal" and 120 indexing fines to "salario mínimo general vigente".</div>
-  </section>
 </div>
 <script>
 function showTab(id, btn){
@@ -130,6 +191,75 @@ function showTab(id, btn){
   document.getElementById(id).classList.add('active');
   if(btn) btn.classList.add('active');
 }
+
+// 2026 Mexican Monthly Payroll — exact centavo mirror of LatamLaw/Semantic/MX_Payroll2026.lean
+const SMG_CENTAVOS = { general: 945120, zlfn: 1322610 };
+const SUBSIDIO_AMT = 53565;
+const SUBSIDIO_CAP = 1149266;
+
+function rawIsr2026(g){
+  if(g <= 0) return 0;
+  if(g <= 84459)    return Math.floor(((g - 1) * 192) / 10000);
+  if(g <= 716851)   return 1622 + Math.floor(((g - 84460) * 640) / 10000);
+  if(g <= 1259802)  return 42095 + Math.floor(((g - 716852) * 1088) / 10000);
+  if(g <= 1464464)  return 101168 + Math.floor(((g - 1259803) * 1600) / 10000);
+  if(g <= 1753364)  return 133914 + Math.floor(((g - 1464465) * 1792) / 10000);
+  if(g <= 3536283)  return 185684 + Math.floor(((g - 1753365) * 2136) / 10000);
+  if(g <= 5573668)  return 566516 + Math.floor(((g - 3536284) * 2352) / 10000);
+  if(g <= 10641050) return 1045709 + Math.floor(((g - 5573669) * 3000) / 10000);
+  if(g <= 14188066) return 2565923 + Math.floor(((g - 10641051) * 3200) / 10000);
+  if(g <= 42564199) return 3700969 + Math.floor(((g - 14188067) * 3400) / 10000);
+  return 13348854 + Math.floor(((g - 42564200) * 3500) / 10000);
+}
+
+function fmtMXN(centavos){
+  return '$' + (centavos / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
+function setPayroll(zone, grossMxn){
+  document.getElementById('payZone').value = zone;
+  document.getElementById('payGross').value = grossMxn.toFixed(2);
+  calcPayroll();
+}
+
+function calcPayroll(){
+  const zone = document.getElementById('payZone').value;
+  const smg = SMG_CENTAVOS[zone];
+  const g = Math.max(0, Math.round(Number(document.getElementById('payGross').value || 0) * 100));
+  const raw = rawIsr2026(g);
+  const sub = g <= SUBSIDIO_CAP ? SUBSIDIO_AMT : 0;
+  const naiveIsr = Math.max(0, raw - sub);
+  const isExactSmg = (g === smg);
+  const isr = isExactSmg ? 0 : naiveIsr;
+  const imss = isExactSmg ? 0 : Math.floor((g * 2375) / 100000);
+  const net = Math.max(0, g - isr - imss);
+
+  let badge = '<span class="badge b-good">STANDARD RMF ANEXO 8</span>';
+  if(isExactSmg){
+    badge = '<span class="badge b-good">EXACT 1 SMG: LISR ART. 96 + LSS ART. 36 EXEMPT ($0 ISR, $0 IMSS)</span>';
+  } else if(zone === 'general' && g === 945121){
+    badge = '<span class="badge b-crit">smg_plus_one_cent_cliff_general: -$358.10 NET PAY DROP ON +$0.01</span>';
+  } else if(zone === 'zlfn' && g === 1322611){
+    badge = '<span class="badge b-crit">smg_plus_one_cent_cliff_zlfn: -$1,426.28 NET PAY DROP ON +$0.01</span>';
+  } else if(g === 1149267){
+    badge = '<span class="badge b-crit">subsidio_cap_cliff_2026: +$535.65 ISR JUMP ON +$0.01</span>';
+  }
+
+  let extra = '';
+  if(isExactSmg && naiveIsr > 0){
+    extra = '<p style="margin:8px 0 0;color:var(--warn);font-size:13px"><strong>Art. 96 Omission Check:</strong> Without LISR Art. 96 párr. 1, naive <code>rawISR - subsidio</code> would wrongly withhold <strong>' + fmtMXN(naiveIsr) + '</strong>.</p>';
+  }
+
+  document.getElementById('payOut').innerHTML = badge +
+    '<div class="kv">' +
+      '<span>Raw Table ISR (RMF Anexo 8):</span><strong>' + fmtMXN(raw) + '</strong>' +
+      '<span>2026 Subsidio al Empleo:</span><strong>-' + fmtMXN(sub) + '</strong>' +
+      '<span>Statutory ISR Withholding (Art. 96):</span><strong>' + fmtMXN(isr) + '</strong>' +
+      '<span>Worker IMSS Quota (LSS Art. 36):</span><strong>' + fmtMXN(imss) + '</strong>' +
+      '<span>Monthly Net Take-Home Pay:</span><strong style="color:var(--good)">' + fmtMXN(net) + '</strong>' +
+    '</div>' + extra;
+}
+
 function setMx(v){document.getElementById('mxInc').value=v;calcMx();}
 function calcMx(){
   const g=Number(document.getElementById('mxInc').value);
@@ -157,7 +287,7 @@ function calcWire(){
   const msg=ok?'<span class="badge b-good">0% IVA EXPORT</span><p>All 4 LIVA Art. 29 fr. IV(i) + RLIVA Art. 58 conditions hold.</p>':'<span class="badge b-crit">16% IVA TRIGGERED (mx_foreign_wire_trap)</span><p>Missing condition breaks 0% rate and forces 16% domestic IVA.</p>';
   document.getElementById('wireOut').innerHTML=msg;
 }
-calcMx();calcCo();calcWire();
+calcPayroll();calcMx();calcCo();calcWire();
 </script>
 </body>
 </html>
