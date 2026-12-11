@@ -16,7 +16,6 @@ lake env lean LatamLaw/VerifyAxioms.lean
 ```
 -/
 
-#print axioms LatamLaw.Faults.BoundaryAndCrossLaw.crosslaw_mx_cff_36bis_cites_repealed_lisr_59
 #print axioms LatamLaw.Faults.BoundaryAndCrossLaw.crosslaw_mx_lgeepa_153_cites_repealed_ladua_85
 #print axioms LatamLaw.Faults.BoundaryAndCrossLaw.strict_partition_misses_threshold
 #print axioms LatamLaw.Faults.BoundaryAndCrossLaw.hole_1_mx_cpf_289_exact_15_days

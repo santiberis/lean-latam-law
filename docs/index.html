@@ -767,7 +767,7 @@
   <main class="wrap">
     <div class="hero-head">
       <h1>Pan-LATAM Legal Atlas &amp; Statutory Boundary-Hole Lab</h1>
-      <p class="hero-sub">340 official statutes and 59,013 articles across MX, CO, CL, AR, and UY — 66 kernel-checked theorems, Live Daily DOF Reform Linter, zero Mathlib, zero <code>native_decide</code>.</p>
+      <p class="hero-sub">341 official statutes and 61,347 indexed article IDs across MX, CO, CL, AR, and UY — 65 kernel-checked theorems, Live Daily DOF Reform Linter, zero Mathlib, zero <code>native_decide</code>.</p>
     </div>
 
     <section class="kpi-strip" aria-label="Verification Metrics">
@@ -778,8 +778,8 @@
       </div>
       <div class="kpi-card">
         <div class="kpi-label">Official Statutes</div>
-        <div class="kpi-val">340</div>
-        <div class="kpi-sub">59,013 articles parsed</div>
+        <div class="kpi-val">341</div>
+        <div class="kpi-sub">61,347 indexed article IDs</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-label">Daily DOF Watch</div>
@@ -903,17 +903,13 @@
     </section>
 
     <section id="faults" class="panel">
-      <h2 class="section-title">Cross-Law Repealed Citations (Proven in <code>LatamLaw.Faults.BoundaryAndCrossLaw</code>)</h2>
+      <h2 class="section-title">Cross-Law Repealed Citation (Proven in <code>LatamLaw.Faults.BoundaryAndCrossLaw</code>)</h2>
       <div class="fault">
-        <div class="fault-head"><span class="badge b-crit">CROSS-LAW REPEALED &middot; PROVEN</span> <strong>[MX] CFF Art. 36 Bis (live) &rarr; LISR Art. 59 (REPEALED)</strong></div>
-        <div class="quote">Theorem <code>crosslaw_mx_cff_36bis_cites_repealed_lisr_59</code> (<code>by decide</code> against <code>S_MX_CFF</code> and <code>S_MX_LISR</code>).</div>
-      </div>
-      <div class="fault">
-        <div class="fault-head"><span class="badge b-crit">CROSS-LAW REPEALED &middot; PROVEN</span> <strong>[MX] LGEEPA Art. 153 (live) &rarr; Ley Aduanera Art. 85 (REPEALED)</strong></div>
+        <div class="fault-head"><span class="badge b-crit">CROSS-LAW REPEALED &middot; PROVEN</span> <strong>[MX] LGEEPA Art. 153 (live) &rarr; Ley Aduanera Art. 85 (REPEALED, DOF 09-12-2013)</strong></div>
         <div class="quote">Theorem <code>crosslaw_mx_lgeepa_153_cites_repealed_ladua_85</code> (<code>by decide</code> against <code>S_MX_LGEEPA</code> and <code>S_MX_LAdua</code>).</div>
       </div>
 
-      <h2 class="section-title">11 L0-Verified Statutory Boundary-Math Holes (<code>&lt; k</code> vs <code>&gt; k</code> Skipping <code>== k</code>)</h2>
+      <h2 class="section-title">11 L0-Verified Strict-Inequality Lexical Patterns (<code>&lt; k</code> vs <code>&gt; k</code> Skipping <code>== k</code>; CPF Art. 289 &amp; LFT Art. 132 fr. XIV Cleanest Holes)</h2>
       <div class="fault"><div class="fault-head"><span class="badge b-crit">BOUNDARY HOLE &middot; MX</span> <strong>C&oacute;digo Penal Federal Art. 289 &mdash; Missing <code>== 15 d&iacute;as</code></strong></div><div class="quote">&ldquo;tarde en sanar <strong>menos de quince d&iacute;as</strong>... Si tardare en sanar <strong>m&aacute;s de quince d&iacute;as</strong>...&rdquo; &mdash; Witness <code>healingDays = 15</code> (<code>hole_1_mx_cpf_289_exact_15_days</code>).</div></div>
       <div class="fault"><div class="fault-head"><span class="badge b-crit">BOUNDARY HOLE &middot; MX</span> <strong>Ley Federal del Trabajo Art. 132 fr. XIV &mdash; Missing <code>== 1,000 trabajadores</code></strong></div><div class="quote">&ldquo;cuando empleen <strong>m&aacute;s de cien y menos de mil trabajadores</strong>... Cuando tengan a su servicio <strong>m&aacute;s de mil trabajadores</strong>...&rdquo; &mdash; Witness <code>workers = 1000</code> (<code>hole_2_mx_lft_132_xiv_exact_1000_workers</code>).</div></div>
       <div class="fault"><div class="fault-head"><span class="badge b-crit">BOUNDARY HOLE &middot; UY</span> <strong>C&oacute;digo Civil Uruguay Art. 174 &mdash; Missing <code>== 5 a&ntilde;os</code></strong></div><div class="quote">&ldquo;los hijos que tengan <strong>menos de cinco a&ntilde;os</strong> ser&aacute;n confiados a la madre. En cuanto a los que tengan <strong>m&aacute;s de cinco a&ntilde;os</strong>...&rdquo; &mdash; Witness <code>childAgeYears = 5</code> (<code>hole_3_uy_cc_174_exact_5_years</code>).</div></div>

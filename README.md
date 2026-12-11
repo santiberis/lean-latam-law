@@ -2,7 +2,7 @@
 
 **The first Pan-LATAM formalization of Latin American statutory law in Lean 4 — with a Live Daily DOF Reform Linter, 11 L0-verified statutory boundary-math holes, cross-law repealed-citation proofs, and a full L3 executable 2026 Mexican Payroll engine.**
 
-Formalizes **340 official statutes and 59,013 articles** across **5 Latin American countries** — **Mexico, Colombia, Chile, Argentina, and Uruguay** — in a single unified, machine-checked **Lean 4.36.0** monorepo (**100% original MIT**, core Lean 4 only, **zero Mathlib**, **zero `sorry`**, **zero `native_decide`**, **66 theorems**, **704/704** build targets green).
+Formalizes **341 official statutes and 61,347 indexed article IDs** (`59,013` across the initial 340 statutes + `2,334` in Uruguay's `S_UY_CC.lean`; `59,962` raw text-scanned articles in `hunt_boundary_v2.py`) across **5 Latin American countries** — **Mexico, Colombia, Chile, Argentina, and Uruguay** — in a single unified, machine-checked **Lean 4.36.0** monorepo (**100% original MIT**, core Lean 4 only, **zero Mathlib**, **zero `sorry`**, **zero `native_decide`**, **65 theorems**).
 
 > **Interactive Showcase:** [santiberis.github.io/lean-latam-law](https://santiberis.github.io/lean-latam-law/) · **World Atlas:** First formalization of **Colombia**, **Uruguay**, full **Argentina** core codes (`CCyC`, Constitution, Penal, Labor, IVA, Ganancias), and the **first Pan-LATAM unified legal verification engine**.
 
@@ -24,7 +24,7 @@ Evaluated against Michael Bommarito's **L0–L4 legal formalization taxonomy** (
 
 | Repository | Bommarito Levels | Scope | Status |
 | --- | --- | --- | --- |
-| [`lean-latam-law`](https://github.com/santiberis/lean-latam-law) | L0, L1, L2, L3 | 340 LATAM statutes (59,013 articles), live daily DOF Reform Linter, 11 L0 boundary holes, 2026 MX Payroll | Public (this repo) |
+| [`lean-latam-law`](https://github.com/santiberis/lean-latam-law) | L0, L1, L2, L3 | 341 LATAM statutes (61,347 indexed article IDs), live daily DOF Reform Linter, 11 L0 boundary patterns, 2026 MX Payroll | Public (this repo) |
 | [`godel-americas`](https://github.com/santiberis/godel-americas) | L3 | 35-state OAS constitutional amendment, supermajority quorums & term-limit state machines | Public |
 | [`lean-usmca`](https://github.com/santiberis/lean-usmca) | L3 | 6-chapter USMCA / T-MEC trade treaty enforcement engine | Public |
 | `lean-rmf-sat-mx` | L3 | SAT RMF 2026 vs. LISR/LIVA/CFF ultra-vires hierarchy, RESICO lumpiness & CSD/CFDI state machines | Companion module |
@@ -32,20 +32,22 @@ Evaluated against Michael Bommarito's **L0–L4 legal formalization taxonomy** (
 
 ---
 
-## Corpus Verified by Lean 4 (`704/704` jobs green · `66` theorems · `0 sorry`)
+## Corpus Verified by Lean 4 (`65` theorems · `0 sorry`)
 
-| Country | Official Source | Statutes | Articles | In Force | Repealed | Refs Checked | Faults Flagged |
+| Country | Official Source | Statutes | Indexed Article IDs | In Force | Repealed | Refs Checked | Faults Flagged |
 |---|---|---:|---:|---:|---:|---:|---:|
 | **Mexico (MX)** | Cámara de Diputados (`diputados.gob.mx`) | 319 | 42,078 | 38,550 | 3,528 | 5,630 | 790 |
 | **Colombia (CO)** | Secretaría del Senado (`secretariasenado.gov.co`) | 5 | 6,631 | 5,513 | 1,118 | 107 | 208 |
 | **Chile (CL)** | BCN LeyChile Official XML (`leychile.cl`) | 7 | 5,917 | 5,423 | 494 | 71 | 20 |
 | **Argentina (AR)** | InfoLEG (`servicios.infoleg.gob.ar`) | 6 | 3,518 | 3,484 | 34 | 32 | 3 |
-| **Uruguay (UY)** | IMPO (`impo.com.uy`) | 3 | 869 | 851 | 18 | 5 | 0 |
-| **TOTAL (5 Countries)** | **Official Government Portals** | **340** | **59,013** | **53,821** | **5,192** | **5,845 + 897 cross-law** | **1,021** |
+| **Uruguay (UY)** | IMPO (`impo.com.uy`) | 4 | 3,203 | 3,108 | 95 | 5 | 0 |
+| **TOTAL (5 Countries)** | **Official Government Portals** | **341** | **61,347** | **56,078** | **5,269** | **5,845 + 897 cross-law** | **1,021** |
+
+*Count reconciliation:* `61,347` is the exact total of indexed `{ id := ... }` article entries across all 341 Lean statute modules (`59,013` across the initial 340 modules + `2,334` in `LatamLaw/UY/S_UY_CC.lean`); `59,962` is the raw text-scanned article count reported by `tools/hunt_boundary_v2.py` over the downloaded source texts.
 
 ---
 
-## v2.0 Highlights (`66` Machine-Checked Theorems + Live Daily DOF Reform Linter)
+## v2.0 Highlights (`65` Machine-Checked Theorems + Live Daily DOF Reform Linter)
 
 ### 0. Live Daily DOF Reform Linter (`.github/workflows/dof-daily-linter.yml` + `tools/dof_daily_lint.py`)
 Automated daily CI watchdog (`13:00 UTC` / `07:00 CST` + `workflow_dispatch`) monitoring all **321 Mexican federal statutes** on `diputados.gob.mx/LeyesBiblio/index.htm` against `data/mx_reform_snapshot.json`:
@@ -62,12 +64,12 @@ Full centavo-exact compilation of **RMF 2026 Anexo 8** (all 11 brackets) + **202
 - **Subsidio al Empleo Cliff (`subsidio_cap_cliff_2026`):** Crossing `$11,492.66` by `+$0.01` jumps ISR by **`+$535.65`** (`5,356,500%` marginal rate).
 - **Universal Invariants (`∀ g : Nat`):** `isr_le_raw`, `net_pay_le_gross`, `subsidio_zero_above_cap`, `art96_never_increases_isr`, `exact_smg_full_takehome`.
 
-### 2. L0-Verified Boundary-Math Holes & Cross-Law Repealed Citations (`LatamLaw/Faults/BoundaryAndCrossLaw.lean`)
-Scanned **59,962** live LATAM statutory articles (`tools/hunt_boundary_v2.py`) and audited every candidate word-for-word against the official L0 government text:
-- **2 Proven Mexican Cross-Law Repealed Citations (`by decide` directly against corpus statutes):**
-  - `crosslaw_mx_cff_36bis_cites_repealed_lisr_59`: **CFF Art. 36 Bis (live) → LISR Art. 59 (repealed)**
-  - `crosslaw_mx_lgeepa_153_cites_repealed_ladua_85`: **LGEEPA Art. 153 (live) → Ley Aduanera Art. 85 (repealed)**
-- **11 L0-Verified Strict-Inequality Boundary Holes (`< k` vs `> k`, missing `== k`, proven `¬ low k ∧ ¬ high k`):**
+### 2. L0-Verified Boundary-Math Holes & Cross-Law Repealed Citation (`LatamLaw/Faults/BoundaryAndCrossLaw.lean`)
+Scanned **59,962** raw LATAM statutory articles (`tools/hunt_boundary_v2.py`; `61,347` indexed article IDs across the 341 Lean statute modules) and audited every candidate word-for-word against the official L0 government text:
+- **Verified Mexican Cross-Law Repealed Citation (`by decide` directly against corpus statutes):**
+  - `crosslaw_mx_lgeepa_153_cites_repealed_ladua_85`: **LGEEPA Art. 153 (live) → Ley Aduanera Art. 85 (repealed, DOF 09-12-2013)**
+- **11 L0-Verified Strict-Inequality Boundary Patterns (`< k` vs `> k`, missing `== k`, proven `¬ low k ∧ ¬ high k`):**
+  > **Doctrinal nuance:** Of these 11 lexical strict-inequality patterns, **CPF Art. 289 (`15 días`)** and **LFT Art. 132 fr. XIV (`1,000 trabajadores`)** are the two cleanest unambiguous statutory holes; the age and duration patterns below are resolved in practice by civil-code *supletoriedad* and standard age/time computation rules.
   1. **[MX] Código Penal Federal Art. 289** — Injury healing time `== 15 días` (*menos de quince días* vs *más de quince días*)
   2. **[MX] Ley Federal del Trabajo Art. 132 fr. XIV** — Employer headcount `== 1,000 trabajadores` (*más de cien y menos de mil* vs *más de mil*)
   3. **[UY] Código Civil Art. 174** — Child custody age `== 5 años` (*menos de cinco años* vs *más de cinco años*)
@@ -101,9 +103,6 @@ Scanned **59,962** live LATAM statutory articles (`tools/hunt_boundary_v2.py`) a
 Running `lake env lean LatamLaw/VerifyAxioms.lean` produces the following verbatim Lean 4.36.0 kernel output — **zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`, zero custom axioms**:
 
 ```text
-'LatamLaw.Faults.BoundaryAndCrossLaw.crosslaw_mx_cff_36bis_cites_repealed_lisr_59' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
 'LatamLaw.Faults.BoundaryAndCrossLaw.crosslaw_mx_lgeepa_153_cites_repealed_ladua_85' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
@@ -133,7 +132,7 @@ python3 tools/build_latam.py                      # Fetch official government XM
 python3 tools/hunt_boundary_v2.py                 # Scan all 59,962 LATAM articles for boundary-math holes
 python3 tools/hunt_crosslaw_mx.py                 # Verify Mexican cross-law citation graph
 python3 tools/dof_daily_lint.py --test-slug LISR  # Live DOF Reform Linter dry-run on diputados.gob.mx
-lake build                                        # Kernel-verify all 5 countries, 340 statutes & 66 proofs
+lake build                                        # Kernel-verify all 5 countries, 341 statutes & 65 proofs
 lake env lean LatamLaw/VerifyAxioms.lean          # Machine-checked #print axioms TCB audit
 ```
 

@@ -1,6 +1,4 @@
 import LatamLaw.Kernel.Basic
-import LatamLaw.MX.S_MX_CFF
-import LatamLaw.MX.S_MX_LISR
 import LatamLaw.MX.S_MX_LGEEPA
 import LatamLaw.MX.S_MX_LAdua
 
@@ -9,15 +7,21 @@ import LatamLaw.MX.S_MX_LAdua
 
 Machine-checked Lean 4.36.0 proofs (`0 sorry`, `0 native_decide`, zero Mathlib) of:
 
-## Part I — Mexican Cross-Law Repealed Citations (Directly against Corpus Statutes)
-1. **CFF Art. 36 Bis (live) → LISR Art. 59 (repealed)**
-2. **LGEEPA Art. 153 (live) → Ley Aduanera Art. 85 (repealed)**
+## Part I — Mexican Cross-Law Repealed Citation (Directly against Corpus Statutes)
+1. **LGEEPA Art. 153 (live) → Ley Aduanera Art. 85 (repealed, DOF 09-12-2013)**
+   (Note: an earlier draft cited `CFF Art. 36 Bis → LISR Art. 59`, which was removed upon
+   audit because LISR Arts. 59–71 are in force under the optional corporate-groups regime.)
 
-## Part II — L0-Verified Statutory Boundary-Math Holes (Across 59,962 LATAM Articles)
-Every boundary hole below was discovered by `tools/hunt_boundary_v2.py` and verified
-word-for-word against the official government L0 source text. For each statute, the
-verbatim text partitions a continuous/discrete domain using strict `< k` and strict `> k`
-without an inclusive `= k` clause, leaving `witness = k` uncovered by both branches:
+## Part II — 11 L0-Verified Strict-Inequality Lexical Patterns (`< k` vs `> k`, Skipping `= k`)
+Every boundary pattern below was discovered by `tools/hunt_boundary_v2.py` across 59,962 raw
+scanned LATAM statutory articles (61,347 indexed article IDs in the 341-statute Lean corpus)
+and verified word-for-word against the official government L0 source text.
+
+**Doctrinal caveat:** Of the 11 strict-inequality lexical patterns below, **CPF Art. 289
+(`15 días`)** and **LFT Art. 132 fr. XIV (`1,000 trabajadores`)** are the two cleanest
+unambiguous statutory holes, whereas the age and duration patterns (e.g., *menores/mayores de
+18 años*) are resolved in judicial practice via civil-code *supletoriedad* and standard age
+computation rules.
 
 1. **[MX] Código Penal Federal (CPF) Art. 289** — Injury healing time `= 15 días`
 2. **[MX] Ley Federal del Trabajo (LFT) Art. 132 fr. XIV** — Employer headcount `= 1,000 trabajadores`
@@ -48,21 +52,10 @@ open LatamLaw
 
 namespace LatamLaw.Faults.BoundaryAndCrossLaw
 
-/-! ## Part I: L0-Verified Mexican Cross-Law Repealed Citations -/
+/-! ## Part I: L0-Verified Mexican Cross-Law Repealed Citation -/
 
 /--
-[MX] **CFF Art. 36 Bis → repealed LISR Art. 59**.
-Verbatim L0 (CFF Art. 36 Bis):
-> *"...y a las que se refiere el artículo 59 de la Ley del Impuesto sobre la Renta."*
-Verified directly against `S_MX_CFF.statute` (inForce) and `S_MX_LISR.statute` (repealed).
--/
-theorem crosslaw_mx_cff_36bis_cites_repealed_lisr_59 :
-    LatamLaw.MX.S_MX_CFF.statute.liveArticle "36 BIS" = true ∧
-    LatamLaw.MX.S_MX_LISR.statute.isRepealed "59" = true := by
-  decide
-
-/--
-[MX] **LGEEPA Art. 153 → repealed Ley Aduanera Art. 85**.
+[MX] **LGEEPA Art. 153 → repealed Ley Aduanera Art. 85** (repealed DOF 09-12-2013).
 Verbatim L0 (LGEEPA Art. 153):
 > *"...inclusive los regulados en el artículo 85 de la Ley Aduanera, deberán ser retornados al país de procedencia..."*
 Verified directly against `S_MX_LGEEPA.statute` (inForce) and `S_MX_LAdua.statute` (repealed).
