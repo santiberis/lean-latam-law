@@ -29,9 +29,11 @@ jobs:
 
       - name: Run DOF Daily Reform Linter
         id: lint
+        env:
+          TEST_SLUG: ${{ inputs.test_slug }}
         run: |
-          if [ -n "${{ inputs.test_slug }}" ]; then
-            python3 tools/dof_daily_lint.py --test-slug "${{ inputs.test_slug }}"
+          if [ -n "$TEST_SLUG" ]; then
+            python3 tools/dof_daily_lint.py --test-slug "$TEST_SLUG"
           else
             python3 tools/dof_daily_lint.py --update-snapshot
           fi
