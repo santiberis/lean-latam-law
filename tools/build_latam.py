@@ -78,7 +78,7 @@ with ThreadPoolExecutor(max_workers=8) as ex:
         print(" ", res[0], res[1], "OK" if res[2] else "FAIL", res[3], res[4])
 
 ART_HDR_RE = re.compile(
-    r"^\s*Art(?:[ií]culo|\.)\s+(\d+[oº°]?(?:\s*(?:Bis|Ter|Qu[aá]ter|Quinquies|Sexies|Septies|Octies)(?:\s*\d+)?)?(?:-[A-Z](?:\s*Bis)?)?)\s*[\.\-–:°º]?\s*(.*)$",
+    r"^\s*Art(?:[ií]culo|\.)\s+(\d+[oº°]?(?:\.?\s*(?:Bis|Ter|Qu[aá]ter|Quinquies|Sexies|Septies|Octies)(?:\s*\d+)?)?(?:-[A-Z](?:\s*Bis)?)?)\s*[\.\-–:°º]?\s*(.*)$",
     re.I
 )
 TRANS_RE = re.compile(r"^\s*(?:ART[ÍI]CULOS\s+)?TRANSITORIOS?\b", re.I)
@@ -116,6 +116,7 @@ OUTDATED_PATTERNS = {
 
 def norm_art_id(raw_id: str) -> str:
     s = re.sub(r"[oº°]", "", raw_id).strip()
+    s = re.sub(r"\.(?=\s|$)", "", s)
     s = re.sub(r"\s+", " ", s)
     return s.upper()
 
@@ -124,7 +125,7 @@ def lean_ident(cc: str, slug: str) -> str:
     return f"S_{cc}_{s}"
 
 def lean_str(s: str) -> str:
-    s = s.replace("\\", "\\\\").replace('"', '\\"').replace("\n", " ").replace("\r", " ")
+    s = s.replace("\u00a0", " ").replace("\\", "\\\\").replace('"', '\\"').replace("\n", " ").replace("\r", " ").strip()
     return f'"{s[:160]}"'
 
 def html_to_lines(raw_bytes: bytes):
@@ -194,7 +195,7 @@ def parse_plain_lines(lines):
                 if cur:
                     cur["lines"].append(s)
                 continue
-            cur = {"id": aid, "lines": [s], "repealed": bool(REPEALED_RE.search(rest))}
+            cur = {"id": aid, "lines": [s], "repealed": False}
             articles.append(cur)
         elif cur is not None:
             cur["lines"].append(s)

@@ -12,12 +12,12 @@ Machine-checked Lean 4.36.0 proofs (`0 sorry`, `0 native_decide`, zero Mathlib) 
    (Note: an earlier draft cited `CFF Art. 36 Bis → LISR Art. 59`, which was removed upon
    audit because LISR Arts. 59–71 are in force under the optional corporate-groups regime.)
 
-## Part II — 11 L0-Verified Strict-Inequality Lexical Patterns (`< k` vs `> k`, Skipping `= k`)
+## Part II — 10 L0-Verified Strict-Inequality Lexical Patterns (`< k` vs `> k`, Skipping `= k`)
 Every boundary pattern below was discovered by `tools/hunt_boundary_v2.py` across 59,962 raw
 scanned LATAM statutory articles (61,347 indexed article IDs in the 341-statute Lean corpus)
 and verified word-for-word against the official government L0 source text.
 
-**Doctrinal caveat:** Of the 11 strict-inequality lexical patterns below, **CPF Art. 289
+**Doctrinal caveat:** Of the 10 strict-inequality lexical patterns below, **CPF Art. 289
 (`15 días`)** and **LFT Art. 132 fr. XIV (`1,000 trabajadores`)** are the two cleanest
 unambiguous statutory holes, whereas the age and duration patterns (e.g., *menores/mayores de
 18 años*) are resolved in judicial practice via civil-code *supletoriedad* and standard age
@@ -26,14 +26,13 @@ computation rules.
 1. **[MX] Código Penal Federal (CPF) Art. 289** — Injury healing time `= 15 días`
 2. **[MX] Ley Federal del Trabajo (LFT) Art. 132 fr. XIV** — Employer headcount `= 1,000 trabajadores`
 3. **[UY] Código Civil (CC) Art. 174** — Child custody age `= 5 años`
-4. **[CL] Código del Trabajo (CT) Art. 25** — Continuous driving stint `= 5 horas`
-5. **[MX] Ley del Sector Eléctrico (LSE) Art. 97** — Appraisal spread `= 15%`
-6. **[MX] Ley de Ingresos sobre Hidrocarburos (LIH) Art. 48 & Art. 39** — Offshore water depth `= 500 metros`
-7. **[MX] Ley Federal del Trabajo (LFT) Art. 331 Bis** — Domestic-work adolescent age `= 15 años`
-8. **[MX] Ley del ISSSTE Art. 6 fr. XII(b)-(c)** — Dependent child age `= 18 años`
-9. **[MX] Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (LNSIJPA) Art. 3 fr. I, XI & XVIII** — Adolescent / young-adult threshold `= 18 años`
-10. **[MX] Ley del ISSSTE Art. 41 fr. II, III & IV** — Health-insurance dependent age `= 18 años`
-11. **[MX] Ley del Seguro Social (LSS) Art. 84 fr. V & VII** — Pensioner dependent child age `= 16 años`
+4. **[MX] Ley del Sector Eléctrico (LSE) Art. 97** — Appraisal spread `= 15%`
+5. **[MX] Ley de Ingresos sobre Hidrocarburos (LIH) Art. 48 & Art. 39** — Offshore water depth `= 500 metros`
+6. **[MX] Ley Federal del Trabajo (LFT) Art. 331 Bis** — Domestic-work adolescent age `= 15 años`
+7. **[MX] Ley del ISSSTE Art. 6 fr. XII(b)-(c)** — Dependent child age `= 18 años`
+8. **[MX] Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (LNSIJPA) Art. 3 fr. I, XI & XVIII** — Adolescent / young-adult threshold `= 18 años`
+9. **[MX] Ley del ISSSTE Art. 41 fr. II, III & IV** — Health-insurance dependent age `= 18 años`
+10. **[MX] Ley del Seguro Social (LSS) Art. 84 fr. V & VII** — Pensioner dependent child age `= 16 años`
 
 ## Part III — L0 False-Positive Controls (Explicitly Closed Boundaries)
 - **[CO] Estatuto Tributario Art. 512-13 (`3,500 UVT`)**: Automated regex v1 flagged this
@@ -43,6 +42,11 @@ computation rules.
   `hunt_boundary_v2.py` for containing *"inferior a diez años"* and *"superior a diez años"*,
   but verbatim L0 inspection shows the opening sentence explicitly authorizes *"un plazo que
   no exceda de diez años"* (`≤ 10`), making the partition mathematically total (`∀ y : Nat, y ≤ 10 ∨ y > 10`).
+- **[CL] Código del Trabajo (CT) Art. 25 (`5 horas`)**: Previously misclassified as a hole;
+  verbatim L0 inspection shows *"En ningún caso el trabajador podrá manejar más de cinco horas
+  continuas, después de las cuales deberá tener un descanso... de dos horas"*, capping lawful
+  continuous driving at `h ≤ 5` and applying the 2-hour rest at exact `h = 5`, making the
+  partition mathematically total on all lawful stints (`∀ h : Nat, h ≤ 5 → h < 5 ∨ h = 5`).
 -/
 
 set_option maxRecDepth 80000
@@ -132,27 +136,7 @@ theorem hole_3_uy_cc_174_exact_5_years :
   omega
 
 /--
-### Hole 4: [CL] Código del Trabajo (CT) Art. 25 — Missing `== 5 horas`
-
-Verbatim L0 (BCN LeyChile XML):
-> *"En ningún caso el trabajador podrá manejar **más de cinco horas** continuas, después de
-> las cuales deberá tener un descanso cuya duración mínima será de dos horas. En los casos de
-> conducción continua **inferior a cinco horas** el conductor tendrá derecho, al término de
-> ella, a un descanso cuya duración mínima será de veinticuatro minutos por hora conducida."*
-
-A transport driver completing the exact legal maximum of **5 continuous hours** triggers
-neither the `< 5` proportional rest rule nor the `> 5` 2-hour rest rule.
--/
-def clCt25Low (continuousHours : Nat) : Prop := continuousHours < 5
-def clCt25High (continuousHours : Nat) : Prop := continuousHours > 5
-
-theorem hole_4_cl_ct_25_exact_5_hours :
-    ¬ clCt25Low 5 ∧ ¬ clCt25High 5 := by
-  unfold clCt25Low clCt25High
-  omega
-
-/--
-### Hole 5: [MX] Ley del Sector Eléctrico (LSE) Art. 97 — Missing `== 15%`
+### Hole 4: [MX] Ley del Sector Eléctrico (LSE) Art. 97 — Missing `== 15%`
 
 Verbatim L0 (Cámara de Diputados):
 > *"2. En caso de que la diferencia entre los avalúos de los dos peritos sea **inferior a
@@ -173,7 +157,7 @@ theorem hole_5_mx_lse_97_exact_15_pct :
   omega
 
 /--
-### Hole 6: [MX] Ley de Ingresos sobre Hidrocarburos (LIH) Art. 48 & Art. 39 — Missing `== 500 metros`
+### Hole 5: [MX] Ley de Ingresos sobre Hidrocarburos (LIH) Art. 48 & Art. 39 — Missing `== 500 metros`
 
 Verbatim L0 (Cámara de Diputados, Última Reforma DOF 18-03-2025):
 > *"b) Áreas marinas con tirante de agua **inferior a quinientos metros**; ...
@@ -190,7 +174,7 @@ theorem hole_6_mx_lih_48_exact_500_meters :
   omega
 
 /--
-### Hole 7: [MX] Ley Federal del Trabajo (LFT) Art. 331 Bis — Missing `== 15 años`
+### Hole 6: [MX] Ley Federal del Trabajo (LFT) Art. 331 Bis — Missing `== 15 años`
 
 Verbatim L0 (Cámara de Diputados):
 > *"Artículo 331 Bis.- Queda prohibida la contratación para el trabajo del hogar de
@@ -209,7 +193,7 @@ theorem hole_7_mx_lft_331bis_exact_15_years :
   omega
 
 /--
-### Hole 8: [MX] Ley del ISSSTE Art. 6 fr. XII(b)-(c) — Missing `== 18 años`
+### Hole 7: [MX] Ley del ISSSTE Art. 6 fr. XII(b)-(c) — Missing `== 18 años`
 
 Verbatim L0 (Cámara de Diputados, Última Reforma DOF 15-01-2026):
 > *"b) Los hijos del Trabajador **menores de dieciocho años**;
@@ -227,7 +211,7 @@ theorem hole_8_mx_lissste_6_exact_18_years :
   omega
 
 /--
-### Hole 9: [MX] Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (LNSIJPA) Art. 3 fr. I, XI & XVIII — Missing `== 18 años`
+### Hole 8: [MX] Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (LNSIJPA) Art. 3 fr. I, XI & XVIII — Missing `== 18 años`
 
 Verbatim L0 (Cámara de Diputados, Última Reforma DOF 20-12-2022):
 > *"I. Adolescente: Persona cuya edad está entre los doce años cumplidos y **menos de dieciocho**;
@@ -248,7 +232,7 @@ theorem hole_9_mx_lnsijpa_3_exact_18_years :
   omega
 
 /--
-### Hole 10: [MX] Ley del ISSSTE Art. 41 fr. II, III & IV — Missing `== 18 años`
+### Hole 9: [MX] Ley del ISSSTE Art. 41 fr. II, III & IV — Missing `== 18 años`
 
 Verbatim L0 (Cámara de Diputados, Última Reforma DOF 15-01-2026):
 > *"II. Los hijos **menores de dieciocho años** de ambos o de sólo uno de los cónyuges, siempre
@@ -269,7 +253,7 @@ theorem hole_10_mx_lissste_41_exact_18_years :
   omega
 
 /--
-### Hole 11: [MX] Ley del Seguro Social (LSS) Art. 84 fr. V & VII — Missing `== 16 años`
+### Hole 10: [MX] Ley del Seguro Social (LSS) Art. 84 fr. V & VII — Missing `== 16 años`
 
 Verbatim L0 (Cámara de Diputados, Última Reforma DOF 15-01-2026):
 > *"V. Los hijos **menores de dieciséis años** del asegurado y de los pensionados. ...
@@ -299,7 +283,7 @@ Verbatim L0 (Secretaría del Senado, Ley 2010 de 2019 Art. 28):
 > gravadas provenientes de la actividad por cuantía individual e **igual o superior a 3.500 UVT**,
 > estas personas deberán inscribirse previamente como responsables del impuesto."*
 
-Unlike the 11 genuine holes above, Parágrafo 1o explicitly writes `igual o superior a 3.500 UVT`
+Unlike the 10 genuine holes above, Parágrafo 1o explicitly writes `igual o superior a 3.500 UVT`
 (`≥ 3500`), closing the boundary for every `u : Nat`.
 -/
 def coEt512_13Low (uvt : Nat) : Prop := uvt < 3500
@@ -330,6 +314,28 @@ def arCcyc2000Capped (years : Nat) : Prop := years > 10
 theorem control_ar_ccyc_2000_is_total (years : Nat) :
     arCcyc2000Valid years ∨ arCcyc2000Capped years := by
   unfold arCcyc2000Valid arCcyc2000Capped
+  omega
+
+/--
+### Control 3: [CL] Código del Trabajo (CT) Art. 25 (`5 horas`) — PROVEN CLOSED AT L0
+
+Verbatim L0 (BCN LeyChile XML):
+> *"En ningún caso el trabajador podrá manejar **más de cinco horas** continuas, después de
+> las cuales deberá tener un descanso cuya duración mínima será de dos horas. En los casos de
+> conducción continua **inferior a cinco horas** el conductor tendrá derecho, al término de
+> ella, a un descanso cuya duración mínima será de veinticuatro minutos por hora conducida."*
+
+"En ningún caso ... podrá manejar más de cinco horas continuas" forbids driving past 5 hours
+(`continuousHours ≤ 5`), and "después de las cuales" triggers the 2-hour minimum rest upon
+completing those 5 hours (`continuousHours = 5`). Thus every lawful continuous stint is
+covered by either the `< 5` proportional rest rule or the `= 5` 2-hour rest rule.
+-/
+def clCt25Low (continuousHours : Nat) : Prop := continuousHours < 5
+def clCt25High (continuousHours : Nat) : Prop := continuousHours = 5
+
+theorem control_cl_ct_25_is_total (continuousHours : Nat) (hmax : continuousHours ≤ 5) :
+    clCt25Low continuousHours ∨ clCt25High continuousHours := by
+  unfold clCt25Low clCt25High
   omega
 
 end LatamLaw.Faults.BoundaryAndCrossLaw
